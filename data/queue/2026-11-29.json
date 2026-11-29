@@ -235,7 +235,8 @@
       "kind": "tip",
       "text": "가전제품 먼지 쌓이는 거 방치하면 수명 줄어듭니다.\n\n특히 냉장고 뒤판과 세탁기 먼지 필터는 불나기 딱 좋아요.\n\n주말에 날 잡고 하지 말고, 달력에 날짜를 정해두세요.\n\n한 달에 딱 10분만 투자하면 가전 수명이 확 늘어납니다.",
       "photo_query": "cleaning home appliances",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
