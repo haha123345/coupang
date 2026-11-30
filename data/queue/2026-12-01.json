@@ -229,7 +229,8 @@
       "kind": "tip",
       "text": "가전제품 코드, 쓰지 않을 때 그냥 꽂아두시나요?\n\n대기전력만 아껴도 한 달 전기세가 꽤 줄어듭니다.\n\n스위치형 멀티탭을 쓰면 손쉽게 차단할 수 있어요.\n\n오늘 밤 잠들기 전에 안 쓰는 코드를 한번 확인해 보세요.",
       "photo_query": "power strip switch",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
