@@ -343,7 +343,8 @@
       "kind": "tip",
       "text": "외투에 밴 불고기 냄새, 탈취제 뿌려도 소용없을 때가 있죠.\n\n샤워하고 난 뒤 김이 서린 욕실에 걸어두어 보세요.\n\n습기가 냄새 입자를 흡수해서 탈취에 꽤 도움이 된답니다.\n\n바쁜 아침에 시도하기 좋은 방법이에요.",
       "photo_query": "steam bathroom coat",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
