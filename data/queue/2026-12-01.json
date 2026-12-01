@@ -228,7 +228,8 @@
       "kind": "tip",
       "text": "블라인드 틈새 먼지, 이제 방치하지 마세요.\n\n안경닦이 극세사 천에 집게를 감싸보세요.\n\n양쪽을 집고 슥 닦아내면 먼지가 한 번에 제거돼요.\n\n가구 청소가 훨씬 수월해집니다.",
       "photo_query": "cleaning blinds",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
