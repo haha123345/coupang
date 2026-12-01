@@ -336,7 +336,8 @@
       "kind": "tip",
       "text": "아침마다 일어나는 게 유독 힘들지 않으신가요?\n\n방 안 환기를 5분만 시켜도 공기가 확 달라집니다.\n\n밤새 쌓인 이산화탄소를 내보내는 것만으로도 개운해져요.\n\n내일 아침 눈 뜨자마자 창가로 향해보세요.",
       "photo_query": "morning bedroom sunlight",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
