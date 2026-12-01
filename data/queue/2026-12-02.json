@@ -1,0 +1,568 @@
+{
+  "day": "2026-12-02",
+  "shorts": [
+    {
+      "number": 2,
+      "format": "top3_points",
+      "product": {
+        "keyword": "텀블러",
+        "category": "생활/건강",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%85%80%EB%B8%94%EB%9F%AC",
+        "partner_url": "https://link.coupang.com/a/iVpYtDfOeG",
+        "notes": "",
+        "price": "9690",
+        "name": "코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/343203829411945-aeed7fa8-cc6a-46d0-85e7-e99fe822acae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5212458774952297-5768a8fd-103f-4290-81a0-da726189e06b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756365015-ba39b08a-f412-49f7-b350-e3dc4896cb95.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875335739066-fef1c858-faab-4dc3-a723-b39bf3f1c4d4.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756127416-4fa7a595-223b-4c46-815c-40c197072789.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875505940427-8dec0727-929d-4aa9-b80e-fdc32a6a4bb8.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/2057731929",
+        "brand": "코멧",
+        "list_price": "15400",
+        "rating": "4.7",
+        "reviews": "20151",
+        "desc": "현재 별점 4.7점, 리뷰 20151개를 가진 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔! 지금 쿠팡에서 더 저렴하고 다양한 텀블러/쉐이커 제품들을 확인해보세요.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "기성비 최고 왜 1등인지 알거같음"
+          },
+          {
+            "rating": 5,
+            "text": "대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러"
+          },
+          {
+            "rating": 5,
+            "text": "대용량 텀블러 차가움이 오래가요!"
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'텀블러' 인기 검색어 2위"
+      },
+      "script": {
+        "title": "리뷰 2만 개 넘은 대용량 텀블러 #shorts",
+        "hook": "상품평 2만 개",
+        "hook_highlight": "상품평 2만 개",
+        "scenes": [
+          {
+            "caption": "요즘 제일 핫한",
+            "highlight": "핫한",
+            "narration": "텀블러가 이번 주 네이버 쇼핑 생활/건강 분야 인기 검색어 2위래요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구성이 엄청나요",
+            "highlight": "엄청나요",
+            "narration": "코멧 진공 스테인리스 텀블러인데, 손잡이랑 빨대뚜껑에 빨대랑 빨대솔까지 다 들어있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "구매자 후기 중에 대용량 텀블러 차가움이 오래가요! 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "믿고 사는 평점",
+            "highlight": "평점",
+            "narration": "쿠팡 평점 4.7점에 상품평이 2만 151개나 되고 별 5개 비율이 85%예요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 할인 중",
+            "highlight": "할인 중",
+            "narration": "정가 1만 5,400원에서 지금 9,690원으로 37% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "어디서 보냐면요",
+            "highlight": "어디서",
+            "narration": "한 달간 1천 명 이상 구매한 이 텀블러, 프로필 링크에서 2번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "요즘 네이버 인기 검색어 2위 텀블러! 코멧 진공 스테인리스 텀블러 구성부터 할인 가격까지 확인해보세요.",
+        "hashtags": [
+          "#텀블러",
+          "#코멧텀블러",
+          "#대용량텀블러",
+          "#스테인리스텀블러",
+          "#추천템"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 6,
+      "format": "before_after",
+      "product": {
+        "keyword": "스카프",
+        "category": "패션잡화",
+        "trend_rank": 5,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EC%B9%B4%ED%94%84",
+        "partner_url": "https://link.coupang.com/a/iVqocryr6G",
+        "notes": "",
+        "price": "7900",
+        "name": "JANE 여성 쁘띠 사각 스카프 2종 세트",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d9a8/1d19a39d152c44750223dd082490e66b4d726bc94a4272607ad1ea12338d.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5719/f119a4c86abddd3ac9ebc3f6a45c2ce6b473f4755e64360a493e4b50e461.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/92ff/9923565f1d01512f5006b24a5c88f855bd3c727b30773a204c1991fd087e.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5e2b/4ca6d6a0db763795f76aafa44827ef346d892933fcefbf468f99f939d305.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2576/9ab3273126649a413f812785802938e5d6dbd213fbecb5aa68dd7549e2bf.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6b9b/5abfb23c44150c26b2796c8e8c4b7179d694e40cac22a277deedbfc45d74.jpeg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/7830132859",
+        "list_price": "20000",
+        "rating": "4.6",
+        "reviews": "1298",
+        "desc": "현재 별점 4.6점, 리뷰 1298개를 가진 JANE 여성 쁘띠 사각 스카프 2종 세트! 지금 쿠팡에서 더 저렴하고 다양한 스카프 제품들을 확인해보세요.",
+        "buyers": "한 달간 400명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!"
+          },
+          {
+            "rating": 5,
+            "text": "가볍고 세련된 디자인으로 햇빛 알레르기 완화에 도움되요"
+          },
+          {
+            "rating": 5,
+            "text": "데일리룩에 우하함과 고급스러움"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 마음에 들어요",
+            "n": 78,
+            "tot": 100
+          },
+          {
+            "q": "소재",
+            "a": "상세페이지의 소재와 같아요",
+            "n": 79,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "75",
+        "trend": "'스카프' 인기 검색어 5위"
+      },
+      "script": {
+        "title": "정가 2만 원짜리 스카프가 지금 7,900원? #shorts",
+        "hook": "지금 7,900원?",
+        "hook_highlight": "7,900원",
+        "scenes": [
+          {
+            "caption": "밋밋한 데일리룩",
+            "highlight": "밋밋한",
+            "narration": "매일 입는 옷에 뭔가 아쉬울 때, 툭 걸칠 아이템 마땅치 않죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "스카프 찾았다면",
+            "highlight": "스카프",
+            "narration": "요즘 많이 찾는 스카프, JANE 여성 쁘띠 사각 스카프 2종 세트예요.",
+            "type": "normal"
+          },
+          {
+            "caption": "후기 보니까",
+            "highlight": "후기",
+            "narration": "실제 후기 중에 \"가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "다 고르는 이유",
+            "highlight": "이유",
+            "narration": "쿠팡 평점 4.6점에 상품평 1,298개, 한 달간 400명 이상 구매했어요. 후기 대부분이 디자인과 소재가 아주 마음에 들고 상세페이지와 같대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "60% 할인 중",
+            "highlight": "60% 할인",
+            "narration": "정가 20,000원에서 지금 7,900원, 60% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 확인",
+            "highlight": "프로필 링크",
+            "narration": "프로필 링크에서 6번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "스타일리시한 코디를 완성해 주는 JANE 여성 쁘띠 사각 스카프 2종 세트! 지금 파격 할인 중인 가격과 상세 스펙을 프로필 링크에서 만나보세요.",
+        "hashtags": [
+          "#스카프",
+          "#쁘띠스카프",
+          "#패션잡화",
+          "#데일리룩",
+          "#스카프코디",
+          "#여성패션"
+        ]
+      },
+      "done": false
+    }
+  ],
+  "threads": [
+    {
+      "kind": "tip",
+      "text": "암막 커튼 고를 때\n색상만 보지 마세요.\n\n암막률은 색보다\n원단의 두께와 겹수에\n더 크게 좌우됩니다.\n\n밝은 베이지를 사도\n3중직 이상이면\n빛을 완벽히 차단해요.\n\n방 분위기를 해치지 않고\n숙면 환경을 만드세요.",
+      "photo_query": "bedroom interior light",
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
+    },
+    {
+      "kind": "tip",
+      "text": "가전제품 먼지 쌓이는\n가장 흔한 이유,\n알고 계시나요?\n\n바로 주변에\n물건을 너무 많이\n쌓아두기 때문입니다.\n\n공기 순환이 막히면\n정전기가 발생해서\n먼지가 더 잘 붙어요.\n\n가전 주변 30cm는\n비워두는 게 상책입니다.",
+      "photo_query": "clean living room",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 3,
+      "product": {
+        "keyword": "핸드크림",
+        "category": "화장품/미용",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC",
+        "partner_url": "https://link.coupang.com/a/iVpZrV99yu",
+        "notes": "100ml 3개 구성 기준 가격(8,180원)이며 상품 페이지 기본 옵션은 10개 24,000원입니다.",
+        "price": "8180",
+        "name": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329800891449468-cfd2989e-3c6c-4b55-b4a6-ccefc3e210a1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573701282162-1f699056-e08d-46e3-9907-5fe1214ccb10.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573775485357-f321aaf5-9fc2-4eb7-a09e-eec0465523ec.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573837557901-8f3d5f72-a647-4656-82f8-4605f30c68f1.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9727610179",
+        "brand": "카밀",
+        "list_price": "21600",
+        "rating": "4.8",
+        "reviews": "52591",
+        "desc": "현재 별점 4.8점, 리뷰 52591개를 가진 카밀 핸드 앤 네일 크림 클래식! 100ml 3개 구성 8,180원. 지금 쿠팡에서 더 저렴하고 다양한 핸드크림 제품들을 확인해보세요.",
+        "buyers": "한 달간 500명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "보습력이 오래가서 너무 만족해요."
+          },
+          {
+            "rating": 5,
+            "text": "향도좋고 손이 건조하지가 않아요"
+          },
+          {
+            "rating": 5,
+            "text": "보습력도 흡수력도 향기도 만족스러워요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "향 만족도",
+            "a": "아주만족해요",
+            "n": 70,
+            "tot": 100
+          },
+          {
+            "q": "보습력",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "84",
+        "trend": "'핸드크림' 인기 검색어 2위"
+      },
+      "text": "이번 주 네이버 쇼핑 화장품/미용 인기 검색어 2위에 오른 핸드크림 찾으시나요?\n\n핸드크림 고를 때는 후기와 보습력을 꼭 보게 되더라고요.\n\n카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성이 정가 21,600원에서 62% 할인된 8,180원에 판매 중이에요.\n(기본 옵션은 10개 구성이니 3개 구성을 확인해 보세요!)\n\n상품평이 52,591개에 달하고 평점도 4.8점으로 높더라고요.\n실제로 보습력과 향에 대한 만족스러운 후기가 많아요.\n\n구매자 후기 중 \"보습력이 오래가서 너무 만족해요.\"라는 평도 있네요.\n\n한 달간 500명 이상이 구매했다고 해요.\n\n링크는 답글에 둘게요",
+      "done": false,
+      "format": "dont_buy_instead",
+      "script": {
+        "title": "정가 2만 원대 핸드크림이 지금 8천 원대?! #shorts",
+        "hook": "정가 2만 원대",
+        "hook_highlight": "2만 원대",
+        "scenes": [
+          {
+            "caption": "대충 사면 건조해요",
+            "highlight": "건조해요",
+            "narration": "핸드크림 아무거나 대충 고르면 금방 건조해지고 끈적여서 후회해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "요즘 인기 핸드크림",
+            "highlight": "인기 핸드크림",
+            "narration": "요즘 네이버 쇼핑 화장품 미용 분야에서 많이 찾는 핸드크림, 카밀 핸드 앤 네일 크림 클래식이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "후기 보니까 보습력도 흡수력도 향기도 만족스러워요! 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "평점 4.8점 대박",
+            "highlight": "평점 4.8점",
+            "narration": "쿠팡 평점 4.8점에 상품평이 5만 개가 넘고, 별 5개 비율이 84%나 돼요.",
+            "type": "normal"
+          },
+          {
+            "caption": "62% 할인 중",
+            "highlight": "62% 할인",
+            "narration": "정가 21,600원에서 지금 8,180원 62% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 확인",
+            "highlight": "프로필 링크",
+            "narration": "한 달간 500명 이상 구매한 이 상품, 프로필 링크에서 3번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "건조한 손을 촉촉하게 지켜주는 카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성! 지금 할인된 가격으로 만나보세요.",
+        "hashtags": [
+          "#카밀핸드크림",
+          "#핸드크림추천",
+          "#핸드크림",
+          "#올영핸드크림",
+          "#쇼핑쇼츠"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "매일 마시는 물,\n텀블러 세척\n정말 이렇게 하고 계신가요?\n\n수세미로 닦기 애매한\n좁은 텀블러 입구,\n\n달걀껍질과 물을 넣고\n강하게 흔들어주면\n구석구석 깨끗해집니다.\n\n오늘 밤 바로\n한번 테스트해보세요.",
+      "photo_query": "reusable water bottle",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "환절기만 되면\n피부가 푸석해진다면\n이것부터 바꿔보세요.\n\n보습제를 듬뿍 바르는 것보다\n세안할 때 물 온도를\n미지근하게 맞추는 게\n훨씬 중요합니다.\n\n뜨거운 물은\n필요한 유분까지\n모두 빼앗아가거든요.\n\n오늘부터 바로\n체크해 보세요.",
+      "photo_query": "skincare routine flatlay",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 2,
+      "product": {
+        "keyword": "텀블러",
+        "category": "생활/건강",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%85%80%EB%B8%94%EB%9F%AC",
+        "partner_url": "https://link.coupang.com/a/iVpYtDfOeG",
+        "notes": "",
+        "price": "9690",
+        "name": "코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/343203829411945-aeed7fa8-cc6a-46d0-85e7-e99fe822acae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5212458774952297-5768a8fd-103f-4290-81a0-da726189e06b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756365015-ba39b08a-f412-49f7-b350-e3dc4896cb95.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875335739066-fef1c858-faab-4dc3-a723-b39bf3f1c4d4.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756127416-4fa7a595-223b-4c46-815c-40c197072789.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875505940427-8dec0727-929d-4aa9-b80e-fdc32a6a4bb8.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/2057731929",
+        "brand": "코멧",
+        "list_price": "15400",
+        "rating": "4.7",
+        "reviews": "20151",
+        "desc": "현재 별점 4.7점, 리뷰 20151개를 가진 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔! 지금 쿠팡에서 더 저렴하고 다양한 텀블러/쉐이커 제품들을 확인해보세요.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "기성비 최고 왜 1등인지 알거같음"
+          },
+          {
+            "rating": 5,
+            "text": "대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러"
+          },
+          {
+            "rating": 5,
+            "text": "대용량 텀블러 차가움이 오래가요!"
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'텀블러' 인기 검색어 2위"
+      },
+      "text": "이번 주 네이버 쇼핑 '생활/건강' 인기 검색어 2위에 오른 '텀블러'. 대용량인지, 구성품이 알찬지, 보냉력이 좋은지 따져보고 고르게 되죠.\n\n코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔은 쿠팡 평점 4.7점, 상품평 20,151개로 검증된 제품이에요. 별 5개 비율이 85%에 달하고, 한 달간 1,000명 이상 구매했어요.\n\n정가 15,400원에서 37% 할인된 9,690원에 만나볼 수 있네요.\n\n구매자 후기 중 \"대용량 텀블러 차가움이 오래가요!\"라는 평이 있어요.\n\n링크는 답글에 둘게요",
+      "done": false,
+      "format": "price_check",
+      "script": {
+        "title": "지금 9천원대 대용량 텀블러 #shorts",
+        "hook": "한 달간 1천명 이상 구매",
+        "hook_highlight": "1천명 이상 구매",
+        "scenes": [
+          {
+            "caption": "요즘 인기인 텀블러",
+            "highlight": "텀블러",
+            "narration": "이번 주 네이버 쇼핑 생활 건강 분야에서 텀블러가 인기 검색어 2위일 정도로 요즘 다들 관심 많죠.",
+            "type": "normal"
+          },
+          {
+            "caption": "어떤 걸 고를까",
+            "highlight": "고를",
+            "narration": "텀블러 고를 때 용량 넉넉한지, 구성품 알찬지, 차가움이 오래가는지 꼭 보게 되잖아요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자",
+            "narration": "실제 구매자 후기를 보면 \"대용량 텀블러 차가움이 오래가요!\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "믿을 수 있는 평점",
+            "highlight": "평점",
+            "narration": "쿠팡 평점 4.7점에 상품평이 2만 개가 넘고, 별 5개 비율이 85%에 달해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 할인 가격",
+            "highlight": "할인",
+            "narration": "코멧 진공 스테인리스 텀블러 손잡이 빨대뚜껑 세트가 정가 15,400원에서 지금 9,690원으로 37% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 바로 확인",
+            "highlight": "확인",
+            "narration": "자세한 구성과 상세 스펙은 프로필 링크에서 2번으로 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "네이버 인기 검색어 텀블러! 코멧 진공 스테인리스 텀블러 구성품 알찬 대용량 텀블러를 할인가로 만나보세요.",
+        "hashtags": [
+          "#텀블러",
+          "#코멧텀블러",
+          "#대용량텀블러",
+          "#스텐텀블러",
+          "#텀블러추천"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "아이 장난감 정리,\n매번 끝이 없죠?\n\n분류 기준을 너무\n세세하게 나누면\n아이도 부모도 지쳐요.\n\n큰 바구니 몇 개 두고\n그냥 대충 넣는\n'눈 감고 정리법'이\n지속 가능합니다.\n\n정리보다 유지가\n훨씬 중요하니까요.",
+      "photo_query": "kids room storage",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 9,
+      "product": {
+        "keyword": "크리스마스트리",
+        "category": "생활/건강",
+        "trend_rank": 8,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC",
+        "partner_url": "https://link.coupang.com/a/iVqq7PUDOC",
+        "notes": "",
+        "price": "36810",
+        "name": "하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c6c/77a4436601f1f97d8d42d76347b90457ffe1d6057f8daa4ece67a2201ea0.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2874281260534061-b659421c-0665-462b-9253-ebb8b88974bd.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2261284248903743-07f7dfcb-b407-445b-903a-4b05d7a8060b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2259572174117590-ecbb8f83-4c7c-46e0-b027-a251fe50c24a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86689019790701-cc8d0a34-9399-419f-ab18-71d5177ddb17.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81003735399826-712407f2-f88a-4c5e-8c2d-0e42ec7df2bb.png"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/6761140003",
+        "brand": "하우쎈스",
+        "list_price": "40900",
+        "rating": "4.6",
+        "reviews": "10965",
+        "desc": "현재 별점 4.6점, 리뷰 10965개를 가진 하우쎈스 트리 풀세트! 트리 + LED 전구 + 장신구 + 특별구성품, 1.4m 높이.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "원하던 사이즈에 구성품도 다양해서 좋아요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 트리는 이거 사세요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 분위기 제대로나네요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "아주 만족스러워요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "80",
+        "trend": "'크리스마스트리' 인기 검색어 8위"
+      },
+      "text": "이번 주 네이버 쇼핑 '생활/건강' 분야 인기 검색어 8위에 오른 크리스마스트리!\n\n트리 고를 땐 구성품이 알차고 디자인이 자연스러운지 보는 게 좋아요.\n\n하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)는 정가 40,900원에서 36,810원으로 할인 중이에요.\n\n쿠팡 평점 4.6점에 상품평이 10,965개나 되네요.\n\n디자인과 색상 다 후기 대부분이 아주 만족스럽대요.\n\n구매자 후기 중 \"원하던 사이즈에 구성품도 다양해서 좋아요.\"라는 평이 있어요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "top3_points",
+      "script": {
+        "title": "리뷰 1만 개 넘은 하우쎈스 트리 풀세트 #shorts",
+        "hook": "리뷰 1만 개 넘은 트리",
+        "hook_highlight": "리뷰 1만 개",
+        "scenes": [
+          {
+            "caption": "요즘 제일 핫한 트리",
+            "highlight": "제일 핫한 트리",
+            "narration": "요즘 네이버에서 제일 많이 찾는 크리스마스트리, 이번 주 인기 검색어 8위예요.",
+            "type": "normal"
+          },
+          {
+            "caption": "어떤 걸 사야 할지?",
+            "highlight": "어떤 걸 사야 할지",
+            "narration": "매번 크리스마스마다 어떤 걸 사야 할지 고민하셨죠? 사이즈부터 구성품까지 한 번에 끝내고 싶을 때 딱이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응은",
+            "narration": "구매자 후기 중에 \"원하던 사이즈에 구성품도 다양해서 좋아요.\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "디자인도 색상도 찰떡",
+            "highlight": "디자인도 색상도",
+            "narration": "실제 후기 설문을 보면 디자인이랑 색상 후기 대부분이 아주 만족스럽대요. 크리스마스 분위기 제대로 나겠죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "평점 4.6점의 이유",
+            "highlight": "평점 4.6점",
+            "narration": "쿠팡 평점 4.6점에 상품평이 1만 개가 넘고, 별 5개 비율도 80%나 돼요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 바로 확인",
+            "highlight": "지금 바로 확인",
+            "narration": "정가 40,900원에서 지금 36,810원으로 10% 할인 중이에요! 가격은 바뀔 수 있어요. 프로필 링크에서 9번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "리뷰 1만 개 넘은 하우쎈스 트리 풀세트로 올해 크리스마스 분위기를 제대로 준비해 보세요. 디자인과 색상 모두 만족도가 높은 제품입니다.",
+        "hashtags": [
+          "#하우쎈스",
+          "#크리스마스트리",
+          "#크리스마스준비",
+          "#트리풀세트",
+          "#인테리어소품"
+        ]
+      }
+    }
+  ]
+}
