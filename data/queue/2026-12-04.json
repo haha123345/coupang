@@ -2,243 +2,471 @@
   "day": "2026-12-04",
   "shorts": [
     {
-      "number": 3,
-      "format": "price_check",
+      "number": 5,
+      "format": "top3_points",
       "product": {
-        "keyword": "핸드크림",
-        "category": "화장품/미용",
-        "trend_rank": 2,
-        "search_url": "https://www.coupang.com/np/search?q=%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC",
-        "partner_url": "https://link.coupang.com/a/iVpZrV99yu",
-        "notes": "100ml 3개 구성 기준 가격(8,180원)이며 상품 페이지 기본 옵션은 10개 24,000원입니다.",
-        "price": "8180",
-        "name": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
+        "keyword": "핫팩",
+        "category": "스포츠/레저",
+        "trend_rank": 4,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9",
+        "partner_url": "https://link.coupang.com/a/iVp43hvnVc",
+        "notes": "",
+        "price": "8000",
+        "name": "해피데이 따뜻해 포켓용 핫팩 100g, 20개",
         "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329800891449468-cfd2989e-3c6c-4b55-b4a6-ccefc3e210a1.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573701282162-1f699056-e08d-46e3-9907-5fe1214ccb10.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573775485357-f321aaf5-9fc2-4eb7-a09e-eec0465523ec.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573837557901-8f3d5f72-a647-4656-82f8-4605f30c68f1.jpg"
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/9/faedd96b-36a1-4504-960c-6991f694982b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/5/9187ad6c-e18a-4c36-a9ee-7b556c95e3be.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/0no5vkxz/c18f235e83ac4b16b56b69035402b8ce.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/7jzfgjmi/983896f5c61542d3a35147de757fad34.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/egnt6j2b/4e863ede75604f60840c3fca5f0f1fd1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/jvddgevo/41e8dabc18954488984e90197e1977d9.jpg"
         ],
-        "product_url": "https://www.coupang.com/vp/products/9727610179",
-        "brand": "카밀",
-        "list_price": "21600",
-        "rating": "4.8",
-        "reviews": "52591",
-        "desc": "현재 별점 4.8점, 리뷰 52591개를 가진 카밀 핸드 앤 네일 크림 클래식! 100ml 3개 구성 8,180원. 지금 쿠팡에서 더 저렴하고 다양한 핸드크림 제품들을 확인해보세요.",
-        "buyers": "한 달간 500명 이상 구매했어요",
+        "product_url": "https://www.coupang.com/vp/products/9032104227",
+        "brand": "해피데이",
+        "rating": "4.7",
+        "reviews": "86332",
+        "desc": "현재 별점 4.7점, 리뷰 86332개를 가진 해피데이 따뜻해 포켓용 핫팩 100g, 20개! 지금 쿠팡에서 더 저렴하고 다양한 손난로/핫팩 제품들을 확인해보세요.",
+        "buyers": "한 달간 4,000명 이상 구매했어요",
         "top_reviews": [
           {
             "rating": 5,
-            "text": "보습력이 오래가서 너무 만족해요."
+            "text": "따뜻하게 해드리리라 ㅎ"
           },
           {
             "rating": 5,
-            "text": "향도좋고 손이 건조하지가 않아요"
+            "text": "부담 없이 매일 사용하기 좋은 따뜻한 손핫팩"
           },
           {
             "rating": 5,
-            "text": "보습력도 흡수력도 향기도 만족스러워요!"
+            "text": "따뜻한 가성비 필수템"
           }
         ],
         "survey": [
+          {
+            "q": "지속력",
+            "a": "오래 유지돼요",
+            "n": 85,
+            "tot": 100
+          },
+          {
+            "q": "온열 기능",
+            "a": "후끈후끈해요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'핫팩' 인기 검색어 4위"
+      },
+      "script": {
+        "title": "리뷰 8만 개 돌파! 가성비 끝판왕 해피데이 핫팩 #shorts",
+        "hook": "상품평 8만6천 개!",
+        "hook_highlight": "8만6천 개",
+        "scenes": [
+          {
+            "caption": "상품평 8만6천 개!",
+            "highlight": "8만6천 개",
+            "narration": "상품평만 8만 6천 개가 넘게 달린 핫팩이 있다는 거 아셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "손 끝이 꽁꽁?",
+            "highlight": "꽁꽁",
+            "narration": "요새 날씨가 추워져서 외출할 때 손 시려운 적 많으시죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "지속력과 온열감",
+            "highlight": "온열감",
+            "narration": "해피데이 따뜻해 포켓용 핫팩은 후기 대부분이 오래 유지되고 후끈후끈하대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "실제 구매자 반응",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 중에 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\", \"따뜻한 가성비 필수템\" 이런 평이 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "20개에 8,000원",
+            "highlight": "8,000원",
+            "narration": "별 5개 비율이 85%나 되는데 20개에 8천 원이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 5번",
+            "highlight": "5번",
+            "narration": "프로필 링크에서 5번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡에서 한 달간 4,000명 이상이 구매한 가성비 핫팩!\n상품평 8만 6천 개 이상, 별 5개 비율 85%의 인기 아이템입니다.\n자세한 정보는 프로필 링크 5번에서 확인해보세요.",
+        "hashtags": [
+          "#핫팩",
+          "#해피데이핫팩",
+          "#포켓핫팩",
+          "#가성비핫팩",
+          "#겨울필수템",
+          "#핫팩추천"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 8,
+      "format": "before_after",
+      "product": {
+        "keyword": "물티슈",
+        "category": "출산/육아",
+        "trend_rank": 6,
+        "search_url": "https://www.coupang.com/np/search?q=%EB%AC%BC%ED%8B%B0%EC%8A%88",
+        "partner_url": "https://link.coupang.com/a/iVqp569wv6",
+        "notes": "",
+        "price": "10890",
+        "name": "코멧 오리지널 유아용 아기물티슈 캡형",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280396506231797-4806874f-338a-4722-9d06-e05fefa2baff.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1842237182043989-10577c8b-e083-45e3-afee-af002c54d54f.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1839180843320119-ccf52345-f883-4194-998d-9add3721f86a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280411951926949-3681fab3-309f-43c2-84df-a7a19335b9de.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2281085075775295-7f9763b9-8487-4643-a3c9-37d750e05a42.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/188227098",
+        "brand": "코멧",
+        "list_price": "18000",
+        "rating": "4.8",
+        "reviews": "492638",
+        "desc": "현재 별점 4.8점, 리뷰 492638개를 가진 코멧 오리지널 유아용 아기물티슈 캡형! 50g x 100매 x 10개 구성.",
+        "buyers": "한 달간 10만명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "가성비 좋은 물티슈!"
+          },
+          {
+            "rating": 5,
+            "text": "물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!"
+          },
+          {
+            "rating": 5,
+            "text": "육아 필수 기본 물티슈"
+          }
+        ],
+        "survey": [
+          {
+            "q": "편리성",
+            "a": "아주 편리해요",
+            "n": 81,
+            "tot": 100
+          },
           {
             "q": "향 만족도",
             "a": "아주만족해요",
-            "n": 70,
-            "tot": 100
-          },
-          {
-            "q": "보습력",
-            "a": "아주 만족해요",
-            "n": 80,
+            "n": 62,
             "tot": 100
           }
         ],
-        "five_star_pct": "84",
-        "trend": "'핸드크림' 인기 검색어 2위"
+        "five_star_pct": "85",
+        "trend": "'물티슈' 인기 검색어 6위"
       },
       "script": {
-        "title": "정가 2만 원대 핸드크림이 지금 8천 원대?! #shorts",
-        "hook": "지금 8,180원",
-        "hook_highlight": "8,180원",
+        "title": "한 달 10만 명 이상 구매한 코멧 아기물티슈 #shorts",
+        "hook": "한 달 10만 명 선택",
+        "hook_highlight": "10만 명",
         "scenes": [
           {
-            "caption": "요즘 난리난 핸드크림",
-            "highlight": "핸드크림",
-            "narration": "이번 주 네이버 쇼핑 화장품 분야에서 인기 검색어 2위에 오른 핸드크림이에요.",
+            "caption": "한 달 10만 명 선택",
+            "highlight": "10만 명",
+            "narration": "한 달에 10만 명 이상 구매한 아기물티슈가 있다는 거 아셨나요?",
             "type": "normal"
           },
           {
-            "caption": "건조할 때 필수",
-            "highlight": "건조할 때",
-            "narration": "손이 금방 메말라서 고민이셨던 분들, 100ml 3개 구성으로 넉넉하게 챙겨보세요.",
+            "caption": "떨어지면 진짜 불안",
+            "highlight": "진짜 불안",
+            "narration": "아이 키울 때 물티슈는 조금만 떨어져도 금방 불안해지잖아요.",
             "type": "normal"
           },
           {
-            "caption": "후기 보니까",
-            "highlight": "후기 보니까",
-            "narration": "실제 구매자 후기 중에 \"보습력이 오래가서 너무 만족해요.\" 이런 후기가 있어요.",
+            "caption": "실제 구매자 후기",
+            "highlight": "구매자 후기",
+            "narration": "실제 후기 중에 \"물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!\"라는 후기가 있어요.",
             "type": "reviews"
           },
           {
-            "caption": "평점 4.8점 대박",
+            "caption": "평점 4.8점 만족",
             "highlight": "4.8점",
-            "narration": "상품평이 5만 개가 넘고, 별 5개 비율이 무려 84%나 돼요. 보습력이랑 향 만족도 후기도 정말 많더라고요.",
+            "narration": "네이버 출산육아 인기 검색어 6위에 평점 4.8점! 후기 대부분이 아주 편리하대요.",
             "type": "normal"
           },
           {
-            "caption": "할인할 때 고르기",
-            "highlight": "할인할 때",
-            "narration": "정가 21,600원에서 지금 8,180원으로 62% 할인 중이에요! 가격은 바뀔 수 있어요.",
+            "caption": "지금 39% 할인",
+            "highlight": "39% 할인",
+            "narration": "정가 18,000원에서 지금 39% 할인된 10,890원이에요. 가격은 바뀔 수 있어요.",
             "type": "normal"
           },
           {
-            "caption": "지금 바로 확인",
-            "highlight": "프로필 링크",
-            "narration": "자세한 내용과 혜택은 프로필 링크에서 3번 확인하세요.",
+            "caption": "프로필 링크 8번",
+            "highlight": "8번",
+            "narration": "코멧 오리지널 유아용 아기물티슈, 프로필 링크에서 8번 확인하세요!",
             "type": "normal"
           }
         ],
-        "description": "네이버 인기 검색어 2위 핸드크림! 쿠팡 평점 4.8점에 후기 5만 개 넘는 카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성을 지금 할인가로 만나보세요.",
+        "description": "한 달간 10만 명 이상 선택한 코멧 오리지널 유아용 아기물티슈! 넉넉하게 쟁여두기 딱 좋은 육아 필수템을 할인가로 확인해 보세요.",
         "hashtags": [
-          "#카밀",
-          "#핸드크림",
-          "#카밀핸드크림",
-          "#핸드크림추천",
-          "#올영핸드크림",
-          "#손보습"
+          "#물티슈",
+          "#아기물티슈",
+          "#육아필수템",
+          "#코멧물티슈",
+          "#육아템추천"
         ]
       },
-      "done": true,
-      "url": "업로드 실패(텔레그램 전송)"
-    },
-    {
-      "number": 7,
-      "format": "top3_points",
-      "product": {
-        "keyword": "발열조끼",
-        "category": "스포츠/레저",
-        "trend_rank": 6,
-        "search_url": "https://www.coupang.com/np/search?q=%EB%B0%9C%EC%97%B4%EC%A1%B0%EB%81%BC",
-        "partner_url": "https://link.coupang.com/a/iW30oqycii",
-        "notes": "USB 보조배터리(별매)를 USB 케이블로 연결해 쓰는 20구역 열선 조끼입니다. 3단계 온도조절과 앞뒤 개별 제어가 되고, KC 자율안전확인(PFg-20223) 제품입니다.",
-        "price": "29520",
-        "name": "Mosashoe 발열조끼 20구역 열선조끼 USB/DC 겨울 방한 발열 바이크 등산 골프 조끼",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/176f/5f1d4985b983d1aec58626ab1b406751b7ecaf9d9f491b2c3dfefb01287e.png",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c9f/ece353c8accb2c5fbf6e186dfcc9a4eafbaa603364fc4340580fd7e375e8.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3776/55cd4fd3c06afaec93b01ea42d0b63f2b7bfdbbba5eaf28548ac77193fa7.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/30b3/605249e6b4ea960dad8f7a2b7b79447ea1f37d7ce93f1ed2c7db782c7e94.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45dc/da1be9a356f8088205c91dad0df05e57f6ab16ddd0d8d9c9bf4dfb0c74b3.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/df4b/a56ccff343a11862270aac2c0dface06f02878df8bd77980200737403e03.jpg"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/8442643565",
-        "brand": "Mosashoe",
-        "list_price": "100000",
-        "rating": "4.5",
-        "reviews": "761",
-        "desc": "현재 별점 4.5점, 리뷰 761개를 가진 Mosashoe 발열조끼 20구역 열선조끼! 20구역 열선에 3단계 온도조절, 앞뒤 개별 제어가 되는 USB/DC 겨울 방한 조끼입니다.",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "앞뒤 온도 조절이 따로 돼서 더 좋아요"
-          },
-          {
-            "rating": 5,
-            "text": "가격 대비 성능이 좋아 가성비가 뛰어나요"
-          },
-          {
-            "rating": 5,
-            "text": "열선이 20구역으로 넓게 분포돼 금방 따뜻해져요"
-          }
-        ],
-        "survey": [
-          {
-            "q": "사이즈",
-            "a": "정사이즈예요",
-            "n": 77,
-            "tot": 100
-          },
-          {
-            "q": "색상",
-            "a": "화면과 같아요",
-            "n": 68,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "81",
-        "trend": "'발열조끼' 인기 검색어 6위"
-      },
-      "script": {
-        "title": "정가 10만 원짜리 20구역 발열조끼가 70% 할인? #shorts",
-        "hook": "정가 70% 할인",
-        "hook_highlight": "70% 할인",
-        "scenes": [
-          {
-            "caption": "발열조끼 찾지?",
-            "highlight": "발열조끼",
-            "narration": "요즘 네이버에서 제일 많이 찾는 발열조끼, 어떤 거 살지 고민이지?",
-            "type": "normal"
-          },
-          {
-            "caption": "추위 걱정 끝",
-            "highlight": "추위",
-            "narration": "Mosashoe 발열조끼는 열선이 20구역으로 넓게 분포돼 금방 따뜻해져.",
-            "type": "normal"
-          },
-          {
-            "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "실제 구매자 후기 중에 \"앞뒤 온도 조절이 따로 돼서 더 좋아요\" 이런 후기가 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "다들 만족하는 이유",
-            "highlight": "만족",
-            "narration": "쿠팡 평점 4.5점에 상품평이 761개나 되고, 별 5개 비율이 81%나 돼.",
-            "type": "normal"
-          },
-          {
-            "caption": "지금이 기회",
-            "highlight": "지금",
-            "narration": "정가 100,000원에서 지금 29,520원이야. 가격은 바뀔 수 있어요.",
-            "type": "normal"
-          },
-          {
-            "caption": "지금 바로 확인",
-            "highlight": "확인",
-            "narration": "프로필 링크에서 7번 확인하세요.",
-            "type": "normal"
-          }
-        ],
-        "description": "추운 겨울 필수템 Mosashoe 20구역 발열조끼! 70% 할인된 가격으로 만나보세요. 상세 스펙은 꼭 확인해 주세요.",
-        "hashtags": [
-          "#발열조끼",
-          "#열선조끼",
-          "#겨울방한",
-          "#캠핑용품",
-          "#등산템",
-          "#쇼츠"
-        ]
-      },
-      "done": true,
-      "url": "업로드 실패(텔레그램 전송)"
+      "done": false
     }
   ],
   "threads": [
     {
       "kind": "tip",
-      "text": "블라인드 먼지 닦기, 이제 문지르지 마세요.\n\n집에 있는 오래된 양말에 물과 식초를 1:1로 섞어 묻혀보세요.\n\n집게손가락에 끼우고 쓱 훑기만 해도 양쪽 먼지가 한 번에 싹 닦여요.\n\n주말에 10분만 투자하면 온 집안 창문이 개운해집니다.",
-      "photo_query": "cleaning blinds",
-      "done": true,
-      "url": "텔레그램 전송 (직접 게시)"
+      "text": "블라인드 먼지 닦기, 이제 수면 양말 하나면 끝나요.\n\n양말을 손에 끼우고 쓱 쓸어내리면 사이사이 낀 먼지가 마찰력 덕분에 한 번에 싹 닦여요.\n\n물티슈로 닦으면 얼룩지기 쉬운데 이 방법은 건조하게 먼지만 잡아줘서 편하답니다.\n\n오늘 저녁에 거실 블라인드 청소 어떠세요.",
+      "photo_query": "cleaning window blinds",
+      "done": false
     },
     {
       "kind": "tip",
-      "text": "가전제품 전기 코드, 다들 그냥 꽂아두시나요?\n\n안 쓰는 가전의 대기전력만 잘 차단해도 한 달 전기세가 꽤 줄어든답니다.\n\n특히 전자레인지나 셋톱박스는 숨은 전력 도둑이에요.\n\n외출할 때나 잠들기 전 멀티탭 스위치 하나만 끄는 습관을 들여보세요.",
-      "photo_query": "power strip",
-      "done": true,
-      "url": "텔레그램 전송 (직접 게시)"
+      "text": "세탁기 탈수할 때 소리가 유난히 크다면 이것부터 확인해보세요.\n\n빨래가 한쪽으로 쏠리면 드럼이 흔들리면서 쿵쿵 소리가 나더라고요.\n\n일시정지 누르고 빨래를 골고루 펴주는 것만으로도 소음과 진동이 훨씬 줄어든답니다.\n\n무심코 넘겼던 소음, 세탁기 수명도 줄일 수 있어요.",
+      "photo_query": "washing machine laundry",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 9,
+      "product": {
+        "keyword": "크리스마스트리",
+        "category": "생활/건강",
+        "trend_rank": 8,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC",
+        "partner_url": "https://link.coupang.com/a/iVqq7PUDOC",
+        "notes": "",
+        "price": "36810",
+        "name": "하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c6c/77a4436601f1f97d8d42d76347b90457ffe1d6057f8daa4ece67a2201ea0.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2874281260534061-b659421c-0665-462b-9253-ebb8b88974bd.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2261284248903743-07f7dfcb-b407-445b-903a-4b05d7a8060b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2259572174117590-ecbb8f83-4c7c-46e0-b027-a251fe50c24a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86689019790701-cc8d0a34-9399-419f-ab18-71d5177ddb17.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81003735399826-712407f2-f88a-4c5e-8c2d-0e42ec7df2bb.png"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/6761140003",
+        "brand": "하우쎈스",
+        "list_price": "40900",
+        "rating": "4.6",
+        "reviews": "10965",
+        "desc": "현재 별점 4.6점, 리뷰 10965개를 가진 하우쎈스 트리 풀세트! 트리 + LED 전구 + 장신구 + 특별구성품, 1.4m 높이.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "원하던 사이즈에 구성품도 다양해서 좋아요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 트리는 이거 사세요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 분위기 제대로나네요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "아주 만족스러워요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "80",
+        "trend": "'크리스마스트리' 인기 검색어 8위"
+      },
+      "text": "'크리스마스트리'가 이번 주 네이버 쇼핑 생활/건강 검색어 8위더라고요.\n\n트리 고를 땐 공간에 알맞은 크기와 풀세트 구성을 함께 챙기는 게 중요한데요.\n\n하우쎈스 트리 풀세트(내츄럴와인, 1.4m)가 참고하기 좋은 구성이에요.\n쿠팡 상품평만 10,965개에 평점 4.6점이고, 별 5개 비율이 80%에 달해요.\n\n디자인과 색상 모두 후기 대부분이 만족스럽대요.\n구매자 후기 중 \"원하던 사이즈에 구성품도 다양해서 좋아요.\"라는 글도 있네요.\n\n지금 10% 할인해서 36,810원이에요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "dont_buy_instead",
+      "script": {
+        "title": "리뷰 1만 개 쌓인 크리스마스트리 풀세트 추천 #shorts",
+        "hook": "리뷰 1만 개 넘는 트리",
+        "hook_highlight": "1만 개",
+        "scenes": [
+          {
+            "caption": "리뷰 1만 개 넘는 트리",
+            "highlight": "1만 개",
+            "narration": "상품평만 만 개가 넘게 달린 크리스마스트리가 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "따로 사면 후회해요",
+            "highlight": "후회해요",
+            "narration": "트리 따로, 장식 따로 사다 보면 번거롭고 돈만 더 써서 후회하잖아요.",
+            "type": "normal"
+          },
+          {
+            "caption": "풀세트로 한 번에 끝",
+            "highlight": "한 번에 끝",
+            "narration": "이건 1.4미터 트리에 장식까지 풀세트인데, 후기 대부분이 디자인과 색상에 아주 만족했대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "실제 구매자 반응",
+            "highlight": "구매자 반응",
+            "narration": "구매자 후기 중에 \"크리스마스 분위기 제대로나네요!\", \"원하던 사이즈에 구성품도 다양해서 좋아요.\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "별 5개 비율 80%",
+            "highlight": "80%",
+            "narration": "별 5개 비율이 80%인데, 정가 4만 9백 원에서 10% 할인된 3만 6천 원대예요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "9번에서 확인하기",
+            "highlight": "9번",
+            "narration": "완벽한 연말 분위기를 원한다면 프로필 링크에서 9번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "따로따로 사다 후회하지 말고 한 번에 완성하는 크리스마스트리 풀세트!\n평점 4.6점에 별 5개 후기가 쏟아지는 인기 아이템입니다.",
+        "hashtags": [
+          "#크리스마스트리",
+          "#트리풀세트",
+          "#하우쎈스트리",
+          "#크리스마스인테리어",
+          "#연말인테리어",
+          "#홈데코"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "아침마다 퉁퉁 붓는 얼굴, 혹시 베개 높이 때문 아닐까요.\n\n너무 낮은 베개를 쓰면 수면 중 체액이 얼굴 쪽으로 몰려서 더 잘 붓게 된대요.\n\n목을 편안하게 받쳐주면서 살짝 도톰한 높이를 유지하는 게 생각보다 중요하더라고요.\n\n여러분은 아침 부기 빼는 자신만의 꿀팁이 있으신가요.",
+      "photo_query": "comfortable bed pillow",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "실내 자전거 탈 때 의외로 많이 하는 자세 실수.\n\n안장 높이가 너무 낮으면 무릎에 무리가 가서 오래 타기 힘들어요.\n\n다리를 쭉 폈을 때 발끝이 살짝 닿을 정도가 허리와 무릎에 가장 부담이 적은 높이랍니다.\n\n오늘부터 운동 시작하기 전에 안장 높이부터 꼭 체크해보세요.",
+      "photo_query": "indoor exercise bike",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 10,
+      "product": {
+        "keyword": "음식물처리기",
+        "category": "디지털/가전",
+        "trend_rank": 9,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVqseaBok0",
+        "notes": "건조+분쇄 방식 2L, 설치가 필요 없는 가정용입니다.",
+        "price": "306900",
+        "name": "쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167241925197175-c3cff543-57b4-4036-856c-e6ba8a6f0fd7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65689044541602-6b4b5180-a844-4c09-9b1e-e9307616c786.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65719390737953-13a871c9-9079-49e9-801e-4455bf5634dc.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363458907052-9b1d8550-fb3f-4fcd-b4a7-6b08b3b1c5ae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363357615972-a721bbd6-3093-495f-9677-c804b395d3fa.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/653933206536248-e0e37240-3b60-4232-907a-a94bc05e8cba.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9173598865",
+        "brand": "쿠쿠",
+        "list_price": "649000",
+        "rating": "4.7",
+        "reviews": "2389",
+        "desc": "현재 별점 4.7점, 리뷰 2389개를 가진 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용! 건조+분쇄 방식 2L, 본체+건조통+활성탄 필터 구성.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "음쓰 버릴일 없어서 편리함"
+          },
+          {
+            "rating": 5,
+            "text": "돌아가도 무조건 음쓰처리는 쿠쿠임"
+          },
+          {
+            "rating": 5,
+            "text": "음식물 냄새로부터 자유로워졌어요."
+          }
+        ],
+        "five_star_pct": "87",
+        "trend": "'음식물처리기' 인기 검색어 9위"
+      },
+      "text": "쿠팡 상품평만 2,389개에 52% 할인 중인 음식물처리기 소식이에요.\n\n음식물처리기 고를 때는 복잡한 설치 공사가 필요한지, 건조와 분쇄가 한 번에 되는지 따져보는 게 좋은데요.\n\n쿠쿠 에코웨일(CFD-ENL201DCGW)은 별도 설치가 필요 없는 2L 건조+분쇄 방식 가정용 제품이에요.\n\n구매자 후기 중 \"음식물 냄새로부터 자유로워졌어요.\"라는 평도 있네요. 쿠팡 평점 4.7점에 별 5개 비율은 87%입니다.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "price_check",
+      "script": {
+        "title": "정가 64만원이 30만원대? 쿠쿠 음식물처리기 반값 할인 #shorts",
+        "hook": "64만원이 30만원대?",
+        "hook_highlight": "30만원대",
+        "scenes": [
+          {
+            "caption": "64만원이 30만원대?",
+            "highlight": "30만원대",
+            "narration": "정가 64만 원대 음식물처리기가 지금 52% 할인해서 30만 원대예요!",
+            "type": "normal"
+          },
+          {
+            "caption": "고를 때 기준은?",
+            "highlight": "고를 때 기준",
+            "narration": "음식물처리기 고를 땐 용량과 설치가 편한지 꼭 따져봐야 하는데요.",
+            "type": "normal"
+          },
+          {
+            "caption": "설치 없는 2L 용량",
+            "highlight": "설치 없는",
+            "narration": "쿠쿠 에코웨일은 복잡한 설치 없이 코드만 꽂아 쓰는 2리터 건조분쇄 방식이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "쿠팡 평점 4.7점에 실제 후기 중에 \"음식물 냄새로부터 자유로워졌어요.\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "프로필 링크 10번",
+            "highlight": "10번",
+            "narration": "한 달 1,000명 이상 구매한 인기템! 가격은 바뀔 수 있으니 프로필 링크에서 10번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "정가 649,000원에서 52% 할인 중인 쿠쿠 에코웨일 건조분쇄 음식물처리기!\n설치가 필요 없는 2L 용량으로 매일 번거로운 음식물 쓰레기 고민을 덜어보세요.\n가격 및 할인 정보는 변동될 수 있습니다.",
+        "hashtags": [
+          "#음식물처리기",
+          "#쿠쿠음식물처리기",
+          "#쿠쿠에코웨일",
+          "#음식물처리기추천",
+          "#가정용가전",
+          "#살림템"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "아이가 장난감 정리 안 할 때 무작정 화내기보다 방법만 살짝 바꿔보세요.\n\n초록색 상자에는 공룡을, 노란색 상자에는 블록을 넣자고 구역을 정해주면 놀이처럼 받아들여요.\n\n어디에 넣어야 할지 기준이 생기니까 아이 혼자서도 척척 정리하기 시작하더라고요.\n\n오늘부터 정리 구역 이름 붙이기 도전해보세요.",
+      "photo_query": "kids toy storage",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "가방 속에 굴러다니는 립밤, 다 써갈 때쯤 절대 버리지 마세요.\n\n면봉이나 브러시로 안쪽 깊숙이 남은 양을 긁어모으면 생각보다 며칠은 더 쓸 수 있어요.\n\n자잘한 실밥을 정리하거나 손톱 주변 거스러미를 잠재울 때 바세린 대신 쓰기도 좋답니다.\n\n자주 쓰는 소지품들 알뜰하게 쓰는 나만의 작은 루틴이에요.",
+      "photo_query": "lip balm cosmetics",
+      "done": false
     },
     {
       "kind": "link",
@@ -297,310 +525,58 @@
         "five_star_pct": "85",
         "trend": "'핫팩' 인기 검색어 4위"
       },
-      "text": "이번 주 네이버 쇼핑 스포츠/레저 분야 인기 검색어 4위가 '핫팩'이네요. 8만 개가 넘는 후기를 가진 해피데이 포켓용 핫팩 소식 가져왔어요.\n\n핫팩은 지속력과 온열감이 가장 중요하죠. 이 제품은 구매자 후기 대부분이 '오래 유지돼요', '후끈후끈해요'라고 입을 모으는 게 특징이에요.\n\n쿠팡 평점 4.7점에 별 5개 비율이 85%나 되고, 한 달간 4천 명 넘게 선택한 인기템이기도 합니다. 가격은 8천 원이에요.\n\n구매자 후기 중 \"따뜻하게 해드리리라 ㅎ\"라는 평처럼 올겨울 든든하게 챙기기 좋은 가성비템을 찾으신다면 참고해보세요.\n\n링크는 답글에 둘게요.",
-      "done": true,
-      "format": "before_after",
-      "script": {
-        "title": "상품평 8만 개 넘은 해피데이 핫팩 #shorts",
-        "hook": "상품평 8만 개 돌파",
-        "hook_highlight": "상품평 8만 개",
-        "scenes": [
-          {
-            "caption": "요즘 제일 핫한",
-            "highlight": "제일 핫한",
-            "narration": "요즘 네이버에서 많이 찾는 핫팩! 이번 주 스포츠 레저 분야 인기 검색어 4위래요.",
-            "type": "normal"
-          },
-          {
-            "caption": "추위 버티기 힘든 날",
-            "highlight": "힘든 날",
-            "narration": "영하 날씨에 주머니 속 차가운 손 그대로 버티고 계시나요?",
-            "type": "normal"
-          },
-          {
-            "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "실제 구매자 후기 중에 \"따뜻하게 해드리리라 ㅎ\" 이런 후기가 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "오래가는 따뜻함",
-            "highlight": "오래가는",
-            "narration": "해피데이 따뜻해 포켓용 핫팩 100g, 20개입! 후기 대부분이 오래 유지되고 후끈후끈해요.",
-            "type": "normal"
-          },
-          {
-            "caption": "다들 고르는 이유",
-            "highlight": "고르는 이유",
-            "narration": "쿠팡 평점 4.7점에 상품평이 8만 6천 개가 넘고, 한 달간 4천 명 이상이 구매했어요. 별 5개 비율도 85%나 돼요.",
-            "type": "normal"
-          },
-          {
-            "caption": "지금 8,000원",
-            "highlight": "8,000원",
-            "narration": "가격은 8,000원이고요, 가격은 바뀔 수 있어요. 프로필 링크에서 5번 확인하세요!",
-            "type": "normal"
-          }
-        ],
-        "description": "추운 날씨 필수품 해피데이 포켓용 핫팩! 후기와 평점으로 검증된 따뜻함을 만나보세요.",
-        "hashtags": [
-          "#핫팩",
-          "#손핫팩",
-          "#포켓핫팩",
-          "#겨울필수템",
-          "#해피데이핫팩",
-          "#추위대비"
-        ]
-      },
-      "url": "텔레그램 전송 (직접 게시)"
-    },
-    {
-      "kind": "tip",
-      "text": "아이 옷에 묻은 과일 얼룩, 지우기 힘들죠.\n\n뜨거운 물로 빨면 오히려 단백질이 익어서 더 안 지워진다는 사실 아시나요?\n\n먼저 주방세제와 식초를 1:1로 섞어 톡톡 두드려보세요.\n\n그 후 미지근한 물에 살살 헹궈내면 거짓말처럼 깨끗해진답니다.",
-      "photo_query": "laundry stain",
-      "done": false
-    },
-    {
-      "kind": "tip",
-      "text": "새로 산 가죽 가방, 비 오는 날 정말 아찔하죠.\n\n외출하기 전 투명한 가죽 전용 방수 스프레이를 미리 뿌려두세요.\n\n물방울이나 오염 물질이 스며들지 않고 겉에서 톡 튕겨 나간답니다.\n\n아끼는 가잡을 오래 쓰는 아주 간단한 방법이에요.",
-      "photo_query": "leather bag",
-      "done": false
-    },
-    {
-      "kind": "link",
-      "number": 8,
-      "product": {
-        "keyword": "물티슈",
-        "category": "출산/육아",
-        "trend_rank": 6,
-        "search_url": "https://www.coupang.com/np/search?q=%EB%AC%BC%ED%8B%B0%EC%8A%88",
-        "partner_url": "https://link.coupang.com/a/iVqp569wv6",
-        "notes": "",
-        "price": "10890",
-        "name": "코멧 오리지널 유아용 아기물티슈 캡형",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280396506231797-4806874f-338a-4722-9d06-e05fefa2baff.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1842237182043989-10577c8b-e083-45e3-afee-af002c54d54f.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1839180843320119-ccf52345-f883-4194-998d-9add3721f86a.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280411951926949-3681fab3-309f-43c2-84df-a7a19335b9de.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2281085075775295-7f9763b9-8487-4643-a3c9-37d750e05a42.jpg"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/188227098",
-        "brand": "코멧",
-        "list_price": "18000",
-        "rating": "4.8",
-        "reviews": "492638",
-        "desc": "현재 별점 4.8점, 리뷰 492638개를 가진 코멧 오리지널 유아용 아기물티슈 캡형! 50g x 100매 x 10개 구성.",
-        "buyers": "한 달간 10만명 이상 구매했어요",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "가성비 좋은 물티슈!"
-          },
-          {
-            "rating": 5,
-            "text": "물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!"
-          },
-          {
-            "rating": 5,
-            "text": "육아 필수 기본 물티슈"
-          }
-        ],
-        "survey": [
-          {
-            "q": "편리성",
-            "a": "아주 편리해요",
-            "n": 81,
-            "tot": 100
-          },
-          {
-            "q": "향 만족도",
-            "a": "아주만족해요",
-            "n": 62,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "85",
-        "trend": "'물티슈' 인기 검색어 6위"
-      },
-      "text": "이번 주 네이버 쇼핑 출산/육아 인기 검색어 6위에 오른 물티슈 소식이에요.\n\n물티슈 고를 때는 많은 사람들이 쓰고 평점이 좋은지, 그리고 가성비가 괜찮은지 살펴보게 되죠.\n\n코멧 오리지널 유아용 아기물티슈 캡형은 쿠팡 평점 4.8점, 상품평 492,638개를 기록 중인 상품이에요. 한 달간 10만명 이상 구매했어요.\n\n가격은 정가 18,000원에서 지금 10,890원으로 39% 할인 중이랍니다.\n\n구매자 후기 중 \"가성비 좋은 물티슈!\"라는 평이 있어요.\n\n링크는 답글에 둘게요",
+      "text": "이번 주 네이버 쇼핑 스포츠/레저 분야 인기 검색어 4위가 바로 '핫팩'이네요.\n\n겨울철 핫팩 고를 때는 지속력과 온열감을 꼭 확인해야 하는데요. 오늘 소개할 해피데이 포켓용 핫팩은 이 두 가지 기준에서 반응이 좋습니다.\n\n쿠팡 상품평만 8만 6천 개가 넘고, 별 5개 비율이 85%에 달해요. 한 달간 4천 명 이상이 구매할 정도로 많이 찾으시네요.\n\n후기 대부분이 오래 유지되고 후끈후끈하다는 평이라 안심이 됩니다. 구매자 후기 중 \"따뜻한 가성비 필수템\"이라는 의견도 눈에 띄네요.\n\n가격은 8,000원이고 20개가 들어있어 부담 없이 사용하기 좋습니다.\n\n링크는 답글에 둘게요.",
       "done": false,
-      "format": "dont_buy_instead",
+      "format": "top3_points",
       "script": {
-        "title": "물티슈 아무거나 사면 후회하는 이유 #shorts",
-        "hook": "물티슈 아무거나 사면 후회해요",
-        "hook_highlight": "아무거나 사면 후회",
+        "title": "리뷰 8만 개 돌파한 국민 핫팩 20개 8천원대 #shorts",
+        "hook": "리뷰만 8만 개 넘는 핫팩",
+        "hook_highlight": "리뷰만 8만 개",
         "scenes": [
           {
-            "caption": "물티슈 아무거나 사면 후회해요",
-            "highlight": "후회해요",
-            "narration": "물티슈 아무거나 사면 진짜 후회해요. 얇고 찢어지면 짜증 나잖아요.",
+            "caption": "리뷰 8만 6천 개?",
+            "highlight": "8만 6천 개",
+            "narration": "리뷰만 8만 6천 개가 넘게 달린 핫팩이 있어요.",
             "type": "normal"
           },
           {
-            "caption": "요즘 제일 많이 찾는 물티슈",
-            "highlight": "제일 많이 찾는",
-            "narration": "요즘 네이버 쇼핑 '출산/육아' 분야에서 '물티슈' 검색어가 인기 검색어 6위일 정도로 다들 꼼꼼히 고르는데요.",
-            "type": "normal"
-          },
-          {
-            "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "실제 구매자 후기 중에 \"육아 필수 기본 물티슈\" 그리고 \"물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!\" 이런 후기가 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "입소문 난 이유",
-            "highlight": "입소문 난 이유",
-            "narration": "쿠팡 평점 4.8점에 상품평이 49만 개가 넘고, 별 5개 비율도 85%나 돼요. 후기 설문을 보면 편리성이나 향 만족도 모두 아주 만족한다는 평이 대부분이래요.",
-            "type": "normal"
-          },
-          {
-            "caption": "지금 엄청난 할인",
-            "highlight": "엄청난 할인",
-            "narration": "코멧 오리지널 유아용 아기물티슈 캡형 찾아보면, 정가 18,000원에서 지금 10,890원으로 39% 할인 중이에요. 가격은 바뀔 수 있어요.",
-            "type": "normal"
-          },
-          {
-            "caption": "한 달간 10만명 이상 구매",
-            "highlight": "10만명 이상",
-            "narration": "쿠팡 상품 페이지에 한 달간 10만 명 이상 구매했어요 라고 표시되어 있으니까, 프로필 링크에서 8번 확인하세요.",
-            "type": "normal"
-          }
-        ],
-        "description": "물티슈 고를 때 후회하지 않는 선택! 후기와 평점으로 검증된 코멧 아기물티슈 할인 정보를 확인해보세요.",
-        "hashtags": [
-          "#물티슈",
-          "#아기물티슈",
-          "#코멧물티슈",
-          "#육아필수템",
-          "#출산육아",
-          "#쇼핑쇼츠"
-        ]
-      }
-    },
-    {
-      "kind": "tip",
-      "text": "환절기만 되면 뒤집어지는 피부, 원인이 뭐라고 생각하시나요?\n\n화장품을 싹 바꾸기 전에 매일 쓰는 베개 피부터 자주 세탁해 보세요.\n\n우리가 잠자는 동안 흘리는 땀과 노폐물이 생각보다 훨씬 많거든요.\n\n일주일에 두 번만 바꿔줘도 피부 트러블이 눈에 띄게 줄어들어요.",
-      "photo_query": "clean bedroom",
-      "done": false
-    },
-    {
-      "kind": "tip",
-      "text": "운동화 끈 매듭, 자꾸 풀려서 짜증난 적 없으신가요?\n\n매듭을 마지막에 한 번 더 감아서 묶는 '이중 매듭법'을 써보세요.\n\n걷거나 러닝을 할 때 절대 쉽게 풀리지 않아서 정말 편하답니다.\n\n사소하지만 일상의 스트레스를 확 줄여주는 꿀팁이에요.",
-      "photo_query": "sneaker laces",
-      "done": false
-    },
-    {
-      "kind": "link",
-      "number": 3,
-      "product": {
-        "keyword": "핸드크림",
-        "category": "화장품/미용",
-        "trend_rank": 2,
-        "search_url": "https://www.coupang.com/np/search?q=%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC",
-        "partner_url": "https://link.coupang.com/a/iVpZrV99yu",
-        "notes": "100ml 3개 구성 기준 가격(8,180원)이며 상품 페이지 기본 옵션은 10개 24,000원입니다.",
-        "price": "8180",
-        "name": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329800891449468-cfd2989e-3c6c-4b55-b4a6-ccefc3e210a1.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573701282162-1f699056-e08d-46e3-9907-5fe1214ccb10.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573775485357-f321aaf5-9fc2-4eb7-a09e-eec0465523ec.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573837557901-8f3d5f72-a647-4656-82f8-4605f30c68f1.jpg"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/9727610179",
-        "brand": "카밀",
-        "list_price": "21600",
-        "rating": "4.8",
-        "reviews": "52591",
-        "desc": "현재 별점 4.8점, 리뷰 52591개를 가진 카밀 핸드 앤 네일 크림 클래식! 100ml 3개 구성 8,180원. 지금 쿠팡에서 더 저렴하고 다양한 핸드크림 제품들을 확인해보세요.",
-        "buyers": "한 달간 500명 이상 구매했어요",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "보습력이 오래가서 너무 만족해요."
-          },
-          {
-            "rating": 5,
-            "text": "향도좋고 손이 건조하지가 않아요"
-          },
-          {
-            "rating": 5,
-            "text": "보습력도 흡수력도 향기도 만족스러워요!"
-          }
-        ],
-        "survey": [
-          {
-            "q": "향 만족도",
-            "a": "아주만족해요",
-            "n": 70,
-            "tot": 100
-          },
-          {
-            "q": "보습력",
-            "a": "아주 만족해요",
-            "n": 80,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "84",
-        "trend": "'핸드크림' 인기 검색어 2위"
-      },
-      "text": "이번 주 네이버 쇼핑 화장품/미용 인기 검색어 2위가 '핸드크림'이더라고요 🧴\n\n환절기라 손 관리템 고를 땐 후기 많은 상품이 기준이 되죠.\n\n카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성이 정가 21,600원에서 지금 8,180원으로 할인 중이에요.\n(상품 페이지 기본 옵션은 10개 24,000원이니 3개 구성을 꼭 확인하세요!)\n\n쿠팡 평점 4.8점, 상품평 52,591개에 한 달간 500명 이상 구매했다고 해요.\n\n구매자 후기 중 \"보습력이 오래가서 너무 만족해요.\"라는 평이 눈에 띄네요.\n\n링크는 답글에 둘게요",
-      "done": false,
-      "format": "price_check",
-      "script": {
-        "title": "정가 21,600원 카밀 핸드크림 지금 8,180원! #shorts",
-        "hook": "지금 62% 할인!",
-        "hook_highlight": "62% 할인",
-        "scenes": [
-          {
-            "caption": "요즘 인기 핸드크림",
-            "highlight": "인기 핸드크림",
-            "narration": "핸드크림이 이번 주 네이버 쇼핑 화장품 미용 분야 인기 검색어 2위예요.",
-            "type": "normal"
-          },
-          {
-            "caption": "구매 기준은?",
-            "highlight": "기준은?",
-            "narration": "100ml 3개 구성으로 넉넉하게 쓸 수 있는지 용량을 꼭 확인해보세요.",
+            "caption": "출근길 너무 춥죠",
+            "highlight": "너무 춥죠",
+            "narration": "요즘 출근길이나 야외 활동할 때 손 시려워서 고민이셨죠?",
             "type": "normal"
           },
           {
             "caption": "후기 보니까",
-            "highlight": "후기",
-            "narration": "실제 후기 중에 보습력이 오래가서 너무 만족해요 라는 평이 있어요.",
+            "highlight": "후기 보니까",
+            "narration": "실제 후기 보니까 \"따뜻한 가성비 필수템\", \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\"이라는 반응이 있네요.",
             "type": "reviews"
           },
           {
-            "caption": "다들 찾는 이유",
-            "highlight": "이유",
-            "narration": "상품평 5만 개가 넘고 쿠팡 평점 4.8점에 별 5개 비율이 84%나 돼요. 후기 대부분이 보습력과 향에 아주 만족한다고 해요.",
+            "caption": "오래 유지돼요",
+            "highlight": "오래 유지",
+            "narration": "후기 대부분이 오래 유지되고 후끈후끈하대요. 별 5개 비율도 85%나 돼요.",
             "type": "normal"
           },
           {
-            "caption": "정가 2만 원대",
-            "highlight": "2만 원대",
-            "narration": "정가 21,600원에서 지금 8,180원으로 62% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "caption": "20개 8,000원",
+            "highlight": "8,000원",
+            "narration": "100g짜리 20개에 8,000원이에요. 가격은 바뀔 수 있어요.",
             "type": "normal"
           },
           {
-            "caption": "프로필 링크 확인",
-            "highlight": "프로필 링크",
-            "narration": "한 달간 500명 이상이 구매한 카밀 핸드 앤 네일 크림 클래식, 지금 프로필 링크에서 3번 확인하세요.",
+            "caption": "프로필 5번 확인",
+            "highlight": "5번 확인",
+            "narration": "프로필 링크에서 5번 확인하세요!",
             "type": "normal"
           }
         ],
-        "description": "한 달간 500명 이상 구매한 카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성! 62% 할인된 가격으로 만나보세요.",
+        "description": "한 달에 4,000명 이상 구매하는 인기 핫팩! 100g 포켓용 20개 구성으로 올겨울 따뜻하게 준비해보세요.",
         "hashtags": [
-          "#카밀핸드크림",
-          "#핸드크림",
-          "#핸드크림추천",
-          "#카밀",
-          "#올영핸드크림",
-          "#뷰티쇼츠"
+          "#핫팩",
+          "#핫팩추천",
+          "#손핫팩",
+          "#겨울필수템",
+          "#가성비템"
         ]
       }
     }
