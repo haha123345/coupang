@@ -1,0 +1,560 @@
+{
+  "day": "2026-12-07",
+  "shorts": [
+    {
+      "number": 6,
+      "format": "before_after",
+      "product": {
+        "keyword": "스카프",
+        "category": "패션잡화",
+        "trend_rank": 5,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EC%B9%B4%ED%94%84",
+        "partner_url": "https://link.coupang.com/a/iVqocryr6G",
+        "notes": "",
+        "price": "7900",
+        "name": "JANE 여성 쁘띠 사각 스카프 2종 세트",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d9a8/1d19a39d152c44750223dd082490e66b4d726bc94a4272607ad1ea12338d.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5719/f119a4c86abddd3ac9ebc3f6a45c2ce6b473f4755e64360a493e4b50e461.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/92ff/9923565f1d01512f5006b24a5c88f855bd3c727b30773a204c1991fd087e.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5e2b/4ca6d6a0db763795f76aafa44827ef346d892933fcefbf468f99f939d305.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2576/9ab3273126649a413f812785802938e5d6dbd213fbecb5aa68dd7549e2bf.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6b9b/5abfb23c44150c26b2796c8e8c4b7179d694e40cac22a277deedbfc45d74.jpeg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/7830132859",
+        "list_price": "20000",
+        "rating": "4.6",
+        "reviews": "1298",
+        "desc": "현재 별점 4.6점, 리뷰 1298개를 가진 JANE 여성 쁘띠 사각 스카프 2종 세트! 지금 쿠팡에서 더 저렴하고 다양한 스카프 제품들을 확인해보세요.",
+        "buyers": "한 달간 400명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!"
+          },
+          {
+            "rating": 5,
+            "text": "가볍고 세련된 디자인으로 햇빛 알레르기 완화에 도움되요"
+          },
+          {
+            "rating": 5,
+            "text": "데일리룩에 우하함과 고급스러움"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 마음에 들어요",
+            "n": 78,
+            "tot": 100
+          },
+          {
+            "q": "소재",
+            "a": "상세페이지의 소재와 같아요",
+            "n": 79,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "75",
+        "trend": "'스카프' 인기 검색어 5위"
+      },
+      "script": {
+        "title": "정가 2만 원이 7천 원대? 쁘띠 스카프 2종 #shorts",
+        "hook": "정가 2만원이 7천원대?",
+        "hook_highlight": "7천원대?",
+        "scenes": [
+          {
+            "caption": "정가 2만원이 7천원대?",
+            "highlight": "7천원대?",
+            "narration": "요즘 많이 찾는 스카프, 2종 세트 정가 2만 원이 지금 60% 할인 중이에요!",
+            "type": "normal"
+          },
+          {
+            "caption": "밋밋한 데일리룩 고민 끝",
+            "highlight": "밋밋한 데일리룩",
+            "narration": "기본 티셔츠만 입으면 목이 허전하고 스타일이 심심해 보일 때 많으셨죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "분위기 확 살아나요",
+            "highlight": "분위기",
+            "narration": "쁘띠 스카프 하나만 툭 둘러줘도 분위기가 확 살아나고, 후기 대부분도 디자인이 마음에 쏙 든대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 중에 \"가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!\" 이런 후기도 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "평점 4.6점 7,900원",
+            "highlight": "7,900원",
+            "narration": "평점 4.6점에 별 5개 비율이 75%나 돼요. 2종 세트에 7천9백 원인데 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 6번 확인",
+            "highlight": "6번 확인",
+            "narration": "프로필 링크에서 6번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "밋밋한 옷차림에 가볍게 두르기 좋은 쁘띠 사각 스카프 2종 세트!\n정가 20,000원에서 60% 할인된 7,900원에 만나보세요.\n자세한 정보는 프로필 링크에서 확인하실 수 있습니다.",
+        "hashtags": [
+          "#스카프",
+          "#쁘띠스카프",
+          "#데일리룩",
+          "#스카프코디",
+          "#패션잡화",
+          "#가성비패션"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 2,
+      "format": "dont_buy_instead",
+      "product": {
+        "keyword": "텀블러",
+        "category": "생활/건강",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%85%80%EB%B8%94%EB%9F%AC",
+        "partner_url": "https://link.coupang.com/a/iVpYtDfOeG",
+        "notes": "",
+        "price": "9690",
+        "name": "코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/343203829411945-aeed7fa8-cc6a-46d0-85e7-e99fe822acae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5212458774952297-5768a8fd-103f-4290-81a0-da726189e06b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756365015-ba39b08a-f412-49f7-b350-e3dc4896cb95.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875335739066-fef1c858-faab-4dc3-a723-b39bf3f1c4d4.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756127416-4fa7a595-223b-4c46-815c-40c197072789.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875505940427-8dec0727-929d-4aa9-b80e-fdc32a6a4bb8.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/2057731929",
+        "brand": "코멧",
+        "list_price": "15400",
+        "rating": "4.7",
+        "reviews": "20151",
+        "desc": "현재 별점 4.7점, 리뷰 20151개를 가진 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔! 지금 쿠팡에서 더 저렴하고 다양한 텀블러/쉐이커 제품들을 확인해보세요.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "기성비 최고 왜 1등인지 알거같음"
+          },
+          {
+            "rating": 5,
+            "text": "대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러"
+          },
+          {
+            "rating": 5,
+            "text": "대용량 텀블러 차가움이 오래가요!"
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'텀블러' 인기 검색어 2위"
+      },
+      "script": {
+        "title": "상품평 2만개 터진 9천원대 대용량 텀블러 #shorts",
+        "hook": "상품평 2만개 터진 텀블러",
+        "hook_highlight": "2만개",
+        "scenes": [
+          {
+            "caption": "텀블러 잘못 사면 후회",
+            "highlight": "잘못 사면 후회",
+            "narration": "텀블러 따로 사고 손잡이랑 빨대까지 따로 사서 돈 더 들인 적 있으신가요?",
+            "type": "normal"
+          },
+          {
+            "caption": "풀구성 실용 텀블러",
+            "highlight": "풀구성",
+            "narration": "코멧 진공 스테인리스 텀블러는 손잡이에 빨대 뚜껑, 빨대, 빨대솔까지 풀세트로 다 들어있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "실제 구매자 후기는?",
+            "highlight": "구매자 후기",
+            "narration": "구매자 후기 중에 \"대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러\"라는 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "별 5개 비율이 85%",
+            "highlight": "85%",
+            "narration": "이번 주 네이버 인기 검색어 2위 카테고리 제품으로, 쿠팡 상품평만 2만 개가 넘고 별 5개 비율이 85%나 돼요.",
+            "type": "normal"
+          },
+          {
+            "caption": "37% 할인 9,690원",
+            "highlight": "9,690원",
+            "narration": "정가 15,400원에서 37% 할인해 지금 9,690원이에요. 가격은 바뀔 수 있으니 프로필 링크에서 2번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "손잡이, 빨대 뚜껑, 빨대, 빨대솔까지 알찬 풀구성으로 챙겨주는 코멧 진공 스테인리스 텀블러! 인기 검색어 2위 텀블러 카테고리의 가성비 아이템을 만나보세요.",
+        "hashtags": [
+          "#텀블러",
+          "#코멧텀블러",
+          "#대용량텀블러",
+          "#텀블러추천",
+          "#가성비텀블러"
+        ]
+      },
+      "done": false
+    }
+  ],
+  "threads": [
+    {
+      "kind": "tip",
+      "text": "블라인드 먼지 닦기, 이제 문지르지 마세요.\n\n집에 있는 오래된 양말에 젓가락을 끼워보세요.\n\n양말에 물이나 중성세제를 살짝 묻히고요.\n\n블라인드 살을 슥슥 훑어내리면 끝입니다.\n\n한 번에 위아래 먼지가 동시에 닦여서 엄청 편해요.\n\n청소 시간이 반으로 줄어드는 소소한 방법이랍니다.",
+      "photo_query": "cleaning blinds",
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
+    },
+    {
+      "kind": "tip",
+      "text": "스마트폰 충전이 자꾸 느려진다면 주목.\n\n충전기 탓을 하기 전에 단자 안을 먼저 보세요.\n\n주머니에 넣고 다니면서 생긴 먼지가 꽉 차 있을 수 있어요.\n\n이쑤시개나 부드러운 칫솔로 살살 파내면 숨어있던 먼지가 엄청 나와요.\n\n이것만 해도 충전 속도가 원래대로 돌아온답니다.",
+      "photo_query": "cleaning phone port",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 10,
+      "product": {
+        "keyword": "음식물처리기",
+        "category": "디지털/가전",
+        "trend_rank": 9,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVqseaBok0",
+        "notes": "건조+분쇄 방식 2L, 설치가 필요 없는 가정용입니다.",
+        "price": "306900",
+        "name": "쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167241925197175-c3cff543-57b4-4036-856c-e6ba8a6f0fd7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65689044541602-6b4b5180-a844-4c09-9b1e-e9307616c786.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65719390737953-13a871c9-9079-49e9-801e-4455bf5634dc.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363458907052-9b1d8550-fb3f-4fcd-b4a7-6b08b3b1c5ae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363357615972-a721bbd6-3093-495f-9677-c804b395d3fa.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/653933206536248-e0e37240-3b60-4232-907a-a94bc05e8cba.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9173598865",
+        "brand": "쿠쿠",
+        "list_price": "649000",
+        "rating": "4.7",
+        "reviews": "2389",
+        "desc": "현재 별점 4.7점, 리뷰 2389개를 가진 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용! 건조+분쇄 방식 2L, 본체+건조통+활성탄 필터 구성.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "음쓰 버릴일 없어서 편리함"
+          },
+          {
+            "rating": 5,
+            "text": "돌아가도 무조건 음쓰처리는 쿠쿠임"
+          },
+          {
+            "rating": 5,
+            "text": "음식물 냄새로부터 자유로워졌어요."
+          }
+        ],
+        "five_star_pct": "87",
+        "trend": "'음식물처리기' 인기 검색어 9위"
+      },
+      "text": "이번 주 네이버 쇼핑 디지털/가전 인기 검색어 9위에 올라온 '음식물처리기'.\n\n가정용으로 고를 때는 별도 설치 부담이 없는지, 처리 방식과 용량이 적당한지 확인하는 것이 좋습니다.\n\n'쿠쿠 에코웨일 건조분쇄 음식물처리기(CFD-ENL201DCGW)'는 별도 설치가 필요 없는 2L 건조+분쇄 방식 가정용 제품입니다.\n\n정가 649,000원에서 52% 할인된 306,900원에 판매 중이며, 쿠팡 상품평 2,389개에 평점 4.7점을 기록하고 있어요. 한 달간 1,000명 이상 구매한 제품이기도 합니다. 🗑️\n\n구매자 후기 중 \"음식물 냄새로부터 자유로워졌어요.\"라는 의견도 있습니다.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "price_check",
+      "script": {
+        "title": "정가 64만 원이 30만 원대? 음식물처리기 #shorts",
+        "hook": "정가 64만 원이 반값 이하?",
+        "hook_highlight": "반값 이하",
+        "scenes": [
+          {
+            "caption": "정가 64만 원이 반값 이하?",
+            "highlight": "반값 이하",
+            "narration": "정가 64만 원짜리가 지금 52% 할인해서 30만 원대라고요?",
+            "type": "normal"
+          },
+          {
+            "caption": "여름철 음쓰 냄새 지옥",
+            "highlight": "음쓰 냄새",
+            "narration": "날씨 더워지면 음식물 쓰레기 냄새랑 날파리 때문에 스트레스받으셨죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "설치 없는 2L 건조분쇄",
+            "highlight": "설치 없는",
+            "narration": "음식물처리기 고를 땐 용량이랑 설치 방식을 봐야 하는데, 이건 설치 없이 쓰는 2리터 건조분쇄 방식이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "쿠팡 별 5개 비율이 87%인데 후기 보면 \"음식물 냄새로부터 자유로워졌어요.\", \"음쓰 버릴일 없어서 편리함\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "한 달 천 명 구매",
+            "highlight": "천 명 구매",
+            "narration": "평점 4.7점에 한 달간 1,000명 이상 구매한 쿠쿠 에코웨일입니다. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "10번에서 확인!",
+            "highlight": "10번",
+            "narration": "프로필 링크에서 10번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "정가 64만 원대에서 52% 할인 중인 쿠쿠 에코웨일 음식물처리기!\n설치 없이 간편하게 쓰는 2L 건조분쇄형 가정용 가전입니다.\n가격 및 상세 스펙은 영상 설명란 및 프로필 링크에서 확인해 보세요.",
+        "hashtags": [
+          "#음식물처리기",
+          "#쿠쿠음식물처리기",
+          "#에코웨일",
+          "#음쓰처리기",
+          "#주방가전",
+          "#살림템",
+          "#쇼츠"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "새 운동화 사면 뒤꿈치 까질까 봐 조마조마하죠.\n\n길들인다고 고생하지 말고 드라이기를 꺼내보세요.\n\n두꺼운 양말을 신고 신발을 신은 상태에서요.\n\n발이 아픈 뒤꿈치 쪽에 따뜻한 바람을 1분 정도 쏘여주세요.\n\n열이 식을 때까지 신고 있으면 가죽이 발 모양에 맞춰 늘어난답니다.",
+      "photo_query": "stretching shoes",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "건조기 돌리고 나서 옷에서 꿉꿉한 냄새 난 적 있나요?\n\n필터 청소를 눈에 보이는 먼지만 떼고 끝내서 그럴 수 있어요.\n\n필터망을 흐르는 물에 가볍게 씻어주기만 해도 냄새가 싹 사라진답니다.\n\n미세한 세제 찌꺼기나 먼지가 쌓여서 냄새의 원인이 되거든요.\n\n오늘 밤엔 필터 물세탁 한 번 해보세요.",
+      "photo_query": "dryer filter",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 7,
+      "product": {
+        "keyword": "발열조끼",
+        "category": "스포츠/레저",
+        "trend_rank": 6,
+        "search_url": "https://www.coupang.com/np/search?q=%EB%B0%9C%EC%97%B4%EC%A1%B0%EB%81%BC",
+        "partner_url": "https://link.coupang.com/a/iW30oqycii",
+        "notes": "USB 보조배터리(별매)를 USB 케이블로 연결해 쓰는 20구역 열선 조끼입니다. 3단계 온도조절과 앞뒤 개별 제어가 되고, KC 자율안전확인(PFg-20223) 제품입니다.",
+        "price": "29520",
+        "name": "Mosashoe 발열조끼 20구역 열선조끼 USB/DC 겨울 방한 발열 바이크 등산 골프 조끼",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/176f/5f1d4985b983d1aec58626ab1b406751b7ecaf9d9f491b2c3dfefb01287e.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c9f/ece353c8accb2c5fbf6e186dfcc9a4eafbaa603364fc4340580fd7e375e8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3776/55cd4fd3c06afaec93b01ea42d0b63f2b7bfdbbba5eaf28548ac77193fa7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/30b3/605249e6b4ea960dad8f7a2b7b79447ea1f37d7ce93f1ed2c7db782c7e94.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45dc/da1be9a356f8088205c91dad0df05e57f6ab16ddd0d8d9c9bf4dfb0c74b3.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/df4b/a56ccff343a11862270aac2c0dface06f02878df8bd77980200737403e03.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/8442643565",
+        "brand": "Mosashoe",
+        "list_price": "100000",
+        "rating": "4.5",
+        "reviews": "761",
+        "desc": "현재 별점 4.5점, 리뷰 761개를 가진 Mosashoe 발열조끼 20구역 열선조끼! 20구역 열선에 3단계 온도조절, 앞뒤 개별 제어가 되는 USB/DC 겨울 방한 조끼입니다.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "앞뒤 온도 조절이 따로 돼서 더 좋아요"
+          },
+          {
+            "rating": 5,
+            "text": "가격 대비 성능이 좋아 가성비가 뛰어나요"
+          },
+          {
+            "rating": 5,
+            "text": "열선이 20구역으로 넓게 분포돼 금방 따뜻해져요"
+          }
+        ],
+        "survey": [
+          {
+            "q": "사이즈",
+            "a": "정사이즈예요",
+            "n": 77,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "화면과 같아요",
+            "n": 68,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "81",
+        "trend": "'발열조끼' 인기 검색어 6위"
+      },
+      "text": "'발열조끼'가 이번 주 네이버 쇼핑 스포츠/레저 검색어 6위에 올랐네요.\n\n겨울 발열조끼를 고를 땐 열선 구역이 넓은지, 앞뒤 온도 조절이 따로 되는지 따져보는 게 좋아요.\n\nMosashoe 발열조끼는 20구역 열선에 3단계 온도 조절과 앞뒤 개별 제어가 되는 KC 인증 제품이에요. (보조배터리 별매)\n\n후기 대부분이 정사이즈이고 화면과 같다고 해요.\n구매자 후기 중 \"앞뒤 온도 조절이 따로 돼서 더 좋아요\"라는 내용도 있네요.\n\n정가 100,000원에서 70% 할인되어 29,520원에 올라와 있어요.\n\n링크는 답글에 둘게요!",
+      "done": false,
+      "format": "top3_points",
+      "script": {
+        "title": "정가 10만원 발열조끼가 2만원대? 20구역 열선조끼 #shorts",
+        "hook": "정가 10만 원이 2만 원대?",
+        "hook_highlight": "2만 원대",
+        "scenes": [
+          {
+            "caption": "70% 폭풍 할인중",
+            "highlight": "70% 폭풍 할인",
+            "narration": "정가 10만 원짜리 발열조끼가 지금 70% 할인해서 2만 9천 원대예요!",
+            "type": "normal"
+          },
+          {
+            "caption": "겨울 야외활동 추위",
+            "highlight": "추위",
+            "narration": "등산이나 골프, 라이딩 갈 때 옷을 겹겹이 입어도 춥고 둔하셨죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "20구역 열선 체온업",
+            "highlight": "20구역 열선",
+            "narration": "모사슈 발열조끼는 20구역 열선에 앞뒤 개별 온도 조절까지 가능한 방한 조끼예요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 보면 \"열선이 20구역으로 넓게 분포돼 금방 따뜻해져요\"라는 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "평점 4.5점 인정",
+            "highlight": "평점 4.5점",
+            "narration": "네이버 인기 검색어 6위에 쿠팡 평점 4.5점! 후기 대부분이 정사이즈라네요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 7번 확인",
+            "highlight": "7번 확인",
+            "narration": "가격은 바뀔 수 있으니 지금 바로 프로필 링크에서 7번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "20구역 넓은 열선과 앞뒤 개별 온도 조절이 가능한 모사슈 발열조끼!\n70% 할인 특가 기회를 놓치지 마세요.\n프로필 링크 7번에서 상품 정보를 확인하실 수 있습니다.",
+        "hashtags": [
+          "#발열조끼",
+          "#열선조끼",
+          "#겨울방한용품",
+          "#등산조끼",
+          "#골프조끼",
+          "#가성비발열조끼",
+          "#Mosashoe"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "환절기만 되면 피부가 푸석해서 고민이시죠.\n\n비싼 크림을 여러 개 바르는 것보다 기초를 바르는 방법을 바꿔보세요.\n\n스킨케어를 할 때 흡수시킬 시간을 조금씩 주는 거예요.\n\n바르고 바로 다음 단계로 넘어가면 겉돌기만 하거든요.\n\n손바닥의 온기로 지긋이 감싸며 흡수시켜보세요.",
+      "photo_query": "skincare routine",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 3,
+      "product": {
+        "keyword": "핸드크림",
+        "category": "화장품/미용",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC",
+        "partner_url": "https://link.coupang.com/a/iVpZrV99yu",
+        "notes": "100ml 3개 구성 기준 가격(8,180원)이며 상품 페이지 기본 옵션은 10개 24,000원입니다.",
+        "price": "8180",
+        "name": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329800891449468-cfd2989e-3c6c-4b55-b4a6-ccefc3e210a1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573701282162-1f699056-e08d-46e3-9907-5fe1214ccb10.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573775485357-f321aaf5-9fc2-4eb7-a09e-eec0465523ec.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573837557901-8f3d5f72-a647-4656-82f8-4605f30c68f1.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9727610179",
+        "brand": "카밀",
+        "list_price": "21600",
+        "rating": "4.8",
+        "reviews": "52591",
+        "desc": "현재 별점 4.8점, 리뷰 52591개를 가진 카밀 핸드 앤 네일 크림 클래식! 100ml 3개 구성 8,180원. 지금 쿠팡에서 더 저렴하고 다양한 핸드크림 제품들을 확인해보세요.",
+        "buyers": "한 달간 500명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "보습력이 오래가서 너무 만족해요."
+          },
+          {
+            "rating": 5,
+            "text": "향도좋고 손이 건조하지가 않아요"
+          },
+          {
+            "rating": 5,
+            "text": "보습력도 흡수력도 향기도 만족스러워요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "향 만족도",
+            "a": "아주만족해요",
+            "n": 70,
+            "tot": 100
+          },
+          {
+            "q": "보습력",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "84",
+        "trend": "'핸드크림' 인기 검색어 2위"
+      },
+      "text": "상품평만 52,591개가 적힌 '핸드크림'은 이번 주 네이버 쇼핑 화장품/미용 분야 인기 검색어 2위인데요.\n\n일상에서 쓸 핸드크림을 고를 땐 지속되는 보습력과 향 만족도를 함께 체크해 보는 게 좋습니다.\n\n'카밀 핸드 앤 네일 크림 클래식'은 후기 대부분이 보습력과 향에 아주 만족한다고 평가한 제품이에요.\n\n구매자 후기 중 \"보습력도 흡수력도 향기도 만족스러워요!\"라는 내용도 있습니다.\n\n지금 100ml 3개 구성 기준 62% 할인된 8,180원에 확인돼요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "before_after",
+      "script": {
+        "title": "리뷰 5만 개 폭발한 카밀 핸드크림 62% 할인 #shorts",
+        "hook": "리뷰만 5만 개!",
+        "hook_highlight": "5만 개",
+        "scenes": [
+          {
+            "caption": "리뷰 5만 개 폭발!",
+            "highlight": "5만 개",
+            "narration": "쿠팡 상품평만 5만 2천 개가 넘게 달린 핸드크림이 지금 무려 62% 할인 중이에요!",
+            "type": "normal"
+          },
+          {
+            "caption": "손끝 쩍쩍 갈라질 때",
+            "highlight": "쩍쩍 갈라질 때",
+            "narration": "요즘 손 씻고 나면 금방 건조하고 쩍쩍 갈라져서 많이 불편하셨죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 후기는?",
+            "highlight": "구매자 후기",
+            "narration": "실제 구매자 후기 중에 \"보습력이 오래가서 너무 만족해요.\" \"향도좋고 손이 건조하지가 않아요\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "후기 대부분 만족!",
+            "highlight": "대부분 만족",
+            "narration": "실제로 후기 대부분이 보습력과 향에 아주 만족한다고 하고, 별 5개 비율도 84%나 돼요!",
+            "type": "normal"
+          },
+          {
+            "caption": "3개 8천 원대 특가",
+            "highlight": "8천 원대",
+            "narration": "정가 2만 1600원인데 100ml 3개에 지금 8180원입니다. 가격은 바뀔 수 있으니 프로필 링크에서 3번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "리뷰 5만 개 이상 증명된 카밀 핸드 앤 네일 크림 클래식 100ml 3개 세트 할인 정보입니다. 가격은 변동될 수 있으니 프로필 링크에서 확인해 보세요.",
+        "hashtags": [
+          "#카밀핸드크림",
+          "#핸드크림추천",
+          "#핸드크림",
+          "#보습크림",
+          "#쿠팡추천템"
+        ]
+      }
+    }
+  ]
+}
