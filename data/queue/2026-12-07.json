@@ -359,7 +359,8 @@
       "kind": "tip",
       "text": "여러분은 외투\n한 번 입고 어디에 두시나요.\n\n스타일러에 바로 넣자니\n전기세가 살짝 걱정되고\n의자 등에 걸쳐두면\n방이 금방 지저분해지죠.\n\n다들 공간 활용\n어떻게 하고 계시나요?",
       "photo_query": "cozy hallway coat",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
