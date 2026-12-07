@@ -237,7 +237,8 @@
       "kind": "tip",
       "text": "가전제품 먼지 털 때\n깃털 먼지 털이개 쓰면\n공기 중에 다 날려요.\n\n차라리 물에 적신\n극세사 타올로 싹 닦는 게\n훨씬 깔끔하더라고요.\n\n정전기 방지 스프레이도\n은근히 꿀템이에요.",
       "photo_query": "cleaning home appliances",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
