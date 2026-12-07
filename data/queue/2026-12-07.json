@@ -230,7 +230,8 @@
       "kind": "tip",
       "text": "암막 커튼 고를 때\n빛 샘 방지하려면\n이것 꼭 확인하세요.\n\n커튼 박스 안쪽까지\n레일을 꽉 채워 설치해야\n아침에 빛이 안 새요.\n\n사이즈 주문할 때\n가로 길이를 창문보다\n여유 있게 하세요.",
       "photo_query": "blackout curtains bedroom",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
