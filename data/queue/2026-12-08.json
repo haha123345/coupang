@@ -356,7 +356,8 @@
       "kind": "tip",
       "text": "아침마다 옷 고르기 힘들 때 주목하세요.\n\n일주일 입을 옷을 전날 미리 꺼내두면\n출근길 시간과 스트레스가 반으로 줄어요.\n\n작은 습관인데 체감이 정말 크답니다.",
       "photo_query": "neat wardrobe clothes",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
