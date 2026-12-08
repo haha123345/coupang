@@ -235,7 +235,8 @@
       "kind": "tip",
       "text": "가전제품 오래 쓰는 사람들의 공통점.\n\n쓰지 않을 때 코드를 뽑아두는 것만으로도\n대기 전력과 수명을 아낄 수 있어요.\n\n오늘 밤 잠들기 전에 콘센트 확인해보기.",
       "photo_query": "modern kitchen appliance",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
