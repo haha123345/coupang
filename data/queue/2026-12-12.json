@@ -1,0 +1,577 @@
+{
+  "day": "2026-12-12",
+  "shorts": [
+    {
+      "number": 9,
+      "format": "price_check",
+      "product": {
+        "keyword": "크리스마스트리",
+        "category": "생활/건강",
+        "trend_rank": 8,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC",
+        "partner_url": "https://link.coupang.com/a/iVqq7PUDOC",
+        "notes": "",
+        "price": "36810",
+        "name": "하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c6c/77a4436601f1f97d8d42d76347b90457ffe1d6057f8daa4ece67a2201ea0.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2874281260534061-b659421c-0665-462b-9253-ebb8b88974bd.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2261284248903743-07f7dfcb-b407-445b-903a-4b05d7a8060b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2259572174117590-ecbb8f83-4c7c-46e0-b027-a251fe50c24a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86689019790701-cc8d0a34-9399-419f-ab18-71d5177ddb17.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81003735399826-712407f2-f88a-4c5e-8c2d-0e42ec7df2bb.png"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/6761140003",
+        "brand": "하우쎈스",
+        "list_price": "40900",
+        "rating": "4.6",
+        "reviews": "10965",
+        "desc": "현재 별점 4.6점, 리뷰 10965개를 가진 하우쎈스 트리 풀세트! 트리 + LED 전구 + 장신구 + 특별구성품, 1.4m 높이.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "원하던 사이즈에 구성품도 다양해서 좋아요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 트리는 이거 사세요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 분위기 제대로나네요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "아주 만족스러워요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "80",
+        "trend": "'크리스마스트리' 인기 검색어 8위"
+      },
+      "script": {
+        "title": "리뷰 1만 개 돌파한 1.4m 크리스마스트리 풀세트 추천 #shorts",
+        "hook": "리뷰 1만 개 넘은 트리",
+        "hook_highlight": "1만 개",
+        "scenes": [
+          {
+            "caption": "리뷰 1만 개 넘은 트리",
+            "highlight": "1만 개",
+            "narration": "상품평만 1만 개가 넘는 크리스마스트리가 있다는 거 아셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "크기 구성 고민 끝",
+            "highlight": "고민 끝",
+            "narration": "트리 살 때 높이랑 장식 고르기 번거롭잖아요. 이건 1.4m 크기에 풀세트라 한 번에 끝나요.",
+            "type": "normal"
+          },
+          {
+            "caption": "디자인 색상 만족",
+            "highlight": "만족",
+            "narration": "별 5개 비율이 80%에, 후기 대부분이 디자인과 색상에 아주 만족했대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기에도 \"원하던 사이즈에 구성품도 다양해서 좋아요\", \"크리스마스 트리는 이거 사세요\"라는 반응이 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "10% 할인 3만 원대",
+            "highlight": "3만 원대",
+            "narration": "정가 4만 900원에서 10% 할인된 3만 6,810원이에요. 가격은 바뀔 수 있으니 프로필 링크에서 9번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "리뷰 1만 개 이상, 평점 4.6점을 기록 중인 하우쎈스 트리 풀세트입니다.\n1.4m 적당한 크기에 구성품까지 알차 크리스마스 분위기 내기 딱 좋아요.\n자세한 정보는 프로필 링크를 확인해 주세요.",
+        "hashtags": [
+          "#크리스마스트리",
+          "#트리추천",
+          "#크리스마스인테리어",
+          "#트리풀세트",
+          "#하우쎈스"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 6,
+      "format": "top3_points",
+      "product": {
+        "keyword": "스카프",
+        "category": "패션잡화",
+        "trend_rank": 5,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EC%B9%B4%ED%94%84",
+        "partner_url": "https://link.coupang.com/a/iVqocryr6G",
+        "notes": "",
+        "price": "7900",
+        "name": "JANE 여성 쁘띠 사각 스카프 2종 세트",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d9a8/1d19a39d152c44750223dd082490e66b4d726bc94a4272607ad1ea12338d.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5719/f119a4c86abddd3ac9ebc3f6a45c2ce6b473f4755e64360a493e4b50e461.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/92ff/9923565f1d01512f5006b24a5c88f855bd3c727b30773a204c1991fd087e.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5e2b/4ca6d6a0db763795f76aafa44827ef346d892933fcefbf468f99f939d305.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2576/9ab3273126649a413f812785802938e5d6dbd213fbecb5aa68dd7549e2bf.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6b9b/5abfb23c44150c26b2796c8e8c4b7179d694e40cac22a277deedbfc45d74.jpeg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/7830132859",
+        "list_price": "20000",
+        "rating": "4.6",
+        "reviews": "1298",
+        "desc": "현재 별점 4.6점, 리뷰 1298개를 가진 JANE 여성 쁘띠 사각 스카프 2종 세트! 지금 쿠팡에서 더 저렴하고 다양한 스카프 제품들을 확인해보세요.",
+        "buyers": "한 달간 400명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!"
+          },
+          {
+            "rating": 5,
+            "text": "가볍고 세련된 디자인으로 햇빛 알레르기 완화에 도움되요"
+          },
+          {
+            "rating": 5,
+            "text": "데일리룩에 우하함과 고급스러움"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 마음에 들어요",
+            "n": 78,
+            "tot": 100
+          },
+          {
+            "q": "소재",
+            "a": "상세페이지의 소재와 같아요",
+            "n": 79,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "75",
+        "trend": "'스카프' 인기 검색어 5위"
+      },
+      "script": {
+        "title": "정가 2만원 쁘띠스카프 2종이 7천원대? 가성비 대박 스카프 #shorts",
+        "hook": "60% 폭풍 할인",
+        "hook_highlight": "60% 폭풍 할인",
+        "scenes": [
+          {
+            "caption": "60% 폭풍 할인",
+            "highlight": "60% 폭풍 할인",
+            "narration": "정가 2만 원 스카프 2종 세트가 지금 60% 할인해서 7천 9백 원이에요!",
+            "type": "normal"
+          },
+          {
+            "caption": "허전한 코디 고민",
+            "highlight": "허전한 코디",
+            "narration": "매일 입는 데일리룩이 심심하고 목 부분이 허전해서 고민이셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "후기 반응 폭발",
+            "highlight": "후기 반응",
+            "narration": "네이버 인기 검색어 5위 스카프 카테고리 제품으로, 후기 대부분이 디자인과 소재에 만족했다고 해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "구매자 후기 중에 \"가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!\"라는 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "지금 7,900원",
+            "highlight": "7,900원",
+            "narration": "한 달간 400명 이상이 구매한 인기템! 정가 20,000원에서 7,900원으로 할인 중인데 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 6번",
+            "highlight": "6번",
+            "narration": "세련된 JANE 쁘띠 사각 스카프 2종 세트, 프로필 링크에서 6번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "네이버 패션잡화 인기 검색어 5위 키워드 '스카프'!\n한 달 동안 400명 이상이 선택한 쁘띠 스카프 2종 세트입니다.\n60% 할인된 특가 정보는 프로필 링크 6번에서 확인하세요.",
+        "hashtags": [
+          "#스카프",
+          "#쁘띠스카프",
+          "#스카프추천",
+          "#패션잡화",
+          "#데일리룩",
+          "#가성비패션"
+        ]
+      },
+      "done": false
+    }
+  ],
+  "threads": [
+    {
+      "kind": "tip",
+      "text": "커튼 살 때 길이를 잘 못 재서 후회한 적 없나요?\n\n커튼 봉 위치는 창문 바로 위가 아니라 천장에 바짝 붙여 달아야 방이 훨씬 넓어 보여요.\n바닥에 아슬아슬하게 닿을 듯 말 듯한 길이가 가장 예쁩니다.\n작은 차이인데 집 분위기가 완전히 달라져요.",
+      "photo_query": "curtain living room",
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
+    },
+    {
+      "kind": "tip",
+      "text": "냉장고 청소, 이 순서만 기억하세요.\n\n1. 유통기한 지난 양념장 정리하기\n2. 베이킹소다수로 선반 닦아내기\n3. 서랍 바닥에 키친타월 깔아두기\n\n한 달에 한 번만 이렇게 해두면 냄새도 안 나고 식재료 찾기도 훨씬 쉬워져요. 🧹",
+      "photo_query": "clean refrigerator interior",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 3,
+      "product": {
+        "keyword": "핸드크림",
+        "category": "화장품/미용",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC",
+        "partner_url": "https://link.coupang.com/a/iVpZrV99yu",
+        "notes": "100ml 3개 구성 기준 가격(8,180원)이며 상품 페이지 기본 옵션은 10개 24,000원입니다.",
+        "price": "8180",
+        "name": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329800891449468-cfd2989e-3c6c-4b55-b4a6-ccefc3e210a1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573701282162-1f699056-e08d-46e3-9907-5fe1214ccb10.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573775485357-f321aaf5-9fc2-4eb7-a09e-eec0465523ec.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573837557901-8f3d5f72-a647-4656-82f8-4605f30c68f1.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9727610179",
+        "brand": "카밀",
+        "list_price": "21600",
+        "rating": "4.8",
+        "reviews": "52591",
+        "desc": "현재 별점 4.8점, 리뷰 52591개를 가진 카밀 핸드 앤 네일 크림 클래식! 100ml 3개 구성 8,180원. 지금 쿠팡에서 더 저렴하고 다양한 핸드크림 제품들을 확인해보세요.",
+        "buyers": "한 달간 500명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "보습력이 오래가서 너무 만족해요."
+          },
+          {
+            "rating": 5,
+            "text": "향도좋고 손이 건조하지가 않아요"
+          },
+          {
+            "rating": 5,
+            "text": "보습력도 흡수력도 향기도 만족스러워요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "향 만족도",
+            "a": "아주만족해요",
+            "n": 70,
+            "tot": 100
+          },
+          {
+            "q": "보습력",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "84",
+        "trend": "'핸드크림' 인기 검색어 2위"
+      },
+      "text": "상품평이 52,591개나 작성된 핸드크림이 이번 주 네이버 쇼핑 화장품/미용 검색어 2위에 올랐네요.\n\n핸드크림을 고를 땐 끈적임 없이 보습력이 오랫동안 유지되는지 보는 게 중요한데요.\n\n'카밀 핸드 앤 네일 크림 클래식'이 좋은 예시예요.\n\n지금 100ml 3개 구성이 정가 21,600원에서 62% 할인된 8,180원이에요. (기본 옵션은 10개 24,000원)\n\n후기 대부분이 보습력과 향에 만족해했고, 구매자 후기 중 \"보습력도 흡수력도 향기도 만족스러워요!\"라는 평가도 있어요. 🌿\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "before_after",
+      "script": {
+        "title": "상품평만 5만개 넘은 국민 핸드크림 62% 할인 중! #shorts",
+        "hook": "상품평 5만개 돌파!",
+        "hook_highlight": "5만개 돌파",
+        "scenes": [
+          {
+            "caption": "상품평 5만개!",
+            "highlight": "5만개",
+            "narration": "상품평만 5만 개가 넘는 인기 핸드크림이 지금 62%나 할인 중이에요!",
+            "type": "normal"
+          },
+          {
+            "caption": "손이 쩍쩍 갈라질 때",
+            "highlight": "쩍쩍 갈라질 때",
+            "narration": "손이 자꾸 건조하고 거칠어져서 고민이신가요?",
+            "type": "normal"
+          },
+          {
+            "caption": "보습력 향 만족!",
+            "highlight": "보습력 향",
+            "narration": "카밀 핸드 앤 네일 크림 클래식은 후기 대부분이 보습력과 향에 아주 만족한다고 해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 중에 \"보습력도 흡수력도 향기도 만족스러워요!\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "지금 8,180원!",
+            "highlight": "8,180원",
+            "narration": "별 5개 비율 84%! 정가 21,600원에서 8,180원으로 할인 중입니다. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "3번에서 확인!",
+            "highlight": "3번",
+            "narration": "100ml 3개 알찬 구성, 프로필 링크에서 3번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "네이버 쇼핑 인기 검색어 상위권 핸드크림!\n쿠팡 평점 4.8점, 상품평 52,500개 이상 기록한 카밀 핸드크림 클래식 100ml 3개 세트입니다.\n자세한 가격 및 정보는 프로필 링크 3번에서 확인해 보세요.",
+        "hashtags": [
+          "#카밀핸드크림",
+          "#핸드크림추천",
+          "#핸드크림",
+          "#보습크림",
+          "#쿠팡추천템",
+          "#쇼츠"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "흰 운동화 때 안 타고 오래 신는 법\n\n새 운동화 신기 전에 방수 스프레이를 가볍게 뿌려보세요.\n비나 먼지가 덜 묻어서 오염 방지에 정말 효과적이에요.\n만약 때가 탔다면 주방세제와 안 쓰는 칫솔로 살살 문질러 닦아주면 깔끔해집니다. ✨",
+      "photo_query": "clean white sneakers",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "빗질 제대로 안 하고 샴푸하고 계신가요?\n\n머리 감기 전에 빗질부터 먼저 해주는 게 정말 중요해요.\n엉킨 머리를 미리 풀어줘야 세정 시 모발 손상도 줄고 두피 노폐물도 훨씬 잘 빠집니다.\n오늘 밤 머리 감을 때 빗질 한 번 먼저 해보세요.",
+      "photo_query": "wooden hair brush",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 10,
+      "product": {
+        "keyword": "음식물처리기",
+        "category": "디지털/가전",
+        "trend_rank": 9,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVqseaBok0",
+        "notes": "건조+분쇄 방식 2L, 설치가 필요 없는 가정용입니다.",
+        "price": "306900",
+        "name": "쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167241925197175-c3cff543-57b4-4036-856c-e6ba8a6f0fd7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65689044541602-6b4b5180-a844-4c09-9b1e-e9307616c786.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65719390737953-13a871c9-9079-49e9-801e-4455bf5634dc.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363458907052-9b1d8550-fb3f-4fcd-b4a7-6b08b3b1c5ae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363357615972-a721bbd6-3093-495f-9677-c804b395d3fa.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/653933206536248-e0e37240-3b60-4232-907a-a94bc05e8cba.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9173598865",
+        "brand": "쿠쿠",
+        "list_price": "649000",
+        "rating": "4.7",
+        "reviews": "2389",
+        "desc": "현재 별점 4.7점, 리뷰 2389개를 가진 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용! 건조+분쇄 방식 2L, 본체+건조통+활성탄 필터 구성.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "음쓰 버릴일 없어서 편리함"
+          },
+          {
+            "rating": 5,
+            "text": "돌아가도 무조건 음쓰처리는 쿠쿠임"
+          },
+          {
+            "rating": 5,
+            "text": "음식물 냄새로부터 자유로워졌어요."
+          }
+        ],
+        "five_star_pct": "87",
+        "trend": "'음식물처리기' 인기 검색어 9위"
+      },
+      "text": "이번 주 네이버 쇼핑 디지털/가전 분야 인기 검색어 9위에 오른 음식물처리기, 고를 때 후기와 평점 꼼꼼히 보시죠.\n\n쿠팡 평점 4.7점, 상품평 2,389개에 별 5개 비율이 87%에 달하는 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)입니다.\n\n설라가 필요 없는 가정용 2L 건조+분쇄 방식이며, 쿠팡 상품 페이지 기준 한 달간 1,000명 이상 구매했어요.\n\n정가 649,000원에서 52% 할인된 306,900원에 볼 수 있네요.\n\n구매자 후기 중 \"음식물 냄새로부터 자유로워졌어요.\"라는 평이 있습니다.\n\n링크는 답글에 둘게요",
+      "done": false,
+      "format": "dont_buy_instead",
+      "script": {
+        "title": "정가 64만원이 30만원대? 쿠쿠 음식물처리기 52% 할인 #shorts",
+        "hook": "64만원이 30만원대?",
+        "hook_highlight": "30만원대",
+        "scenes": [
+          {
+            "caption": "잘못 사면 후회해요 (10자)",
+            "highlight": "후회해요",
+            "narration": "음식물처리기, 설치 복잡한 거 샀다가 후회하는 분들 많죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "설치 필요 없는 2L",
+            "highlight": "설치 필요 없는",
+            "narration": "쿠쿠 에코웨일은 설치 걱정 없는 2리터 건조분쇄 가정용이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "후기 보니까",
+            "highlight": "후기",
+            "narration": "별 5개 비율이 87%인데 구매자 후기에 \"음쓰 버릴일 없어서 편리함\", \"음식물 냄새로부터 자유로워졌어요.\" 이런 평이 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "한 달 1,000명 구매",
+            "highlight": "1,000명",
+            "narration": "평점 4.7점에 한 달간 1,000명 이상 구매할 만큼 요즘 많이 찾아요.",
+            "type": "normal"
+          },
+          {
+            "caption": "정가 대비 52% 할인",
+            "highlight": "52% 할인",
+            "narration": "정가 64만 9천 원에서 지금 52% 할인된 30만 6천 원대예요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 10번 확인",
+            "highlight": "10번",
+            "narration": "프로필 링크에서 10번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "설치 필요 없는 쿠쿠 에코웨일 건조분쇄 음식물처리기!\n정가 64만 원대에서 현재 52% 할인 특가 중입니다.\n자세한 스펙은 상세페이지에서 확인해 보세요.",
+        "hashtags": [
+          "#음식물처리기",
+          "#쿠쿠에코웨일",
+          "#음식물처리기추천",
+          "#살림템",
+          "#쿠쿠"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "아이 옷에 묻은 과일 얼룩 지우는 법\n\n얼룩이 졌을 때 바로 뜨거운 물을 붓지 마세요.\n과즙 성분이 착색되어 더 안 지워질 수 있거든요.\n주방세제를 조금 묻혀 찬물에 살살 비벼 빤 뒤 식초 물에 잠시 담가두면 깔끔하게 지워집니다.",
+      "photo_query": "baby laundry care",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 8,
+      "product": {
+        "keyword": "물티슈",
+        "category": "출산/육아",
+        "trend_rank": 6,
+        "search_url": "https://www.coupang.com/np/search?q=%EB%AC%BC%ED%8B%B0%EC%8A%88",
+        "partner_url": "https://link.coupang.com/a/iVqp569wv6",
+        "notes": "",
+        "price": "10890",
+        "name": "코멧 오리지널 유아용 아기물티슈 캡형",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280396506231797-4806874f-338a-4722-9d06-e05fefa2baff.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1842237182043989-10577c8b-e083-45e3-afee-af002c54d54f.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1839180843320119-ccf52345-f883-4194-998d-9add3721f86a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280411951926949-3681fab3-309f-43c2-84df-a7a19335b9de.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2281085075775295-7f9763b9-8487-4643-a3c9-37d750e05a42.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/188227098",
+        "brand": "코멧",
+        "list_price": "18000",
+        "rating": "4.8",
+        "reviews": "492638",
+        "desc": "현재 별점 4.8점, 리뷰 492638개를 가진 코멧 오리지널 유아용 아기물티슈 캡형! 50g x 100매 x 10개 구성.",
+        "buyers": "한 달간 10만명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "가성비 좋은 물티슈!"
+          },
+          {
+            "rating": 5,
+            "text": "물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!"
+          },
+          {
+            "rating": 5,
+            "text": "육아 필수 기본 물티슈"
+          }
+        ],
+        "survey": [
+          {
+            "q": "편리성",
+            "a": "아주 편리해요",
+            "n": 81,
+            "tot": 100
+          },
+          {
+            "q": "향 만족도",
+            "a": "아주만족해요",
+            "n": 62,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'물티슈' 인기 검색어 6위"
+      },
+      "text": "'물티슈'가 이번 주 네이버 쇼핑 출산/육아 인기 검색어 6위에 올랐네요. 🛒\n\n매일 쓰는 물티슈 고를 때는 넉넉한 수량과 가성비, 그리고 사용 편의성을 따져보는 게 좋죠.\n\n'코멧 오리지널 유아용 아기물티슈 캡형'은 한 달간 10만 명 이상 구매하고 상품평이 49만 개가 넘는 제품이에요.\n정가 18,000원에서 39% 할인되어 지금 10,890원에 나와 있어요.\n\n후기 대부분이 사용하기 아주 편리하고 향도 만족스럽다고 해요.\n구매자 후기 중 \"물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!\"라는 글도 있네요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "price_check",
+      "script": {
+        "title": "상품평 49만 개? 출산육아 필수 아기물티슈 39% 할인! #shorts",
+        "hook": "후기 49만개 아기물티슈",
+        "hook_highlight": "후기 49만개",
+        "scenes": [
+          {
+            "caption": "후기 49만개 아기물티슈",
+            "highlight": "49만개",
+            "narration": "상품평만 49만 개 넘게 달린 육아 필수 아기물티슈가 있다는 사실, 알고 계셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "어떤 걸 골라야 할까?",
+            "highlight": "골라야 할까",
+            "narration": "물티슈 고를 땐 용량부터 크기, 원단 재질까지 따져볼 게 참 많은데요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "구매자 후기 중에 \"가성비 좋은 물티슈!\" \"육아 필수 기본 물티슈\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "한달 10만명 구매!",
+            "highlight": "10만명 구매",
+            "narration": "한 달간 10만 명 이상 구매했고, 후기 대부분이 쓰기 편리하고 향도 아주 만족스럽다고 해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "39% 할인 중!",
+            "highlight": "39% 할인",
+            "narration": "정가 18,000원에서 지금 39% 할인된 10,890원이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 8번",
+            "highlight": "8번",
+            "narration": "넉넉하게 쟁여두실 분은 프로필 링크에서 8번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡 상품평 49만 개 이상! 한 달간 10만 명 넘게 구매한 코멧 오리지널 유아용 아기물티슈 캡형 할인 정보를 확인해보세요.",
+        "hashtags": [
+          "#아기물티슈",
+          "#코멧물티슈",
+          "#육아템추천",
+          "#출산육아",
+          "#가성비물티슈"
+        ]
+      }
+    }
+  ]
+}
