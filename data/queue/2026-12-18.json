@@ -2,222 +2,208 @@
   "day": "2026-12-18",
   "shorts": [
     {
-      "number": 8,
-      "format": "before_after",
+      "number": 6,
+      "format": "dont_buy_instead",
       "product": {
-        "keyword": "물티슈",
-        "category": "출산/육아",
-        "trend_rank": 6,
-        "search_url": "https://www.coupang.com/np/search?q=%EB%AC%BC%ED%8B%B0%EC%8A%88",
-        "partner_url": "https://link.coupang.com/a/iVqp569wv6",
+        "keyword": "스카프",
+        "category": "패션잡화",
+        "trend_rank": 5,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%8A%A4%EC%B9%B4%ED%94%84",
+        "partner_url": "https://link.coupang.com/a/iVqocryr6G",
         "notes": "",
-        "price": "10890",
-        "name": "코멧 오리지널 유아용 아기물티슈 캡형",
+        "price": "7900",
+        "name": "JANE 여성 쁘띠 사각 스카프 2종 세트",
         "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280396506231797-4806874f-338a-4722-9d06-e05fefa2baff.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1842237182043989-10577c8b-e083-45e3-afee-af002c54d54f.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1839180843320119-ccf52345-f883-4194-998d-9add3721f86a.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280411951926949-3681fab3-309f-43c2-84df-a7a19335b9de.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2281085075775295-7f9763b9-8487-4643-a3c9-37d750e05a42.jpg"
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/d9a8/1d19a39d152c44750223dd082490e66b4d726bc94a4272607ad1ea12338d.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5719/f119a4c86abddd3ac9ebc3f6a45c2ce6b473f4755e64360a493e4b50e461.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/92ff/9923565f1d01512f5006b24a5c88f855bd3c727b30773a204c1991fd087e.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/5e2b/4ca6d6a0db763795f76aafa44827ef346d892933fcefbf468f99f939d305.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/2576/9ab3273126649a413f812785802938e5d6dbd213fbecb5aa68dd7549e2bf.jpeg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6b9b/5abfb23c44150c26b2796c8e8c4b7179d694e40cac22a277deedbfc45d74.jpeg"
         ],
-        "product_url": "https://www.coupang.com/vp/products/188227098",
-        "brand": "코멧",
-        "list_price": "18000",
-        "rating": "4.8",
-        "reviews": "492638",
-        "desc": "현재 별점 4.8점, 리뷰 492638개를 가진 코멧 오리지널 유아용 아기물티슈 캡형! 50g x 100매 x 10개 구성.",
-        "buyers": "한 달간 10만명 이상 구매했어요",
+        "product_url": "https://www.coupang.com/vp/products/7830132859",
+        "list_price": "20000",
+        "rating": "4.6",
+        "reviews": "1298",
+        "desc": "현재 별점 4.6점, 리뷰 1298개를 가진 JANE 여성 쁘띠 사각 스카프 2종 세트! 지금 쿠팡에서 더 저렴하고 다양한 스카프 제품들을 확인해보세요.",
+        "buyers": "한 달간 400명 이상 구매했어요",
         "top_reviews": [
           {
             "rating": 5,
-            "text": "가성비 좋은 물티슈!"
+            "text": "가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!"
           },
           {
             "rating": 5,
-            "text": "물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!"
+            "text": "가볍고 세련된 디자인으로 햇빛 알레르기 완화에 도움되요"
           },
           {
             "rating": 5,
-            "text": "육아 필수 기본 물티슈"
+            "text": "데일리룩에 우하함과 고급스러움"
           }
         ],
         "survey": [
           {
-            "q": "편리성",
-            "a": "아주 편리해요",
-            "n": 81,
+            "q": "디자인",
+            "a": "아주 마음에 들어요",
+            "n": 78,
             "tot": 100
           },
           {
-            "q": "향 만족도",
-            "a": "아주만족해요",
-            "n": 62,
+            "q": "소재",
+            "a": "상세페이지의 소재와 같아요",
+            "n": 79,
             "tot": 100
           }
         ],
-        "five_star_pct": "85",
-        "trend": "'물티슈' 인기 검색어 6위"
+        "five_star_pct": "75",
+        "trend": "'스카프' 인기 검색어 5위"
       },
       "script": {
-        "title": "상품평이 무려 49만 개? 육아 필수 기본 물티슈 #shorts",
-        "hook": "상품평만 49만 개?",
-        "hook_highlight": "49만 개",
+        "title": "정가 2만원 스카프가 지금 7천원대? #shorts",
+        "hook": "정가 2만원이 지금 7,900원",
+        "hook_highlight": "7,900원",
         "scenes": [
           {
-            "caption": "물티슈 다 떨어지면",
-            "highlight": "다 떨어지면",
-            "narration": "육아할 때 물티슈 없으면 진짜 아찔하죠? 집에 넉넉하게 쟁여둬야 마음이 편하죠!",
+            "caption": "스카프 아무거나 사지 마세요",
+            "highlight": "아무거나",
+            "narration": "스카프 아무거나 사면 금방 올 나가고 디자인 촌스러워서 후회하기 딱 좋거든요.",
             "type": "normal"
           },
           {
-            "caption": "요즘 제일 핫해요",
-            "highlight": "제일 핫해요",
-            "narration": "'물티슈'는 이번 주 네이버 쇼핑 '출산/육아' 분야 인기 검색어 6위일 정도로 요즘 정말 많이 찾는 물티슈예요.",
+            "caption": "요즘 제일 핫한 스카프",
+            "highlight": "제일 핫한",
+            "narration": "요즘 네이버 패션잡화에서 인기 검색어 5위인 스카프, JANE 쁘띠 스카프 2종 세트가 딱이에요.",
             "type": "normal"
           },
           {
             "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "실제 후기를 보면 \"가성비 좋은 물티슈!\" 그리고 \"육아 필수 기본 물티슈\" 이런 평이 있어요.",
+            "highlight": "반응",
+            "narration": "구매자 후기 중에 \"가볍게 둘러도 스타일이 살아나는 실용적인 쁘띠 스카프!\" 이런 평이 있네요.",
             "type": "reviews"
           },
           {
-            "caption": "다들 고르는 이유",
-            "highlight": "고르는 이유",
-            "narration": "쿠팡 평점 4.8점에 상품평이 49만2천 개가 넘고, 전체 상품평 중 별 5개 비율이 85%나 돼요.",
+            "caption": "왜 다들 이걸 살까?",
+            "highlight": "왜",
+            "narration": "쿠팡 평점 4.6점에 별 5개 비율이 75%나 되고요. 한 달간 400명 이상 구매했을 정도로 반응이 정말 뜨거워요.",
             "type": "normal"
           },
           {
-            "caption": "지금 특가 찬스",
-            "highlight": "특가 찬스",
-            "narration": "코멧 오리지널 유아용 아기물티슈 캡형 정가 1만8천 원에서 지금 1만890원, 39% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "caption": "후기가 증명하는 품질",
+            "highlight": "후기",
+            "narration": "후기 대부분이 디자인이 아주 마음에 든다고 하고, 소재도 상세페이지와 같다고 하니 믿을 만하죠?",
             "type": "normal"
           },
           {
-            "caption": "지금 바로 확인",
-            "highlight": "바로 확인",
-            "narration": "프로필 링크에서 8번 확인하세요.",
+            "caption": "지금 바로 확인하세요",
+            "highlight": "지금",
+            "narration": "정가 2만 원에서 60% 할인된 7,900원! 가격은 변동될 수 있으니 프로필 링크에서 6번 확인하세요.",
             "type": "normal"
           }
         ],
-        "description": "한 달간 10만 명 이상이 선택한 코멧 오리지널 유아용 아기물티슈 캡형! 지금 할인된 가격으로 만나보세요.",
+        "description": "매일 똑같은 데일리룩에 우아함을 더해줄 JANE 쁘띠 스카프 2종 세트! 60% 할인된 가격으로 만나보세요.",
         "hashtags": [
-          "#물티슈",
-          "#아기물티슈",
-          "#코멧물티슈",
-          "#출산육아",
-          "#육아필수템"
+          "#쁘띠스카프",
+          "#스카프코디",
+          "#데일리룩",
+          "#패션잡화",
+          "#가성비아이템"
         ]
       },
       "done": false
     },
     {
-      "number": 7,
-      "format": "dont_buy_instead",
+      "number": 10,
+      "format": "price_check",
       "product": {
-        "keyword": "발열조끼",
-        "category": "스포츠/레저",
-        "trend_rank": 6,
-        "search_url": "https://www.coupang.com/np/search?q=%EB%B0%9C%EC%97%B4%EC%A1%B0%EB%81%BC",
-        "partner_url": "https://link.coupang.com/a/iW30oqycii",
-        "notes": "USB 보조배터리(별매)를 USB 케이블로 연결해 쓰는 20구역 열선 조끼입니다. 3단계 온도조절과 앞뒤 개별 제어가 되고, KC 자율안전확인(PFg-20223) 제품입니다.",
-        "price": "29520",
-        "name": "Mosashoe 발열조끼 20구역 열선조끼 USB/DC 겨울 방한 발열 바이크 등산 골프 조끼",
+        "keyword": "음식물처리기",
+        "category": "디지털/가전",
+        "trend_rank": 9,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVqseaBok0",
+        "notes": "건조+분쇄 방식 2L, 설치가 필요 없는 가정용입니다.",
+        "price": "306900",
+        "name": "쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)",
         "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/176f/5f1d4985b983d1aec58626ab1b406751b7ecaf9d9f491b2c3dfefb01287e.png",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c9f/ece353c8accb2c5fbf6e186dfcc9a4eafbaa603364fc4340580fd7e375e8.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3776/55cd4fd3c06afaec93b01ea42d0b63f2b7bfdbbba5eaf28548ac77193fa7.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/30b3/605249e6b4ea960dad8f7a2b7b79447ea1f37d7ce93f1ed2c7db782c7e94.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45dc/da1be9a356f8088205c91dad0df05e57f6ab16ddd0d8d9c9bf4dfb0c74b3.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/df4b/a56ccff343a11862270aac2c0dface06f02878df8bd77980200737403e03.jpg"
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167241925197175-c3cff543-57b4-4036-856c-e6ba8a6f0fd7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65689044541602-6b4b5180-a844-4c09-9b1e-e9307616c786.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65719390737953-13a871c9-9079-49e9-801e-4455bf5634dc.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363458907052-9b1d8550-fb3f-4fcd-b4a7-6b08b3b1c5ae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363357615972-a721bbd6-3093-495f-9677-c804b395d3fa.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/653933206536248-e0e37240-3b60-4232-907a-a94bc05e8cba.jpg"
         ],
-        "product_url": "https://www.coupang.com/vp/products/8442643565",
-        "brand": "Mosashoe",
-        "list_price": "100000",
-        "rating": "4.5",
-        "reviews": "761",
-        "desc": "현재 별점 4.5점, 리뷰 761개를 가진 Mosashoe 발열조끼 20구역 열선조끼! 20구역 열선에 3단계 온도조절, 앞뒤 개별 제어가 되는 USB/DC 겨울 방한 조끼입니다.",
+        "product_url": "https://www.coupang.com/vp/products/9173598865",
+        "brand": "쿠쿠",
+        "list_price": "649000",
+        "rating": "4.7",
+        "reviews": "2389",
+        "desc": "현재 별점 4.7점, 리뷰 2389개를 가진 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용! 건조+분쇄 방식 2L, 본체+건조통+활성탄 필터 구성.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
         "top_reviews": [
           {
             "rating": 5,
-            "text": "앞뒤 온도 조절이 따로 돼서 더 좋아요"
+            "text": "음쓰 버릴일 없어서 편리함"
           },
           {
             "rating": 5,
-            "text": "가격 대비 성능이 좋아 가성비가 뛰어나요"
+            "text": "돌아가도 무조건 음쓰처리는 쿠쿠임"
           },
           {
             "rating": 5,
-            "text": "열선이 20구역으로 넓게 분포돼 금방 따뜻해져요"
+            "text": "음식물 냄새로부터 자유로워졌어요."
           }
         ],
-        "survey": [
-          {
-            "q": "사이즈",
-            "a": "정사이즈예요",
-            "n": 77,
-            "tot": 100
-          },
-          {
-            "q": "색상",
-            "a": "화면과 같아요",
-            "n": 68,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "81",
-        "trend": "'발열조끼' 인기 검색어 6위"
+        "five_star_pct": "87",
+        "trend": "'음식물처리기' 인기 검색어 9위"
       },
       "script": {
-        "title": "정가 10만 원이 2만 원대? 요즘 난리 난 발열조끼 #shorts",
-        "hook": "정가 10만 원이 2만 원대?",
-        "hook_highlight": "2만 원대",
+        "title": "정가 64만원 음쓰 처리기 52% 할인 중? #shorts",
+        "hook": "정가 64만원 음쓰 처리기 52% 할인",
+        "hook_highlight": "52% 할인",
         "scenes": [
           {
-            "caption": "발열조끼 아직도 아무거나 사세요?",
-            "highlight": "아무거나",
-            "narration": "발열조끼, 고민 없이 아무거나 샀다간 금방 고장 나거나 열선 위치가 애매해서 후회하기 딱 좋아요.",
+            "caption": "요즘 다들 이거 찾네요",
+            "highlight": "다들 이거",
+            "narration": "요즘 네이버 쇼핑에서 음식물처리기 많이 찾으시죠? 지금 52% 할인 중인 쿠쿠 에코웨일 소개해 드릴게요.",
             "type": "normal"
           },
           {
-            "caption": "이거면 겨울 추위 끝!",
-            "highlight": "겨울 추위",
-            "narration": "Mosashoe 20구역 열선조끼는 열선이 넓게 분포되어 있어서 입자마자 금방 따뜻해져요.",
+            "caption": "냄새나는 음쓰 고민 끝",
+            "highlight": "냄새나는 음쓰",
+            "narration": "매번 버리러 가기 귀찮고 냄새나서 고민이었다면, 건조와 분쇄를 한 번에 해결하는 이 제품이 정답이에요.",
             "type": "normal"
           },
           {
             "caption": "구매자 반응은?",
-            "highlight": "구매자",
-            "narration": "실제 구매자 후기 중에 \"앞뒤 온도 조절이 따로 돼서 더 좋아요\" 이런 평이 있네요.",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 중에 \"음식물 냄새로부터 자유로워졌어요.\", \"음쓰 버릴일 없어서 편리함\" 이런 평이 있더라고요.",
             "type": "reviews"
           },
           {
-            "caption": "실패 없는 선택!",
-            "highlight": "실패 없는",
-            "narration": "후기 대부분이 사이즈는 정사이즈고, 색상도 화면과 같대요. 상품평 761개에 별점 4.5점, 별 5개 비율이 81%나 되니까 믿을 만하죠?",
+            "caption": "검증된 인기 가전",
+            "highlight": "검증된",
+            "narration": "쿠팡 평점 4.7점에 상품평만 2,389개, 그중 별 5개 비율이 87%나 되니 믿음이 가죠.",
             "type": "normal"
           },
           {
-            "caption": "지금 70% 할인 중!",
-            "highlight": "70% 할인",
-            "narration": "이번 주 인기 검색어 6위인 발열조끼, 정가 10만 원에서 70% 할인된 29,520원에 만나보세요. 가격은 바뀔 수 있어요.",
+            "caption": "지금 30만원대로",
+            "highlight": "30만원대",
+            "narration": "정가 649,000원에서 지금 306,900원에 구매 가능해요. 가격은 바뀔 수 있으니 서두르세요.",
             "type": "normal"
           },
           {
-            "caption": "프로필 링크에서 7번 확인!",
-            "highlight": "7번",
-            "narration": "더 자세한 내용은 지금 바로 프로필 링크에서 7번을 확인해 보세요.",
+            "caption": "프로필 링크 10번 확인",
+            "highlight": "10번",
+            "narration": "한 달간 1,000명 이상이 선택한 쿠쿠 에코웨일, 지금 프로필 링크에서 10번 상품으로 확인하세요.",
             "type": "normal"
           }
         ],
-        "description": "겨울철 필수템! Mosashoe 20구역 열선조끼로 따뜻하게 보내세요. 70% 할인된 가격으로 만나볼 수 있는 기회 놓치지 마세요.",
+        "description": "정가 649,000원인 쿠쿠 에코웨일 음식물처리기가 지금 306,900원, 52% 할인 중입니다. 건조와 분쇄 기능으로 쾌적한 주방 환경을 만들어보세요. 구매자 평점 4.7점으로 검증된 인기 가전입니다.",
         "hashtags": [
-          "#발열조끼",
-          "#겨울필수템",
-          "#방한용품",
-          "#가성비템",
-          "#바이크조끼"
+          "#쿠쿠음식물처리기",
+          "#음식물처리기추천",
+          "#주방가전",
+          "#살림꿀템",
+          "#쿠쿠에코웨일"
         ]
       },
       "done": false
@@ -226,141 +212,14 @@
   "threads": [
     {
       "kind": "tip",
-      "text": "소파 아래 먼지 청소 쉽게 하는 법\n\n소파 밑 청소할 때 스타킹 활용해보셨나요?\n\n막대기에 안 쓰는 스타킹을 씌우고 쓸어내면 먼지가 착 붙어서 나와요.\n\n정전기 원리라 먼지가 날리지도 않고 깔끔합니다.\n\n다 쓴 스타킹 버리지 말고 청소할 때 꼭 써보세요! 🧹",
-      "photo_query": "cleaning under sofa",
-      "done": true,
-      "url": "텔레그램 전송 (직접 게시)"
-    },
-    {
-      "kind": "tip",
-      "text": "수건 세탁할 때 의외로 많이 하는 실수\n\n수건 빨 때 섬유유연제 넣고 계신가요?\n\n유연제가 수건 표면에 막을 형성해서 물 흡수력을 떨어뜨린다고 해요.\n\n대신 마지막 헹굼 때 식초를 몇 방울 넣으면 냄새도 잡히고 보송해집니다.\n\n오늘부터 수건엔 유연제 대신 식초를 써보세요!",
-      "photo_query": "towel laundry basket",
-      "done": true,
-      "url": "텔레그램 전송 (직접 게시)"
-    },
-    {
-      "kind": "link",
-      "number": 9,
-      "product": {
-        "keyword": "크리스마스트리",
-        "category": "생활/건강",
-        "trend_rank": 8,
-        "search_url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC",
-        "partner_url": "https://link.coupang.com/a/iVqq7PUDOC",
-        "notes": "",
-        "price": "36810",
-        "name": "하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c6c/77a4436601f1f97d8d42d76347b90457ffe1d6057f8daa4ece67a2201ea0.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2874281260534061-b659421c-0665-462b-9253-ebb8b88974bd.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2261284248903743-07f7dfcb-b407-445b-903a-4b05d7a8060b.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2259572174117590-ecbb8f83-4c7c-46e0-b027-a251fe50c24a.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86689019790701-cc8d0a34-9399-419f-ab18-71d5177ddb17.png",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81003735399826-712407f2-f88a-4c5e-8c2d-0e42ec7df2bb.png"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/6761140003",
-        "brand": "하우쎈스",
-        "list_price": "40900",
-        "rating": "4.6",
-        "reviews": "10965",
-        "desc": "현재 별점 4.6점, 리뷰 10965개를 가진 하우쎈스 트리 풀세트! 트리 + LED 전구 + 장신구 + 특별구성품, 1.4m 높이.",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "원하던 사이즈에 구성품도 다양해서 좋아요."
-          },
-          {
-            "rating": 5,
-            "text": "크리스마스 트리는 이거 사세요."
-          },
-          {
-            "rating": 5,
-            "text": "크리스마스 분위기 제대로나네요!"
-          }
-        ],
-        "survey": [
-          {
-            "q": "디자인",
-            "a": "아주 만족해요",
-            "n": 80,
-            "tot": 100
-          },
-          {
-            "q": "색상",
-            "a": "아주 만족스러워요",
-            "n": 75,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "80",
-        "trend": "'크리스마스트리' 인기 검색어 8위"
-      },
-      "text": "쿠팡 상품평만 10,965개 쌓인 크리스마스트리가 있어요.\n\n트리 고를 땐 오너먼트를 따로 안 사도 되는 풀세트인지, 집에 맞는 크기인지 살펴보는 게 좋아요.\n\n하우쎈스 트리 풀세트(1.4m)가 딱 그래요. 평점 4.6점에 별 5개 비율이 80%이고, 후기 대부분이 디자인과 색상에 아주 만족스럽대요.\n\n구매자 후기 중 \"크리스마스 분위기 제대로나네요!\"라는 평도 있어요.\n\n정가 40,900원에서 10% 할인되어 지금 36,810원이에요.\n\n링크는 답글에 둘게요.",
-      "done": false,
-      "format": "price_check",
-      "script": {
-        "title": "리뷰 1만 개 넘게 달린 1.4m 크리스마스트리 풀세트 #shorts",
-        "hook": "리뷰 1만 개 달린 트리",
-        "hook_highlight": "리뷰 1만 개",
-        "scenes": [
-          {
-            "caption": "리뷰 1만 개 달린 트리",
-            "highlight": "리뷰 1만 개",
-            "narration": "상품평만 1만 개 넘게 쌓인 대박 크리스마스트리 알고 계신가요?",
-            "type": "normal"
-          },
-          {
-            "caption": "어떤 트리 살지 고민?",
-            "highlight": "어떤 트리",
-            "narration": "연말 분위기 내고 싶은데 어떤 크기랑 구성을 골라야 할지 고민되셨죠?",
-            "type": "normal"
-          },
-          {
-            "caption": "1.4m 알찬 풀세트",
-            "highlight": "알찬 풀세트",
-            "narration": "1.4m 크기에 장식까지 알찬 하우쎈스 트리 풀세트예요. 후기 대부분이 디자인과 색상에 아주 만족했대요.",
-            "type": "normal"
-          },
-          {
-            "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "구매자 후기 중에 \"원하던 사이즈에 구성품도 다양해서 좋아요.\" \"크리스마스 분위기 제대로나네요!\" 이런 후기가 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "지금 10% 할인 중",
-            "highlight": "10% 할인",
-            "narration": "쿠팡 별 5개 비율이 80%나 되는데요. 정가 40,900원에서 10% 할인된 36,810원인데 가격은 바뀔 수 있어요.",
-            "type": "normal"
-          },
-          {
-            "caption": "프로필 링크 9번",
-            "highlight": "9번",
-            "narration": "올해 완벽한 크리스마스 준비는 프로필 링크에서 9번 확인하세요!",
-            "type": "normal"
-          }
-        ],
-        "description": "1만 개 넘는 리뷰로 검증된 하우쎈스 트리 풀세트 (1.4m)! 디자인과 색상 만족도 높고 풍성한 구성으로 연말 분위기 내기 딱 좋아요.",
-        "hashtags": [
-          "#크리스마스트리",
-          "#트리풀세트",
-          "#하우쎈스",
-          "#트리추천",
-          "#크리스마스용품",
-          "#인테리어소품"
-        ]
-      }
-    },
-    {
-      "kind": "tip",
-      "text": "신발장에 퀴퀴한 냄새날 때 다들 어떻게 하세요?\n\n저는 요즘 다 마신 녹차 티백이랑 베이킹소다를 컵에 담아 넣어두는데 효과가 괜찮더라고요.\n\n습기도 잡아주고 꿉꿉한 냄새가 싹 사라져요.\n\n혹시 여러분만의 신발장 탈취 꿀팁이 있다면 댓글로 나눠주세요! 👟",
-      "photo_query": "shoe rack hallway",
+      "text": "가구 배치가 고민이라면 이렇게 해보세요.\n\n1. 가구와 벽 사이에 5cm만 띄워도 공기 순환이 원활해져요.\n2. 큰 가구는 방문을 열었을 때 바로 보이지 않는 곳에 두는 게 넓어 보여요.\n3. 시선을 분산시키고 싶다면 가구 높이를 비슷하게 맞춰보세요.\n\n가구 배치를 바꾸는 것만으로도 집이 훨씬 넓어지는 마법을 경험할 수 있어요. ✨",
+      "photo_query": "minimalist furniture arrangement",
       "done": false
     },
     {
       "kind": "tip",
-      "text": "굳어버린 마스카라 살려내는 초간단 방법\n\n얼마 쓰지도 않았는데 뻑뻑하게 굳은 마스카라 있으신가요?\n\n따뜻한 물을 컵에 담고 마스카라 통을 3분 정도 담가두기만 하면 끝입니다.\n\n제형이 부드럽게 녹아 새것처럼 촉촉하게 발려요.\n\n버리기 전에 이 방법 꼭 한번 써보세요! ✨",
-      "photo_query": "makeup mascara bottle",
+      "text": "전자레인지 사용할 때 흔히 하는 실수.\n\n랩을 씌울 때 너무 밀착시키지 마세요.\n열이 가해지면 음식에 닿아 해로울 수 있으니 구멍을 살짝 내거나 뚜껑을 살짝 얹는 게 좋아요.\n\n또 금속 재질의 용기나 은박지는 절대 금물인 거 아시죠?\n사소한 습관이 가전을 오래 쓰고 안전을 지키는 비결이에요.",
+      "photo_query": "microwave safe container",
       "done": false
     },
     {
@@ -419,71 +278,72 @@
         "five_star_pct": "84",
         "trend": "'핸드크림' 인기 검색어 2위"
       },
-      "text": "이번 주 네이버 쇼핑 화장품/미용 인기 검색어 2위에 오른 핸드크림 찾으시나요 🖐️\n\n제품 고를 때는 보습과 향, 그리고 많은 사람들이 실제로 만족했는지가 중요해요.\n\n카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성이 정가 21,600원에서 8,180원으로 62% 할인 중이에요. (기본 옵션은 10개 구성이니 3개 구성을 꼭 확인해 보세요!)\n\n쿠팡 평점 4.8점, 상품평이 52,591개에 달하고 한 달간 500명 이상이 구매했어요.\n\n후기 대부분이 향과 보습력에 아주 만족한다고 해요.\n\n구매자 후기 중 \"보습력이 오래가서 너무 만족해요.\"라는 평도 눈에 띄네요.\n\n링크는 답글에 둘게요",
+      "text": "이번 주 네이버 쇼핑 화장품/미용 인기 검색어 2위에 오른 핸드크림 찾으시나요? 🧴\n\n핸드크림 고를 때는 보습력과 오래가는 향, 그리고 많은 사람들이 검증했는지가 중요해요.\n\n카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성은 평점 4.8점, 상품평 52,591개로 인기예요.\n\n정가 21,600원에서 현재 8,180원으로 62% 할인 중이랍니다. (기본 옵션은 10개 24,000원)\n\n후기 대부분이 보습력과 향에 대해 아주 만족한다고 해요.\n\n구매자 후기 중 \"보습력이 오래가서 너무 만족해요.\"\n\n링크는 답글에 둘게요.",
       "done": false,
       "format": "top3_points",
       "script": {
         "title": "정가 2만 원대 핸드크림이 지금 8천 원대?! #shorts",
-        "hook": "지금 8,180원",
-        "hook_highlight": "8,180원",
+        "hook": "지금 62% 할인",
+        "hook_highlight": "62% 할인",
         "scenes": [
           {
             "caption": "요즘 난리난",
             "highlight": "난리난",
-            "narration": "요즘 네이버에서 제일 많이 찾는 핸드크림, 1위도 아니고 2위래요!",
+            "narration": "요즘 네이버에서 제일 많이 찾는 핸드크림, 1위도 아니고 2위인데요!",
             "type": "normal"
           },
           {
-            "caption": "건조한 손엔?",
-            "highlight": "건조한",
-            "narration": "후기 설문을 보니까 보습력에 아주 만족한다는 평이 대부분이래요.",
+            "caption": "왜 이렇게 살까?",
+            "highlight": "왜 이렇게",
+            "narration": "쿠팡 평점 4.8점에 상품평이 무려 5만 2천 개가 넘어요. 한 달간 500명 이상이 구매했대요.",
             "type": "normal"
           },
           {
-            "caption": "실제 후기 보니까",
-            "highlight": "실제 후기",
-            "narration": "\"보습력이 오래가서 너무 만족해요.\" 이런 후기가 있어요.",
+            "caption": "후기 보니까",
+            "highlight": "후기 보니까",
+            "narration": "실제 구매자 후기 중에 \"보습력이 오래가서 너무 만족해요.\" 이런 후기가 있어요.",
             "type": "reviews"
           },
           {
-            "caption": "향까지 좋은",
-            "highlight": "향까지",
-            "narration": "향 만족도 역시 후기 대부분이 아주 만족한다고 하네요.",
+            "caption": "진짜 촉촉할까",
+            "highlight": "진짜 촉촉할까",
+            "narration": "후기 설문 보니까 향이랑 보습력 아주 만족한다는 평이 대부분이래요. 별 5개 비율도 84%나 돼요.",
             "type": "normal"
           },
           {
-            "caption": "62% 할인",
-            "highlight": "62%",
-            "narration": "정가 21,600원에서 지금 8,180원으로 62% 할인 중! 가격은 바뀔 수 있어요.",
+            "caption": "가격 대박이지",
+            "highlight": "가격 대박",
+            "narration": "카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성이 정가 21,600원에서 지금 8,180원이에요! 가격은 바뀔 수 있어요.",
             "type": "normal"
           },
           {
-            "caption": "프로필 확인",
-            "highlight": "프로필",
-            "narration": "상품평 5만 개 넘는 카밀 핸드 앤 네일 크림, 프로필 링크에서 3번 확인하세요!",
+            "caption": "지금 바로 확인",
+            "highlight": "바로 확인",
+            "narration": "프로필 링크에서 3번 확인하세요.",
             "type": "normal"
           }
         ],
-        "description": "쿠팡 평점 4.8점과 5만 개 넘는 상품평으로 검증된 카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성! 지금 놓치면 아쉬운 62% 할인가로 만나보세요.",
+        "description": "건조한 손을 촉촉하게 지켜주는 카밀 핸드 앤 네일 크림 클래식 3개 구성을 파격 할인가로 만나보세요. 압도적인 평점과 후기로 검증된 핸드크림입니다.",
         "hashtags": [
           "#카밀핸드크림",
           "#핸드크림추천",
           "#카밀",
-          "#환절기필수품",
-          "#올영핸드크림"
+          "#손보습",
+          "#올영추천템",
+          "#쇼츠"
         ]
       }
     },
     {
       "kind": "tip",
-      "text": "니트 보풀 때문에 스트레스받을 때\n\n보풀 제거기가 없어도 일회용 면도기 하나면 해결됩니다.\n\n니트를 평평하게 펴두고 결 따라 살살 긁어내듯 밀어주면 끝이에요.\n\n너무 세게 누르면 옷감이 상할 수 있으니 힘을 빼고 긁어내는 게 핵심입니다.\n\n자주 입는 옷 보풀 깔끔하게 정리해보세요!",
-      "photo_query": "knit sweater fabric",
+      "text": "여러분은 집안일을 할 때 어떤 루틴을 가지고 계신가요?\n\n저는 아침에 눈 뜨자마자 이불을 개는 것부터 시작해요.\n거창한 청소는 아니더라도 매일 조금씩 하는 루틴이 일상을 지탱해주는 것 같거든요.\n\n여러분의 기분 좋은 하루를 만드는 작은 습관이 궁금해요. 댓글로 공유해주세요!",
+      "photo_query": "cozy morning bed",
       "done": false
     },
     {
       "kind": "tip",
-      "text": "텀블러 안쪽 찌든 때 깔끔하게 지우는 법\n\n자주 쓰는 텀블러, 입구가 좁아서 손이 안 닿아 세척하기 힘들죠?\n\n계란 껍데기를 굵게 부수어 텀블러에 넣고 따뜻한 물과 함께 흔들어보세요.\n\n껍데기의 마찰력 덕분에 구석구석 찌든 때가 깨끗하게 닦입니다.\n\n세제 없이도 냄새까지 싹 빠지니 꼭 해보세요!",
-      "photo_query": "reusable stainless tumbler",
+      "text": "습도가 높아지는 장마철, 빨래 냄새가 걱정이죠.\n\n건조기가 없다면 선풍기를 빨래 건조대 아래에서 위로 향하게 틀어보세요.\n공기 순환이 빨라져서 꿉꿉한 냄새 없이 빠르게 마른답니다.\n\n수건 사이에 신문지를 끼워두는 것도 제습 효과가 있어 좋아요. 🌧️",
+      "photo_query": "laundry drying indoor",
       "done": false
     },
     {
@@ -543,53 +403,183 @@
         "five_star_pct": "85",
         "trend": "'핫팩' 인기 검색어 4위"
       },
-      "text": "'핫팩'이 이번 주 네이버 쇼핑 스포츠/레저 분야 인기 검색어 4위에 올랐어요. 🔥\n\n겨울철 핫팩을 고를 땐 부담 없는 가격과 온기 지속력을 살피는 게 좋은데요.\n\n'해피데이 따뜻해 포켓용 핫팩 100g 20개'가 그 기준에 잘 맞아요.\n8,000원에 쿠팡 상품평 86,332개(평점 4.7점)가 쌓인 제품이에요. 별 5개 비율이 85%이고, 한 달간 4,000명 이상이 구매했다고 표시되어 있어요.\n\n후기 대부분이 온도가 오래 유지되고 후끈후끈하다고 해요.\n구매자 후기 중 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\"이라는 평도 있네요.\n\n링크는 답글에 둘게요.",
+      "text": "이번 주 네이버 쇼핑 스포츠/레저 인기 검색어 4위가 '핫팩'이더라고요. ❄️\n\n추운 날 핫팩 고를 땐 지속력과 가성비를 같이 확인하는 게 좋은데요.\n'해피데이 따뜻해 포켓용 핫팩 100g 20개'가 좋은 예시예요.\n\n8,000원에 쿠팡 평점 4.7점, 상품평이 86,332개 달린 제품이에요. 한 달간 4,000명 이상 구매했고, 후기 대부분이 오래 유지되고 후끈후끈하다고 해요.\n\n구매자 후기 중 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\"이라는 평도 있어요.\n\n링크는 답글에 둘게요!",
       "done": false,
       "format": "before_after",
       "script": {
-        "title": "한 달간 4천 명이 산 포켓용 핫팩 #shorts",
-        "hook": "리뷰 8만 개 핫팩",
-        "hook_highlight": "리뷰 8만 개",
+        "title": "상품평 8만 개 넘은 해피데이 따뜻해 포켓용 핫팩 #shorts",
+        "hook": "상품평 8만 개 넘은 핫팩",
+        "hook_highlight": "상품평 8만 개",
         "scenes": [
           {
-            "caption": "출근길 너무 추워",
-            "highlight": "출근길",
-            "narration": "아침마다 칼바람 불어서 주머니에 손 넣고 다녀도 손이 꽁꽁 얼어붙죠?",
+            "caption": "요즘 제일 인기",
+            "highlight": "인기",
+            "narration": "요즘 네이버 쇼핑에서 많이 찾는 핫팩, 찾고 있었다면 주목해 보세요.",
             "type": "normal"
           },
           {
-            "caption": "후기 보니까",
-            "highlight": "후기",
-            "narration": "구매자 후기 중에 \"따뜻하게 해드리리라 ㅎ\" 이런 후기가 있어요.",
+            "caption": "추운 날 필수",
+            "highlight": "필수",
+            "narration": "추운 날씨에 손은 시린데 주머니 속에서 금방 식어버리면 정말 난감하죠.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "구매자 후기 중에 \"따뜻하게 해드리리라 ㅎ\" 그리고 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\" 이런 후기가 있어요.",
             "type": "reviews"
           },
           {
-            "caption": "후끈후끈해요",
-            "highlight": "후끈후끈",
-            "narration": "후기 설문을 보면 온열 기능이 후끈후끈하다는 평이 많고 오래 유지된다는 평이 많아요.",
+            "caption": "후끈한 지속력",
+            "highlight": "지속력",
+            "narration": "후기 설문을 보면 오래 유지된다는 평과 후끈후끈하다는 평이 정말 많고, 쿠팡 평점 4.7점에 별 5개 비율도 85%예요.",
             "type": "normal"
           },
           {
-            "caption": "다들 이걸 사요",
-            "highlight": "다들",
-            "narration": "상품평 8만 6천 개에 쿠팡 평점 4.7점, 한 달간 4천 명 이상이 구매했어요.",
+            "caption": "가성비 따뜻함",
+            "highlight": "가성비",
+            "narration": "해피데이 따뜻해 포켓용 핫팩 100g 20개 구성이고 가격은 8,000원입니다. 가격은 바뀔 수 있어요.",
             "type": "normal"
           },
           {
-            "caption": "지금 8,000원",
-            "highlight": "8,000원",
-            "narration": "해피데이 따뜻해 포켓용 핫팩 100g 20개 구성이 8,000원이에요. 가격은 바뀔 수 있어요. 프로필 링크에서 5번 확인하세요",
+            "caption": "프로필 링크 확인",
+            "highlight": "프로필 링크",
+            "narration": "더 자세한 내용은 프로필 링크에서 5번 확인하세요.",
             "type": "normal"
           }
         ],
-        "description": "한 달간 4천 명 이상이 구매한 해피데이 포켓용 핫팩 100g 20개 구성입니다. 쿠팡 평점 4.7점과 수많은 후기로 검증된 따뜻한 가성비 필수템을 만나보세요.",
+        "description": "추운 날씨에 가성비 좋게 쓰기 좋은 해피데이 따뜻해 포켓용 핫팩 100g 20개 제품입니다. 쿠팡 평점 4.7점과 수많은 상품평으로 검증된 따뜻함을 만나보세요.",
         "hashtags": [
           "#핫팩",
-          "#포켓용핫팩",
-          "#해피데이핫팩",
           "#손핫팩",
+          "#포켓핫팩",
+          "#해피데이핫팩",
           "#겨울필수품",
-          "#스포츠레저"
+          "#가성비핫팩"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "아이 키우다 보면 장난감이 순식간에 늘어나죠.\n\n모든 장난감을 다 꺼내두기보다 바구니에 담아 숨겨두고 주기적으로 바꿔주세요.\n아이가 새로운 장난감처럼 느끼고 더 집중해서 놀이하더라고요.\n\n정리 스트레스도 줄고 아이의 호기심도 채워주는 일석이조 방법이에요.",
+      "photo_query": "organized toy basket",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "립스틱이 부러졌을 때 당황하지 마세요.\n\n라이터 불로 부러진 단면을 살짝 녹여서 본체에 붙인 뒤 냉장고에 10분만 넣어두세요.\n감쪽같이 다시 새것처럼 사용할 수 있답니다.\n\n버리기 아까운 립스틱, 이렇게 살려보세요. 💄",
+      "photo_query": "lipstick makeup repair",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 9,
+      "product": {
+        "keyword": "크리스마스트리",
+        "category": "생활/건강",
+        "trend_rank": 8,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC",
+        "partner_url": "https://link.coupang.com/a/iVqq7PUDOC",
+        "notes": "",
+        "price": "36810",
+        "name": "하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c6c/77a4436601f1f97d8d42d76347b90457ffe1d6057f8daa4ece67a2201ea0.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2874281260534061-b659421c-0665-462b-9253-ebb8b88974bd.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2261284248903743-07f7dfcb-b407-445b-903a-4b05d7a8060b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2259572174117590-ecbb8f83-4c7c-46e0-b027-a251fe50c24a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86689019790701-cc8d0a34-9399-419f-ab18-71d5177ddb17.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81003735399826-712407f2-f88a-4c5e-8c2d-0e42ec7df2bb.png"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/6761140003",
+        "brand": "하우쎈스",
+        "list_price": "40900",
+        "rating": "4.6",
+        "reviews": "10965",
+        "desc": "현재 별점 4.6점, 리뷰 10965개를 가진 하우쎈스 트리 풀세트! 트리 + LED 전구 + 장신구 + 특별구성품, 1.4m 높이.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "원하던 사이즈에 구성품도 다양해서 좋아요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 트리는 이거 사세요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 분위기 제대로나네요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "아주 만족스러워요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "80",
+        "trend": "'크리스마스트리' 인기 검색어 8위"
+      },
+      "text": "이번 주 네이버 쇼핑 생활/건강 인기 검색어 8위에 오른 크리스마스트리, 다들 보고 계시죠?\n\n트리를 고를 때는 풍성한 구성과 인테리어에 어울리는 색상인지 꼼꼼히 보셔야 해요.\n\n하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)는 정가 40,900원에서 36,810원으로 할인 중이에요.\n\n쿠팡 평점 4.6점에 상품평이 10,965개나 되고 별 5개 비율이 80%예요.\n\n디자인과 색상 관련 후기 대부분이 아주 만족스럽다네요.\n\n구매자 후기 중 \"원하던 사이즈에 구성품도 다양해서 좋아요.\"라는 평이 있어요.\n\n링크는 답글에 둘게요",
+      "done": false,
+      "format": "dont_buy_instead",
+      "script": {
+        "title": "리뷰 1만 개 돌파! 크리스마스 트리 고민 끝 #shorts",
+        "hook": "리뷰 1만 개 넘은 트리",
+        "hook_highlight": "리뷰 1만 개",
+        "scenes": [
+          {
+            "caption": "어설픈 트리 고르면?",
+            "highlight": "어설픈 트리",
+            "narration": "겨울 분위기 내려고 트리 샀다가, 구성품 허술해서 실망한 적 있으시죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "분위기 제대로 내려면",
+            "highlight": "분위기 제대로",
+            "narration": "크리스마스 트리 고를 때 디자인이랑 색감 꼭 따져봐야 해요. 실패 없는 하우쎈스 트리 풀세트 소개해 드릴게요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 중에 \"크리스마스 분위기 제대로나네요!\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "선택 이유 확인!",
+            "highlight": "선택 이유",
+            "narration": "후기 대부분이 디자인이랑 색상에 아주 만족한다고 해요. 쿠팡 평점 4.6점에 별 5개 비율이 80%나 되거든요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 10% 할인 중",
+            "highlight": "10% 할인",
+            "narration": "이번 주 네이버 생활/건강 인기 검색어 8위인 이 트리, 정가 40,900원에서 지금 36,810원으로 10% 할인 중이에요. 가격은 바뀔 수 있으니 참고하세요.",
+            "type": "normal"
+          },
+          {
+            "caption": "9번을 확인하세요",
+            "highlight": "9번",
+            "narration": "올해 크리스마스 준비는 이걸로 끝내보세요. 프로필 링크에서 9번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "리뷰 1만여 개의 검증된 하우쎈스 트리 풀세트! 내츄럴와인 컬러 1.4m 사이즈로 집안 분위기를 바꿔보세요. 지금 할인 가격으로 만나볼 수 있습니다.",
+        "hashtags": [
+          "#크리스마스트리",
+          "#하우쎈스",
+          "#트리꾸미기",
+          "#홈인테리어",
+          "#연말준비"
         ]
       }
     }
