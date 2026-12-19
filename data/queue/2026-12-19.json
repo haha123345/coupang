@@ -2,356 +2,8 @@
   "day": "2026-12-19",
   "shorts": [
     {
-      "number": 3,
-      "format": "price_check",
-      "product": {
-        "keyword": "핸드크림",
-        "category": "화장품/미용",
-        "trend_rank": 2,
-        "search_url": "https://www.coupang.com/np/search?q=%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC",
-        "partner_url": "https://link.coupang.com/a/iVpZrV99yu",
-        "notes": "100ml 3개 구성 기준 가격(8,180원)이며 상품 페이지 기본 옵션은 10개 24,000원입니다.",
-        "price": "8180",
-        "name": "카밀 핸드 앤 네일 크림 클래식, 100ml, 3개",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/329800891449468-cfd2989e-3c6c-4b55-b4a6-ccefc3e210a1.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573701282162-1f699056-e08d-46e3-9907-5fe1214ccb10.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573775485357-f321aaf5-9fc2-4eb7-a09e-eec0465523ec.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/8573837557901-8f3d5f72-a647-4656-82f8-4605f30c68f1.jpg"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/9727610179",
-        "brand": "카밀",
-        "list_price": "21600",
-        "rating": "4.8",
-        "reviews": "52591",
-        "desc": "현재 별점 4.8점, 리뷰 52591개를 가진 카밀 핸드 앤 네일 크림 클래식! 100ml 3개 구성 8,180원. 지금 쿠팡에서 더 저렴하고 다양한 핸드크림 제품들을 확인해보세요.",
-        "buyers": "한 달간 500명 이상 구매했어요",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "보습력이 오래가서 너무 만족해요."
-          },
-          {
-            "rating": 5,
-            "text": "향도좋고 손이 건조하지가 않아요"
-          },
-          {
-            "rating": 5,
-            "text": "보습력도 흡수력도 향기도 만족스러워요!"
-          }
-        ],
-        "survey": [
-          {
-            "q": "향 만족도",
-            "a": "아주만족해요",
-            "n": 70,
-            "tot": 100
-          },
-          {
-            "q": "보습력",
-            "a": "아주 만족해요",
-            "n": 80,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "84",
-        "trend": "'핸드크림' 인기 검색어 2위"
-      },
-      "script": {
-        "title": "정가 2만 원대 핸드크림이 지금 8천 원대? #shorts",
-        "hook": "리뷰 5만 개 돌파한 핸드크림",
-        "hook_highlight": "5만 개",
-        "scenes": [
-          {
-            "caption": "손 건조해서 고민이죠?",
-            "highlight": "건조해서",
-            "narration": "손이 갈라지고 건조해서 고민인 분들 많으시죠? 요즘 네이버에서 가장 많이 찾는 핸드크림, 카밀 클래식 소개해 드릴게요.",
-            "type": "normal"
-          },
-          {
-            "caption": "보습력과 향까지 완벽",
-            "highlight": "보습력",
-            "narration": "이 제품, 보습력은 물론이고 향까지 좋아서 평점 4.8점을 기록 중이에요. 끈적임 없이 흡수되니까 데일리로 쓰기 정말 좋죠.",
-            "type": "normal"
-          },
-          {
-            "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "구매자 후기 중에 \"보습력이 오래가서 너무 만족해요.\" 이런 평이 있고, \"향도좋고 손이 건조하지가 않아요\" 라는 후기도 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "검증된 인기와 만족도",
-            "highlight": "만족도",
-            "narration": "후기 대부분이 향과 보습력에 아주 만족한다고 답했고요. 전체 상품평 중 별 5개 비율이 무려 84%나 됩니다.",
-            "type": "normal"
-          },
-          {
-            "caption": "지금 62% 파격 할인",
-            "highlight": "62%",
-            "narration": "정가 21,600원이었던 100ml 3개 구성을 지금 8,180원에 가져가실 수 있어요. 가격은 변동될 수 있으니 서두르세요.",
-            "type": "normal"
-          },
-          {
-            "caption": "프로필 링크 3번 확인",
-            "highlight": "3번",
-            "narration": "한 달간 500명 이상 구매한 카밀 핸드크림, 프로필 링크에서 3번을 확인하세요.",
-            "type": "normal"
-          }
-        ],
-        "description": "건조한 손을 촉촉하게 관리하는 국민 핸드크림 카밀 클래식! 지금 62% 할인된 가격으로 만나보세요. 별점 4.8점의 검증된 보습력을 경험할 시간입니다.",
-        "hashtags": [
-          "#카밀핸드크림",
-          "#핸드크림추천",
-          "#올리브영핸드크림",
-          "#보습관리",
-          "#가성비쇼핑"
-        ]
-      },
-      "done": false
-    },
-    {
-      "number": 5,
-      "format": "top3_points",
-      "product": {
-        "keyword": "핫팩",
-        "category": "스포츠/레저",
-        "trend_rank": 4,
-        "search_url": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9",
-        "partner_url": "https://link.coupang.com/a/iVp43hvnVc",
-        "notes": "",
-        "price": "8000",
-        "name": "해피데이 따뜻해 포켓용 핫팩 100g, 20개",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/9/faedd96b-36a1-4504-960c-6991f694982b.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/5/9187ad6c-e18a-4c36-a9ee-7b556c95e3be.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/0no5vkxz/c18f235e83ac4b16b56b69035402b8ce.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/7jzfgjmi/983896f5c61542d3a35147de757fad34.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/egnt6j2b/4e863ede75604f60840c3fca5f0f1fd1.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/jvddgevo/41e8dabc18954488984e90197e1977d9.jpg"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/9032104227",
-        "brand": "해피데이",
-        "rating": "4.7",
-        "reviews": "86332",
-        "desc": "현재 별점 4.7점, 리뷰 86332개를 가진 해피데이 따뜻해 포켓용 핫팩 100g, 20개! 지금 쿠팡에서 더 저렴하고 다양한 손난로/핫팩 제품들을 확인해보세요.",
-        "buyers": "한 달간 4,000명 이상 구매했어요",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "따뜻하게 해드리리라 ㅎ"
-          },
-          {
-            "rating": 5,
-            "text": "부담 없이 매일 사용하기 좋은 따뜻한 손핫팩"
-          },
-          {
-            "rating": 5,
-            "text": "따뜻한 가성비 필수템"
-          }
-        ],
-        "survey": [
-          {
-            "q": "지속력",
-            "a": "오래 유지돼요",
-            "n": 85,
-            "tot": 100
-          },
-          {
-            "q": "온열 기능",
-            "a": "후끈후끈해요",
-            "n": 75,
-            "tot": 100
-          }
-        ],
-        "five_star_pct": "85",
-        "trend": "'핫팩' 인기 검색어 4위"
-      },
-      "script": {
-        "title": "리뷰 8만 개 돌파! 요즘 가장 많이 찾는 핫팩 TOP 4 #shorts",
-        "hook": "리뷰 8만 개 넘은 국민 핫팩",
-        "hook_highlight": "리뷰 8만 개",
-        "scenes": [
-          {
-            "caption": "날씨 갑자기 추워졌죠?",
-            "highlight": "갑자기 추워졌죠",
-            "narration": "아침저녁으로 날씨가 갑자기 쌀쌀해졌죠? 이럴 때 꼭 필요한 게 바로 핫팩입니다.",
-            "type": "normal"
-          },
-          {
-            "caption": "스포츠/레저 인기 검색어 4위",
-            "highlight": "인기 검색어 4위",
-            "narration": "요즘 스포츠와 레저 분야에서 가장 많이 찾는 해피데이 핫팩, 왜 이렇게 인기일까요?",
-            "type": "normal"
-          },
-          {
-            "caption": "구매자 반응은?",
-            "highlight": "구매자 반응",
-            "narration": "실제 구매자 후기 중에 \"따뜻하게 해드리리라 ㅎ\", \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\" 이런 후기가 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "지속력과 온열감 최고",
-            "highlight": "지속력과 온열감",
-            "narration": "후기 대부분이 오래 유지돼서 좋다고 하고, 또 대부분이 후끈후끈해서 만족스럽다는 평이 많아요.",
-            "type": "normal"
-          },
-          {
-            "caption": "별 5개 비율 85%",
-            "highlight": "85%",
-            "narration": "평점 4.7점에 별 5개 비율이 무려 85%나 됩니다. 한 달간 4천 명 이상이 선택한 이유가 있겠죠?",
-            "type": "normal"
-          },
-          {
-            "caption": "8,000원에 20개!",
-            "highlight": "8,000원",
-            "narration": "20개 한 박스에 8,000원, 가성비까지 챙겼습니다. 가격은 바뀔 수 있으니 프로필 링크에서 5번 확인하세요.",
-            "type": "normal"
-          }
-        ],
-        "description": "올겨울 필수템! 리뷰 8만 개가 증명하는 해피데이 핫팩. 따뜻함과 지속력 모두 잡은 가성비 핫팩을 지금 바로 만나보세요.",
-        "hashtags": [
-          "#핫팩",
-          "#해피데이핫팩",
-          "#겨울필수템",
-          "#가성비핫팩",
-          "#쇼핑꿀팁"
-        ]
-      },
-      "done": false
-    }
-  ],
-  "threads": [
-    {
-      "kind": "tip",
-      "text": "가구 배치를 바꿀 때 꼭 기억하세요.\n\n큰 가구는 벽면에 딱 붙이지 말고 5cm만 띄워보세요.\n\n환기가 훨씬 잘 되어 곰팡이 방지에 효과적이고, 공간감이 살아나 방이 더 넓어 보여요.\n\n가구 뒤쪽 먼지 청소하기도 훨씬 수월해진답니다.",
-      "photo_query": "living room furniture arrangement",
-      "done": true,
-      "url": "텔레그램 전송 (직접 게시)"
-    },
-    {
-      "kind": "tip",
-      "text": "가전제품 오래 쓰는 흔한 실수.\n\n코드만 뽑아두면 끝인 줄 알았죠?\n\n먼지가 쌓인 플러그는 화재의 원인이 될 수 있어요.\n\n오래 사용하지 않는 가전은 코드를 뽑고 마른 헝겊으로 단자를 한 번씩 닦아주세요.\n\n작은 습관이 안전을 지킵니다. 🔌",
-      "photo_query": "clean electrical plug",
-      "done": true,
-      "url": "텔레그램 전송 (직접 게시)"
-    },
-    {
-      "kind": "link",
-      "number": 2,
-      "product": {
-        "keyword": "텀블러",
-        "category": "생활/건강",
-        "trend_rank": 2,
-        "search_url": "https://www.coupang.com/np/search?q=%ED%85%80%EB%B8%94%EB%9F%AC",
-        "partner_url": "https://link.coupang.com/a/iVpYtDfOeG",
-        "notes": "",
-        "price": "9690",
-        "name": "코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔",
-        "image_urls": [
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/343203829411945-aeed7fa8-cc6a-46d0-85e7-e99fe822acae.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5212458774952297-5768a8fd-103f-4290-81a0-da726189e06b.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756365015-ba39b08a-f412-49f7-b350-e3dc4896cb95.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875335739066-fef1c858-faab-4dc3-a723-b39bf3f1c4d4.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756127416-4fa7a595-223b-4c46-815c-40c197072789.jpg",
-          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875505940427-8dec0727-929d-4aa9-b80e-fdc32a6a4bb8.jpg"
-        ],
-        "product_url": "https://www.coupang.com/vp/products/2057731929",
-        "brand": "코멧",
-        "list_price": "15400",
-        "rating": "4.7",
-        "reviews": "20151",
-        "desc": "현재 별점 4.7점, 리뷰 20151개를 가진 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔! 지금 쿠팡에서 더 저렴하고 다양한 텀블러/쉐이커 제품들을 확인해보세요.",
-        "buyers": "한 달간 1,000명 이상 구매했어요",
-        "top_reviews": [
-          {
-            "rating": 5,
-            "text": "기성비 최고 왜 1등인지 알거같음"
-          },
-          {
-            "rating": 5,
-            "text": "대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러"
-          },
-          {
-            "rating": 5,
-            "text": "대용량 텀블러 차가움이 오래가요!"
-          }
-        ],
-        "five_star_pct": "85",
-        "trend": "'텀블러' 인기 검색어 2위"
-      },
-      "text": "쿠팡 상품평만 20,151개 쌓인 텀블러가 있어요.\n\n정가 15,400원에서 37% 할인해 지금 9,690원인데요.\n\n텀블러 고를 땐 세척솔이나 빨대 같은 부속품이 기본으로 알차게 포함됐는지 살펴보는 게 좋아요.\n\n코멧 진공 스테인리스 텀블러는 손잡이와 빨대, 빨대뚜껑, 빨대솔까지 다 챙겨주는 구성입니다.\n\n구매자 후기 중 \"대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러\"라는 평가도 있네요.\n\n링크는 답글에 둘게요.",
-      "done": true,
-      "format": "before_after",
-      "script": {
-        "title": "리뷰 2만개 쌓인 텀블러가 9천원대? 알찬 구성 스테인리스 텀블러 #shorts",
-        "hook": "리뷰만 2만 개 넘어?",
-        "hook_highlight": "2만 개",
-        "scenes": [
-          {
-            "caption": "리뷰만 2만 개 넘어?",
-            "highlight": "2만 개",
-            "narration": "텀블러 하나 보는데 리뷰만 2만 개 넘게 달린 이유, 궁금하지 않으세요?",
-            "type": "normal"
-          },
-          {
-            "caption": "얼음 금방 녹아 답답할 때",
-            "highlight": "금방 녹아",
-            "narration": "금방 녹아버리는 얼음 때문에 미지근한 음료 마시거나 들고 다니기 불편하셨죠?",
-            "type": "normal"
-          },
-          {
-            "caption": "손잡이에 빨대 세트까지",
-            "highlight": "빨대 세트까지",
-            "narration": "코멧 진공 스테인리스 텀블러는 진공 보온보냉에 손잡이, 빨대, 빨대솔까지 풀세트로 챙겨줘요.",
-            "type": "normal"
-          },
-          {
-            "caption": "실제 후기 보니까",
-            "highlight": "실제 후기",
-            "narration": "구매자 후기 중에 \"대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러\"라는 후기가 있어요.",
-            "type": "reviews"
-          },
-          {
-            "caption": "지금 9천 원대 할인 중!",
-            "highlight": "9천 원대",
-            "narration": "쿠팡 별 5개 비율만 85%인데, 정가 15,400원에서 37% 할인된 9,690원에 판매 중이에요. 가격은 바뀔 수 있어요.",
-            "type": "normal"
-          },
-          {
-            "caption": "프로필 2번에서 확인",
-            "highlight": "2번",
-            "narration": "가성비 알찬 텀블러 찾으셨다면 지금 프로필 링크에서 2번 확인하세요!",
-            "type": "normal"
-          }
-        ],
-        "description": "리뷰 20,000개 이상 달린 코멧 진공 스테인리스 텀블러 세트!\n손잡이부터 빨대, 빨대솔까지 포함된 알찬 구성을 37% 할인된 가격에 확인해보세요.",
-        "hashtags": [
-          "#텀블러",
-          "#텀블러추천",
-          "#코멧텀블러",
-          "#스테인리스텀블러",
-          "#대용량텀블러",
-          "#가성비템"
-        ]
-      },
-      "url": "텔레그램 전송 (직접 게시)"
-    },
-    {
-      "kind": "tip",
-      "text": "여러분은 어떤 기준으로 옷을 정리하시나요?\n\n계절이 바뀔 때마다 옷장 정리를 하는데, 잘 안 입게 되는 옷을 골라내는 기준이 참 어렵더라고요.\n\n1년 동안 한 번도 안 입은 옷은 과감히 나눔하는 게 좋을까요?\n\n여러분의 정리 노하우가 궁금해요.",
-      "photo_query": "organized closet clothes",
-      "done": false
-    },
-    {
-      "kind": "tip",
-      "text": "건조한 요즘, 피부 관리는 어떻게 하시나요?\n\n세안 직후 물기가 살짝 남은 상태에서 바로 보습제를 바르는 게 핵심이에요.\n\n수분이 날아가기 전에 잠그는 느낌으로 톡톡 두드려주세요.\n\n별거 아닌 것 같아도 확실히 속건조가 덜해요. ✨",
-      "photo_query": "skincare routine face",
-      "done": false
-    },
-    {
-      "kind": "link",
       "number": 9,
+      "format": "top3_points",
       "product": {
         "keyword": "크리스마스트리",
         "category": "생활/건강",
@@ -406,71 +58,279 @@
         "five_star_pct": "80",
         "trend": "'크리스마스트리' 인기 검색어 8위"
       },
-      "text": "쿠팡 상품평만 10,965개 쌓인 크리스마스트리가 있어요.\n\n트리 고를 땐 공간에 알맞은 크기와 소품 구성이 알찬지 확인하는 게 편한데요.\n\n하우쎈스 트리 풀세트(1.4m)가 그 기준에 잘 맞아요.\n\n후기 대부분이 디자인과 색상에 만족스럽다고 해요.\n구매자 후기 중 \"원하던 사이즈에 구성품도 다양해서 좋아요.\"라는 평도 있네요.\n\n정가 40,900원에서 10% 할인해 36,810원이에요.\n\n링크는 답글에 둘게요.",
-      "done": false,
-      "format": "dont_buy_instead",
       "script": {
-        "title": "상품평 1만개 돌파! 크리스마스트리 실패 없이 고르는 법 #shorts",
-        "hook": "상품평 1만개 넘은 트리",
-        "hook_highlight": "1만개 넘은",
+        "title": "실패 없는 크리스마스트리, 지금 할인 중! #shorts",
+        "hook": "요즘 제일 핫한 트리",
+        "hook_highlight": "제일 핫한 트리",
         "scenes": [
           {
-            "caption": "잘못 사면 후회해요",
-            "highlight": "후회해요",
-            "narration": "크리스마스트리 아무거나 샀다가 구성품도 허술하고 분위기도 안 살아서 후회한 적 있으신가요?",
+            "caption": "요즘 제일 핫한 트리",
+            "highlight": "제일 핫한 트리",
+            "narration": "요즘 네이버에서 제일 많이 찾는 크리스마스트리, 검색어 8위 오른 제품이에요.",
             "type": "normal"
           },
           {
-            "caption": "풍성한 풀세트 구성",
-            "highlight": "풀세트 구성",
-            "narration": "실패 없는 기준을 찾는다면 하우쎈스 트리 풀세트 1.4m 내츄럴와인을 확인해 보세요.",
+            "caption": "어떤 걸 사야 할까?",
+            "highlight": "어떤 걸",
+            "narration": "매년 이맘때면 어떤 트리 살지 고민되시죠? 구성품 고민 끝내줄 하우쎈스 트리 풀세트예요.",
             "type": "normal"
           },
           {
             "caption": "구매자 반응은?",
             "highlight": "구매자 반응",
-            "narration": "실제 후기 중에 \"원하던 사이즈에 구성품도 다양해서 좋아요.\" \"크리스마스 분위기 제대로나네요!\" 이런 후기가 있어요.",
+            "narration": "구매자 후기 중에 \"크리스마스 분위기 제대로나네요!\" 이런 후기가 있어요.",
             "type": "reviews"
           },
           {
-            "caption": "별 5개 비율 80%",
-            "highlight": "80%",
-            "narration": "상품평 10,965개에 평점 4.6점, 별 5개 비율 80%에 후기 대부분이 디자인과 색상에 아주 만족했대요.",
+            "caption": "디자인 색상 만족",
+            "highlight": "만족",
+            "narration": "후기 설문을 보면 디자인이랑 색상 다들 아주 만족스러워한대요. 쿠팡 평점도 4.6점에 별 5개 비율이 80%나 돼요.",
             "type": "normal"
           },
           {
             "caption": "지금 10% 할인",
             "highlight": "10% 할인",
-            "narration": "정가 40,900원에서 지금 10% 할인된 36,810원이에요. 가격은 바뀔 수 있어요.",
+            "narration": "정가 40,900원에서 지금 36,810원으로 10% 할인 중이에요. 가격은 바뀔 수 있어요.",
             "type": "normal"
           },
           {
-            "caption": "프로필 링크 9번",
-            "highlight": "9번",
-            "narration": "크리스마스 분위기 제대로 내고 싶다면 프로필 링크에서 9번 확인하세요!",
+            "caption": "프로필 링크 확인",
+            "highlight": "프로필 링크",
+            "narration": "프로필 링크에서 9번 확인하세요!",
             "type": "normal"
           }
         ],
-        "description": "네이버 인기 검색어 상위권 키워드 '크리스마스트리' 인기 상품!\n상품평 1만 개가 증명하는 하우쎈스 트리 풀세트를 만나보세요.",
+        "description": "올해 크리스마스 준비는 하우쎈스 트리 풀세트로 시작해 보세요. 풍성한 구성과 예쁜 내츄럴와인 색상으로 분위기를 확실하게 바꿔줍니다.",
         "hashtags": [
           "#크리스마스트리",
-          "#하우쎈스트리",
           "#트리풀세트",
-          "#크리스마스장식",
-          "#인기트리"
+          "#하우쎈스",
+          "#크리스마스인테리어",
+          "#쇼핑쇼츠"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 2,
+      "format": "before_after",
+      "product": {
+        "keyword": "텀블러",
+        "category": "생활/건강",
+        "trend_rank": 2,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%85%80%EB%B8%94%EB%9F%AC",
+        "partner_url": "https://link.coupang.com/a/iVpYtDfOeG",
+        "notes": "",
+        "price": "9690",
+        "name": "코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/343203829411945-aeed7fa8-cc6a-46d0-85e7-e99fe822acae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/5212458774952297-5768a8fd-103f-4290-81a0-da726189e06b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756365015-ba39b08a-f412-49f7-b350-e3dc4896cb95.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875335739066-fef1c858-faab-4dc3-a723-b39bf3f1c4d4.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875756127416-4fa7a595-223b-4c46-815c-40c197072789.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/969875505940427-8dec0727-929d-4aa9-b80e-fdc32a6a4bb8.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/2057731929",
+        "brand": "코멧",
+        "list_price": "15400",
+        "rating": "4.7",
+        "reviews": "20151",
+        "desc": "현재 별점 4.7점, 리뷰 20151개를 가진 코멧 진공 스테인리스 텀블러 + 손잡이 + 빨대뚜껑 + 빨대 + 빨대솔! 지금 쿠팡에서 더 저렴하고 다양한 텀블러/쉐이커 제품들을 확인해보세요.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "기성비 최고 왜 1등인지 알거같음"
+          },
+          {
+            "rating": 5,
+            "text": "대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러"
+          },
+          {
+            "rating": 5,
+            "text": "대용량 텀블러 차가움이 오래가요!"
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'텀블러' 인기 검색어 2위"
+      },
+      "script": {
+        "title": "리뷰 2만 개 넘은 가성비 텀블러 #shorts",
+        "hook": "리뷰 2만 개 텀블러",
+        "hook_highlight": "리뷰 2만 개",
+        "scenes": [
+          {
+            "caption": "리뷰만 2만 개 돌파",
+            "highlight": "2만 개",
+            "narration": "리뷰가 무려 2만 개 넘게 달린 텀블러 찾으셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "얼음 금방 녹아 불편?",
+            "highlight": "금방 녹아",
+            "narration": "얼음 넣어도 금방 미지근해지고 빨대 챙기기 번거로우셨죠.",
+            "type": "normal"
+          },
+          {
+            "caption": "손잡이에 빨대솔까지",
+            "highlight": "빨대솔까지",
+            "narration": "진공 스테인리스에 손잡이랑 빨대 뚜껑, 전용 세척솔까지 다 들어있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기에도 \"대용량이라 넉넉하고 구성품까지 알찬 실용적인 텀블러\", \"대용량 텀블러 차가움이 오래가요!\"라는 평가가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "지금 9천 원대",
+            "highlight": "9천 원대",
+            "narration": "정가 만 5천 원대에서 37% 할인해 지금 9천 원대예요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "2번 확인하세요",
+            "highlight": "2번",
+            "narration": "프로필 링크에서 2번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "네이버 인기 검색어 텀블러 분야에서 주목받는 알찬 구성!\n손잡이와 빨대, 세척솔까지 풀세트로 실용성을 더했습니다.\n자세한 상품 스펙은 프로필 링크를 통해 확인해 보세요.",
+        "hashtags": [
+          "#텀블러",
+          "#스텐텀블러",
+          "#대용량텀블러",
+          "#보랭텀블러",
+          "#코멧텀블러"
+        ]
+      },
+      "done": false
+    }
+  ],
+  "threads": [
+    {
+      "kind": "tip",
+      "text": "암막 커튼 고를 때\n빛 샘 방지하려면\n이것 꼭 확인하세요.\n\n커튼 박스 안쪽까지\n레일을 꽉 채워 설치해야\n아침에 빛이 안 새요.\n\n길이도 바닥에 살짝 닿게 해야\n우풍도 확실히 막아줍니다.\n오늘 밤엔 레일 위치\n한번 확인해 보세요.",
+      "photo_query": "blackout curtain bedroom",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "세탁기 탈수할 때\n쿵쾅거리는 소리 난다면\n수평 확인이 먼저예요.\n\n많은 분들이 세탁물 양만\n탓하시더라고요.\n\n한쪽으로 쏠린 빨래를 펴거나\n발판 높낮이만 조절해도\n소음이 싹 사라져요.\n오늘 퇴근길에\n세탁기 한번 흔들어보기.",
+      "photo_query": "washing machine home",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 10,
+      "product": {
+        "keyword": "음식물처리기",
+        "category": "디지털/가전",
+        "trend_rank": 9,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVqseaBok0",
+        "notes": "건조+분쇄 방식 2L, 설치가 필요 없는 가정용입니다.",
+        "price": "306900",
+        "name": "쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167241925197175-c3cff543-57b4-4036-856c-e6ba8a6f0fd7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65689044541602-6b4b5180-a844-4c09-9b1e-e9307616c786.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65719390737953-13a871c9-9079-49e9-801e-4455bf5634dc.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363458907052-9b1d8550-fb3f-4fcd-b4a7-6b08b3b1c5ae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363357615972-a721bbd6-3093-495f-9677-c804b395d3fa.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/653933206536248-e0e37240-3b60-4232-907a-a94bc05e8cba.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9173598865",
+        "brand": "쿠쿠",
+        "list_price": "649000",
+        "rating": "4.7",
+        "reviews": "2389",
+        "desc": "현재 별점 4.7점, 리뷰 2389개를 가진 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용! 건조+분쇄 방식 2L, 본체+건조통+활성탄 필터 구성.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "음쓰 버릴일 없어서 편리함"
+          },
+          {
+            "rating": 5,
+            "text": "돌아가도 무조건 음쓰처리는 쿠쿠임"
+          },
+          {
+            "rating": 5,
+            "text": "음식물 냄새로부터 자유로워졌어요."
+          }
+        ],
+        "five_star_pct": "87",
+        "trend": "'음식물처리기' 인기 검색어 9위"
+      },
+      "text": "이번 주 네이버 쇼핑 '디지털/가전' 검색어 9위에 오른 음식물처리기, 고를 때 후기와 할인율 많이 보시죠?\n\n쿠팡에서 상품평 2,389개와 평점 4.7점을 기록 중인 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)입니다. 정가 649,000원에서 306,900원으로 52% 할인 중이에요.\n\n설치가 필요 없는 2L 건조+분쇄 방식 가정용 제품으로, 쿠팡에서 한 달간 1,000명 이상 구매했고 별 5개 비율이 87%에 달합니다.\n\n구매자 후기 중 \"음식물 냄새로부터 자유로워졌어요.\"라는 평이 있네요.\n\n링크는 답글에 둘게요",
+      "done": false,
+      "format": "dont_buy_instead",
+      "script": {
+        "title": "음식물처리기, 아무거나 사면 후회하는 이유 #shorts",
+        "hook": "지금 52% 할인 중인 음식물처리기",
+        "hook_highlight": "52% 할인",
+        "scenes": [
+          {
+            "caption": "음쓰 처리기 아무거나 사면 후회",
+            "highlight": "후회",
+            "narration": "음식물처리기, 꼼꼼히 안 따지고 샀다가 나중에 후회하는 분들 정말 많거든요.",
+            "type": "normal"
+          },
+          {
+            "caption": "건조+분쇄 방식으로 싹 해결",
+            "highlight": "건조+분쇄",
+            "narration": "쿠쿠 에코웨일은 설치가 필요 없는 건조 분쇄 방식이라, 냄새 걱정 없이 깔끔해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자",
+            "narration": "실제 후기를 보면 \"음쓰 버릴일 없어서 편리함\", \"음식물 냄새로부터 자유로워졌어요\"라는 평이 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "별 5개 비율 87%",
+            "highlight": "87%",
+            "narration": "평점 4.7점에 상품평 2,389개, 별 5개 비율이 87%나 되는 인기 제품이죠.",
+            "type": "normal"
+          },
+          {
+            "caption": "한 달간 1,000명 이상 선택",
+            "highlight": "1,000명",
+            "narration": "요즘 네이버 인기 검색어 9위인 음식물처리기, 한 달간 1,000명 이상이 선택했습니다.",
+            "type": "normal"
+          },
+          {
+            "caption": "정가 649,000원 → 306,900원",
+            "highlight": "306,900원",
+            "narration": "지금 52% 할인된 가격에 만나보세요. 가격은 바뀔 수 있으니 프로필 링크에서 10번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "음식물처리기 고민 중이라면 주목! 설치 필요 없는 쿠쿠 에코웨일 건조 분쇄 방식의 장점과 실제 후기를 확인해보세요. 지금 52% 할인 혜택까지 놓치지 마세요.",
+        "hashtags": [
+          "#음식물처리기",
+          "#쿠쿠음식물처리기",
+          "#주방꿀템",
+          "#살림꿀팁",
+          "#에코웨일"
         ]
       }
     },
     {
       "kind": "tip",
-      "text": "아이 키우면서 가장 고민되는 건 장난감 수납이죠.\n\n종류별로 다 나누려 하지 말고, 아이가 스스로 정리할 수 있게 큰 바구니를 활용해보세요.\n\n완벽하게 분류하지 않아도 아이가 놀이 후 스스로 담는 습관을 들이는 게 훨씬 중요하더라고요.",
-      "photo_query": "toy storage basket",
+      "text": "아침마다 옷 고르기\n왜 이렇게 힘든지\n저만 그런 거 아니죠?\n\n전날 밤에 미리 내일 입을\n옷걸이 하나만 빼놔도\n출근길 10분이 여유로워져요.\n\n다들 바쁜 아침에\n어떻게 시간 절약하시나요?\n나만의 꿀팁이 있다면\n댓글로 공유해 주세요.",
+      "photo_query": "minimalist wardrobe clothes",
       "done": false
     },
     {
       "kind": "tip",
-      "text": "가벼운 운동을 시작하려 할 때 꿀팁.\n\n거창한 운동복을 갖추기보다 평소에 가장 편하게 입는 옷을 입고 딱 10분만 걷기로 시작해보세요.\n\n시작의 부담을 낮춰야 꾸준히 할 수 있는 힘이 생깁니다.\n\n오늘 저녁은 가벼운 산책 어떠신가요?",
-      "photo_query": "person walking park",
+      "text": "환절기만 되면\n목이 칼칼하고 건조해서\n수건 빨래 지옥 시작이죠.\n\n가습기 세척이 귀찮아서\n젖은 수건 널어두는데\n이때 주의할 점이 있어요.\n\n오래 둔 수건은\n냄새가 날 수 있으니\n아침마다 새 걸로 바꿔주고\n방 안 통풍도 꼭 시켜주세요.",
+      "photo_query": "drying laundry indoor",
       "done": false
     },
     {
@@ -529,58 +389,192 @@
         "five_star_pct": "84",
         "trend": "'핸드크림' 인기 검색어 2위"
       },
-      "text": "이번 주 네이버 쇼핑 화장품/미용 분야 인기 검색어 2위가 '핸드크림'이에요.\n\n일상에서 쓸 핸드크림을 고를 땐 보습 지속성과 향 만족도를 먼저 따져보는 게 좋아요. 카밀 핸드 앤 네일 크림 클래식이 딱 좋은 예시예요.\n\n쿠팡 상품평 52,591개(평점 4.8점)가 쌓였고 한 달간 500명 이상 구매한 제품인데요.\n\n후기 대부분이 보습력과 향에 아주 만족한대요. 구매자 후기 중 \"보습력도 흡수력도 향기도 만족스러워요!\"라는 평가도 있어요.\n\n정가 21,600원에서 62% 할인해 100ml 3개 구성 기준 8,180원이에요. (페이지 기본 옵션은 10개 24,000원)\n\n링크는 답글에 둘게요!",
+      "text": "이번 주 네이버 쇼핑 화장품/미용 인기 검색어 2위인 핸드크림, 다들 어떻게 고르시나요? 향과 보습력이 오래가는지를 먼저 보는 게 좋은데요. 카밀 핸드 앤 네일 크림 클래식 100ml 3개 구성이 정가 21,600원에서 지금 8,180원으로 할인 중이에요. (※100ml 3개 기준이며 기본 옵션은 10개 24,000원)\n\n쿠팡 상품평이 52,591개에 달하고 평점도 4.8점으로 높더라고요. 한 달간 500명 이상이 구매했다고 나와 있어요. 후기 대부분이 보습력과 향에 대해 만족스럽다고 하네요.\n\n구매자 후기 중 \"보습력이 오래가서 너무 만족해요.\"라는 평도 눈에 띕니다. 링크는 답글에 둘게요.",
       "done": false,
       "format": "price_check",
       "script": {
-        "title": "리뷰 5만 개 돌파, 요즘 제일 핫한 핸드크림 #shorts",
-        "hook": "리뷰 5만 개 넘은 핸드크림",
-        "hook_highlight": "리뷰 5만 개",
+        "title": "지금 62% 할인 중인 카밀 핸드크림 #shorts",
+        "hook": "62% 할인",
+        "hook_highlight": "62% 할인",
         "scenes": [
           {
-            "caption": "요즘 다들 이거 써요",
-            "highlight": "다들",
-            "narration": "이번 주 네이버 쇼핑 화장품 분야 인기 검색어 2위가 바로 핸드크림인데요, 그중에서도 가장 눈에 띄는 제품 소개할게요.",
+            "caption": "요즘 제일 찾는",
+            "highlight": "제일 찾는",
+            "narration": "이번 주 네이버 쇼핑 화장품 미용 분야 인기 검색어 2위가 바로 핸드크림이래요.",
             "type": "normal"
           },
           {
-            "caption": "손 건조할 때 필수",
-            "highlight": "필수",
-            "narration": "환절기만 되면 손 갈라지고 건조해서 고민이시죠? 카밀 핸드 앤 네일 크림은 보습력과 흡수력이 좋아서 데일리로 딱이에요.",
+            "caption": "건조한 손 해결",
+            "highlight": "건조한 손",
+            "narration": "손이 금방 건조해져서 고민일 때 100ml 3개 구성으로 넉넉하게 쓰기 좋아요.",
             "type": "normal"
           },
           {
             "caption": "구매자 반응은?",
-            "highlight": "반응",
-            "narration": "실제 후기 중에 \"보습력이 오래가서 너무 만족해요.\" 이런 후기가 있어요.",
+            "highlight": "구매자 반응",
+            "narration": "실제 구매자 후기 중에 \"보습력이 오래가서 너무 만족해요.\" 이런 후기가 있어요.",
             "type": "reviews"
           },
           {
-            "caption": "검증된 인기",
-            "highlight": "인기",
-            "narration": "후기 설문을 보면 보습력과 향에 대해 아주 만족한다는 평이 정말 많고, 평점 4.8점에 별 5개 비율만 84%예요.",
+            "caption": "다들 고르는 이유",
+            "highlight": "고르는 이유",
+            "narration": "쿠팡 평점 4.8점에 상품평이 5만 개가 넘고, 별 5개 비율이 84%나 돼요.",
             "type": "normal"
           },
           {
-            "caption": "62% 파격 할인",
-            "highlight": "62%",
-            "narration": "원래 21,600원인데 지금 8,180원에 100ml 3개를 가져갈 수 있어요. 가격은 바뀔 수 있으니까 서두르세요.",
+            "caption": "가격 대박이네",
+            "highlight": "가격",
+            "narration": "정가 21,600원에서 지금 8,180원으로 62% 할인 중이에요. 가격은 바뀔 수 있어요.",
             "type": "normal"
           },
           {
-            "caption": "3번 확인하세요",
-            "highlight": "3번",
-            "narration": "한 달간 500명 이상 구매한 카밀 핸드크림, 프로필 링크에서 3번을 확인해보세요.",
+            "caption": "지금 확인하기",
+            "highlight": "확인하기",
+            "narration": "프로필 링크에서 3번 확인하세요.",
             "type": "normal"
           }
         ],
-        "description": "건조한 손을 촉촉하게 지켜줄 카밀 핸드 앤 네일 크림! 5만 개의 리뷰가 증명하는 보습력과 지금 진행 중인 62% 할인 혜택을 놓치지 마세요.",
+        "description": "건조한 손을 촉촉하게 지켜주는 카밀 핸드 앤 네일 크림 클래식! 지금 62% 할인된 가격으로 만나보세요.",
         "hashtags": [
-          "#카밀핸드크림",
+          "#카밀",
+          "#핸드크림",
           "#핸드크림추천",
-          "#보습템",
-          "#올리브영핸드크림",
-          "#쇼핑꿀팁"
+          "#카밀핸드크림",
+          "#올영핸드크림",
+          "#보습핸드크림",
+          "#쇼츠"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "운동화 빨래하고 나서\n휴지 붙이는 방법,\n진짜 효과 있을까요?\n\n물기를 대충 닦은 뒤\n하얀 키친타올을 신발 전체에\n꼼꼼히 감싸서 말려보세요.\n\n누런 얼룩이 생기는 걸\n신기하게 막아준답니다.\n주말에 미뤄둔 운동화\n한 켤레 꺼내야겠어요.",
+      "photo_query": "clean white sneakers",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "기초화장품 바를 때\n손바닥 온도로 흡수시키면\n다르다고 하더라고요.\n\n바쁘다고 톡톡 두드리기만 했는데\n손바닥 전체로 얼굴을 감싸서\n지긋이 눌러주니까\n겉도는 느낌이 훨씬 줄었어요.\n\n여러분만의 특별한\n스킨케어 흡수 팁이 있나요?",
+      "photo_query": "skincare routine hands",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 4,
+      "product": {
+        "keyword": "가습기",
+        "category": "디지털/가전",
+        "trend_rank": 3,
+        "search_url": "https://www.coupang.com/np/search?q=%EA%B0%80%EC%8A%B5%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVp0kPrKUe",
+        "notes": "",
+        "price": "23900",
+        "name": "홈플래닛 초음파 가습기 4L",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922282412009-62e1e3d5-d266-4920-98ce-e38b583a7e89.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922434579419-f30074dd-0b1d-4f11-919e-a4c3fc544df8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26169446712111-b72a596d-d2af-4a2a-a73f-07df3c11df2e.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922427260955-bb238f53-215b-4c79-abb6-2350c3664fa2.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922433404122-310d3104-8f8e-45d4-afc3-339a9542905f.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/324788226",
+        "brand": "홈플래닛",
+        "list_price": "49500",
+        "rating": "4.6",
+        "reviews": "51434",
+        "desc": "현재 별점 4.6점, 리뷰 51434개를 가진 홈플래닛 초음파 가습기 4L! 지금 쿠팡에서 더 저렴하고 다양한 가습기/에어워셔 제품들을 확인해보세요.",
+        "buyers": "한 달간 1만명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "물통도 크고 밤새 사용하기 편리해요!"
+          },
+          {
+            "rating": 5,
+            "text": "겨울 필수템 가성비 좋은 가습기 추천드려요!"
+          },
+          {
+            "rating": 5,
+            "text": "역시 가성비 짱이에요"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 67,
+            "tot": 100
+          },
+          {
+            "q": "가습 용량",
+            "a": "아주 넉넉해요",
+            "n": 70,
+            "tot": 100
+          },
+          {
+            "q": "가성비",
+            "a": "성능에 비해 저렴해요",
+            "n": 61,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "81",
+        "trend": "'가습기' 인기 검색어 3위"
+      },
+      "text": "상품평만 5만 개가 넘게 쌓인 가습기가 있더라고요.\n\n가습기 고를 땐 밤새 물 보충 없이 쓸 수 있는 넉넉한 용량인지 확인하는 게 좋은데요.\n\n홈플래닛 초음파 가습기 4L가 그 기준에 잘 맞는 제품이에요. 후기에서도 대부분 가습 용량이 넉넉하고 가성비가 좋다고 해요.\n\n구매자 후기 중 \"물통도 크고 밤새 사용하기 편리해요!\"라는 글도 있네요.\n\n정가 49,500원에서 51% 할인해 지금 23,900원이에요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "top3_points",
+      "script": {
+        "title": "한 달에 1만 명 넘게 구매한 51% 할인 가습기! #shorts",
+        "hook": "한달 1만명 이상 구매",
+        "hook_highlight": "1만명 이상",
+        "scenes": [
+          {
+            "caption": "한달 1만명 구매?",
+            "highlight": "1만명 구매",
+            "narration": "한 달에 1만 명 이상 구매한 가습기가 있다는 거 알고 계셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "건조한 겨울 고민",
+            "highlight": "건조한 겨울",
+            "narration": "겨울철 자고 일어나면 목이 칼칼해서 밤마다 물 들이켜진 않으셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "4L 대용량 가습",
+            "highlight": "4L 대용량",
+            "narration": "홈플래닛 초음파 가습기는 4L 대용량이라 가습 용량 후기도 대부분 아주 넉넉하대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 보니까 \"물통도 크고 밤새 사용하기 편리해요!\"라는 글이 있더라고요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "51% 반값 특가",
+            "highlight": "51% 반값",
+            "narration": "리뷰 5만 개에 별 5개 비율 81%인데, 정가 49,500원에서 51% 할인한 23,900원이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 4번",
+            "highlight": "4번",
+            "narration": "요즘 많이 찾는 인기 가습기, 프로필 링크에서 4번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "한 달간 1만 명 이상이 선택한 홈플래닛 초음파 가습기 4L!\n리뷰 5만 개 이상, 51% 할인 가격 정보는 영상에서 확인하세요.",
+        "hashtags": [
+          "#가습기",
+          "#초음파가습기",
+          "#홈플래닛",
+          "#가성비가습기",
+          "#가전추천",
+          "#shorts"
         ]
       }
     }
