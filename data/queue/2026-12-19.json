@@ -337,7 +337,8 @@
       "kind": "tip",
       "text": "환절기만 되면\n목이 칼칼하고 건조해서\n수건 빨래 지옥 시작이죠.\n\n가습기 세척이 귀찮아서\n젖은 수건 널어두는데\n이때 주의할 점이 있어요.\n\n오래 둔 수건은\n냄새가 날 수 있으니\n아침마다 새 걸로 바꿔주고\n방 안 통풍도 꼭 시켜주세요.",
       "photo_query": "drying laundry indoor",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
