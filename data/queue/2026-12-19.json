@@ -214,7 +214,8 @@
       "kind": "tip",
       "text": "암막 커튼 고를 때\n빛 샘 방지하려면\n이것 꼭 확인하세요.\n\n커튼 박스 안쪽까지\n레일을 꽉 채워 설치해야\n아침에 빛이 안 새요.\n\n길이도 바닥에 살짝 닿게 해야\n우풍도 확실히 막아줍니다.\n오늘 밤엔 레일 위치\n한번 확인해 보세요.",
       "photo_query": "blackout curtain bedroom",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
