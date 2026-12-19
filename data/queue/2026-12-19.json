@@ -330,7 +330,8 @@
       "kind": "tip",
       "text": "아침마다 옷 고르기\n왜 이렇게 힘든지\n저만 그런 거 아니죠?\n\n전날 밤에 미리 내일 입을\n옷걸이 하나만 빼놔도\n출근길 10분이 여유로워져요.\n\n다들 바쁜 아침에\n어떻게 시간 절약하시나요?\n나만의 꿀팁이 있다면\n댓글로 공유해 주세요.",
       "photo_query": "minimalist wardrobe clothes",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "tip",
