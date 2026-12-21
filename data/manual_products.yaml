@@ -6,12 +6,22 @@
 #    partner_url 칸에 붙여넣기:  partner_url: 'https://link.coupang.com/a/...'
 # notes 는 선택: 상세페이지에서 본 특징을 적으면 대본이 더 정확해집니다.
 # 채운 상품만 영상·글로 만들어집니다. 비워둔 상품은 건너뜁니다.
-week_of: '2026-12-14'
+week_of: '2026-12-21'
 items:
-- keyword: 비데
+- keyword: 텀블러
   category: 생활/건강
   trend_rank: 1
-  search_url: https://www.coupang.com/np/search?q=%EB%B9%84%EB%8D%B0
+  search_url: https://www.coupang.com/np/search?q=%ED%85%80%EB%B8%94%EB%9F%AC
+  info: ''
+  partner_url: ''
+  notes: ''
+  price: ''
+  name: ''
+  image_urls: []
+- keyword: 가습기
+  category: 디지털/가전
+  trend_rank: 1
+  search_url: https://www.coupang.com/np/search?q=%EA%B0%80%EC%8A%B5%EA%B8%B0
   info: ''
   partner_url: ''
   notes: ''
@@ -28,16 +38,6 @@ items:
   price: ''
   name: ''
   image_urls: []
-- keyword: 제습기
-  category: 디지털/가전
-  trend_rank: 4
-  search_url: https://www.coupang.com/np/search?q=%EC%A0%9C%EC%8A%B5%EA%B8%B0
-  info: ''
-  partner_url: ''
-  notes: ''
-  price: ''
-  name: ''
-  image_urls: []
 - keyword: 핸드크림
   category: 화장품/미용
   trend_rank: 2
@@ -48,50 +48,30 @@ items:
   price: ''
   name: ''
   image_urls: []
-- keyword: 물티슈
+- keyword: 초등학생책가방
   category: 출산/육아
-  trend_rank: 3
-  search_url: https://www.coupang.com/np/search?q=%EB%AC%BC%ED%8B%B0%EC%8A%88
+  trend_rank: 5
+  search_url: https://www.coupang.com/np/search?q=%EC%B4%88%EB%93%B1%ED%95%99%EC%83%9D%EC%B1%85%EA%B0%80%EB%B0%A9
   info: ''
   partner_url: ''
   notes: ''
   price: ''
   name: ''
   image_urls: []
-- keyword: 빨래건조대
+- keyword: 스노우체인
   category: 생활/건강
-  trend_rank: 3
-  search_url: https://www.coupang.com/np/search?q=%EB%B9%A8%EB%9E%98%EA%B1%B4%EC%A1%B0%EB%8C%80
+  trend_rank: 5
+  search_url: https://www.coupang.com/np/search?q=%EC%8A%A4%EB%85%B8%EC%9A%B0%EC%B2%B4%EC%9D%B8
   info: ''
   partner_url: ''
   notes: ''
   price: ''
   name: ''
   image_urls: []
-- keyword: 에어프라이어
-  category: 디지털/가전
-  trend_rank: 8
-  search_url: https://www.coupang.com/np/search?q=%EC%97%90%EC%96%B4%ED%94%84%EB%9D%BC%EC%9D%B4%EC%96%B4
-  info: ''
-  partner_url: ''
-  notes: ''
-  price: ''
-  name: ''
-  image_urls: []
-- keyword: 립밤
-  category: 화장품/미용
+- keyword: 발열조끼
+  category: 스포츠/레저
   trend_rank: 10
-  search_url: https://www.coupang.com/np/search?q=%EB%A6%BD%EB%B0%A4
-  info: ''
-  partner_url: ''
-  notes: ''
-  price: ''
-  name: ''
-  image_urls: []
-- keyword: 수납장
-  category: 가구/인테리어
-  trend_rank: 14
-  search_url: https://www.coupang.com/np/search?q=%EC%88%98%EB%82%A9%EC%9E%A5
+  search_url: https://www.coupang.com/np/search?q=%EB%B0%9C%EC%97%B4%EC%A1%B0%EB%81%BC
   info: ''
   partner_url: ''
   notes: ''
@@ -100,8 +80,28 @@ items:
   image_urls: []
 - keyword: 캐리어
   category: 패션잡화
-  trend_rank: 15
+  trend_rank: 14
   search_url: https://www.coupang.com/np/search?q=%EC%BA%90%EB%A6%AC%EC%96%B4
+  info: ''
+  partner_url: ''
+  notes: ''
+  price: ''
+  name: ''
+  image_urls: []
+- keyword: 괄사
+  category: 화장품/미용
+  trend_rank: 17
+  search_url: https://www.coupang.com/np/search?q=%EA%B4%84%EC%82%AC
+  info: ''
+  partner_url: ''
+  notes: ''
+  price: ''
+  name: ''
+  image_urls: []
+- keyword: 계란찜기
+  category: 디지털/가전
+  trend_rank: 19
+  search_url: https://www.coupang.com/np/search?q=%EA%B3%84%EB%9E%80%EC%B0%9C%EA%B8%B0
   info: ''
   partner_url: ''
   notes: ''
