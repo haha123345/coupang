@@ -1,0 +1,596 @@
+{
+  "day": "2026-12-22",
+  "shorts": [
+    {
+      "number": 10,
+      "format": "before_after",
+      "product": {
+        "keyword": "음식물처리기",
+        "category": "디지털/가전",
+        "trend_rank": 9,
+        "search_url": "https://www.coupang.com/np/search?q=%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVqseaBok0",
+        "notes": "건조+분쇄 방식 2L, 설치가 필요 없는 가정용입니다.",
+        "price": "306900",
+        "name": "쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용 (CFD-ENL201DCGW)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/167241925197175-c3cff543-57b4-4036-856c-e6ba8a6f0fd7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65689044541602-6b4b5180-a844-4c09-9b1e-e9307616c786.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/65719390737953-13a871c9-9079-49e9-801e-4455bf5634dc.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363458907052-9b1d8550-fb3f-4fcd-b4a7-6b08b3b1c5ae.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/9363357615972-a721bbd6-3093-495f-9677-c804b395d3fa.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/653933206536248-e0e37240-3b60-4232-907a-a94bc05e8cba.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9173598865",
+        "brand": "쿠쿠",
+        "list_price": "649000",
+        "rating": "4.7",
+        "reviews": "2389",
+        "desc": "현재 별점 4.7점, 리뷰 2389개를 가진 쿠쿠 에코웨일 건조분쇄 음식물처리기 가정용! 건조+분쇄 방식 2L, 본체+건조통+활성탄 필터 구성.",
+        "buyers": "한 달간 1,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "음쓰 버릴일 없어서 편리함"
+          },
+          {
+            "rating": 5,
+            "text": "돌아가도 무조건 음쓰처리는 쿠쿠임"
+          },
+          {
+            "rating": 5,
+            "text": "음식물 냄새로부터 자유로워졌어요."
+          }
+        ],
+        "five_star_pct": "87",
+        "trend": "'음식물처리기' 인기 검색어 9위"
+      },
+      "script": {
+        "title": "음식물처리기 고민 끝? 52% 할인 중인 쿠쿠 에코웨일 #shorts",
+        "hook": "정가 64만 원이 지금 30만 원대",
+        "hook_highlight": "30만 원대",
+        "scenes": [
+          {
+            "caption": "매일 나오는 음쓰, 너무 지치죠?",
+            "highlight": "음쓰",
+            "narration": "매일 처리해야 하는 음식물 쓰레기 때문에 스트레스받으시죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "설치 필요 없는 2L 건조분쇄기",
+            "highlight": "설치 필요 없는",
+            "narration": "이럴 땐 설치 없이 바로 쓰는 쿠쿠 에코웨일 건조분쇄 음식물처리기가 답이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 보니까 \"음쓰 버릴 일 없어서 편리함\", \"음식물 냄새로부터 자유로워졌어요.\" 이런 평들이 있네요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "쿠팡 평점 4.7점, 별 5개 비율 87%",
+            "highlight": "평점 4.7점",
+            "narration": "쿠팡 평점 4.7점에 별 5개 비율이 무려 87%나 되고요. 한 달간 1,000명 이상 구매한 인기 제품이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "인기 검색어 9위, 지금 52% 할인!",
+            "highlight": "52% 할인",
+            "narration": "음식물처리기는 이번 주 네이버 쇼핑 인기 검색어 9위인데요. 정가 64만 9천 원에서 52% 할인된 30만 6,900원에 만날 수 있어요. 가격은 바뀔 수 있습니다.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 10번 확인!",
+            "highlight": "10번",
+            "narration": "궁금하신 분들은 프로필 링크에서 10번 상품을 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "매일 나오는 음식물 쓰레기 고민, 쿠쿠 에코웨일로 해결하세요! 건조 분쇄 방식에 설치도 간편합니다. 52% 할인된 가격으로 만나보세요.",
+        "hashtags": [
+          "#쿠쿠음식물처리기",
+          "#음식물처리기추천",
+          "#살림꿀템",
+          "#쿠쿠에코웨일",
+          "#주방가전"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 5,
+      "format": "dont_buy_instead",
+      "product": {
+        "keyword": "핫팩",
+        "category": "스포츠/레저",
+        "trend_rank": 4,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9",
+        "partner_url": "https://link.coupang.com/a/iVp43hvnVc",
+        "notes": "",
+        "price": "8000",
+        "name": "해피데이 따뜻해 포켓용 핫팩 100g, 20개",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/9/faedd96b-36a1-4504-960c-6991f694982b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/5/9187ad6c-e18a-4c36-a9ee-7b556c95e3be.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/0no5vkxz/c18f235e83ac4b16b56b69035402b8ce.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/7jzfgjmi/983896f5c61542d3a35147de757fad34.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/egnt6j2b/4e863ede75604f60840c3fca5f0f1fd1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/jvddgevo/41e8dabc18954488984e90197e1977d9.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9032104227",
+        "brand": "해피데이",
+        "rating": "4.7",
+        "reviews": "86332",
+        "desc": "현재 별점 4.7점, 리뷰 86332개를 가진 해피데이 따뜻해 포켓용 핫팩 100g, 20개! 지금 쿠팡에서 더 저렴하고 다양한 손난로/핫팩 제품들을 확인해보세요.",
+        "buyers": "한 달간 4,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "따뜻하게 해드리리라 ㅎ"
+          },
+          {
+            "rating": 5,
+            "text": "부담 없이 매일 사용하기 좋은 따뜻한 손핫팩"
+          },
+          {
+            "rating": 5,
+            "text": "따뜻한 가성비 필수템"
+          }
+        ],
+        "survey": [
+          {
+            "q": "지속력",
+            "a": "오래 유지돼요",
+            "n": 85,
+            "tot": 100
+          },
+          {
+            "q": "온열 기능",
+            "a": "후끈후끈해요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'핫팩' 인기 검색어 4위"
+      },
+      "script": {
+        "title": "한 달간 4천 명이 산 포켓용 핫팩, 후기 8만 개 돌파 #shorts",
+        "hook": "후기 8만 개 핫팩",
+        "hook_highlight": "후기 8만 개",
+        "scenes": [
+          {
+            "caption": "대충 사면 후회해요",
+            "highlight": "후회해요",
+            "narration": "금방 식어버리거나 후끈하지 않은 핫팩 고르면 정말 후회하죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "요즘 인기 핫팩",
+            "highlight": "인기 핫팩",
+            "narration": "'핫팩'은 이번 주 네이버 쇼핑 '스포츠/레저' 분야 인기 검색어 4위예요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "반응은",
+            "narration": "구매자 후기 중에 \"따뜻하게 해드리리라 ㅎ\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "어떤 점이 좋을까",
+            "highlight": "좋을까",
+            "narration": "쿠팡 평점 4.7점에 상품평 86,332개고요! 한 달간 4,000명 이상 구매했어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지속력과 온열감",
+            "highlight": "온열감",
+            "narration": "후기 설문을 보면 지속력은 오래 유지된다는 평이 많고, 온열 기능은 후끈후끈하다는 평이 많아요.",
+            "type": "normal"
+          },
+          {
+            "caption": "8,000원의 행복",
+            "highlight": "8,000원",
+            "narration": "해피데이 따뜻해 포켓용 핫팩 100g 20개 구성 가격은 8,000원이에요. 가격은 바뀔 수 있어요. 프로필 링크에서 5번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡 평점 4.7점과 8만 개 넘는 상품평으로 검증된 해피데이 포켓용 핫팩입니다. 오래 유지되고 후끈후끈한 지속력을 직접 확인해보세요!",
+        "hashtags": [
+          "#핫팩",
+          "#포켓용핫팩",
+          "#해피데이핫팩",
+          "#겨울필수템",
+          "#가성비핫팩"
+        ]
+      },
+      "done": false
+    }
+  ],
+  "threads": [
+    {
+      "kind": "tip",
+      "text": "인테리어의 완성은 조명이라고 하죠.\n\n거실 한구석에 간접 조명 하나만 두어도 분위기가 180도 달라져요.\n\n너무 밝은 형광등보다는 따뜻한 노란빛 전구를 추천합니다.\n\n저녁 시간에 거실 조명만 켜두면 하루의 피로가 풀리는 기분이 들거든요. 💡",
+      "photo_query": "warm living room lighting",
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
+    },
+    {
+      "kind": "tip",
+      "text": "가전제품 오래 쓰는 흔한 실수, 바로 코드 꽂아두기예요.\n\n사용하지 않는 가전의 플러그를 꽂아두는 것만으로도 대기 전력이 꽤 소비됩니다.\n\n특히 사용 빈도가 낮은 주방 가전은 멀티탭 스위치로 관리해보세요.\n\n전기세도 아끼고 화재 예방도 할 수 있어 일석이조예요.",
+      "photo_query": "modern kitchen appliance",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 4,
+      "product": {
+        "keyword": "가습기",
+        "category": "디지털/가전",
+        "trend_rank": 3,
+        "search_url": "https://www.coupang.com/np/search?q=%EA%B0%80%EC%8A%B5%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVp0kPrKUe",
+        "notes": "",
+        "price": "23900",
+        "name": "홈플래닛 초음파 가습기 4L",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922282412009-62e1e3d5-d266-4920-98ce-e38b583a7e89.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922434579419-f30074dd-0b1d-4f11-919e-a4c3fc544df8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26169446712111-b72a596d-d2af-4a2a-a73f-07df3c11df2e.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922427260955-bb238f53-215b-4c79-abb6-2350c3664fa2.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922433404122-310d3104-8f8e-45d4-afc3-339a9542905f.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/324788226",
+        "brand": "홈플래닛",
+        "list_price": "49500",
+        "rating": "4.6",
+        "reviews": "51434",
+        "desc": "현재 별점 4.6점, 리뷰 51434개를 가진 홈플래닛 초음파 가습기 4L! 지금 쿠팡에서 더 저렴하고 다양한 가습기/에어워셔 제품들을 확인해보세요.",
+        "buyers": "한 달간 1만명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "물통도 크고 밤새 사용하기 편리해요!"
+          },
+          {
+            "rating": 5,
+            "text": "겨울 필수템 가성비 좋은 가습기 추천드려요!"
+          },
+          {
+            "rating": 5,
+            "text": "역시 가성비 짱이에요"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 67,
+            "tot": 100
+          },
+          {
+            "q": "가습 용량",
+            "a": "아주 넉넉해요",
+            "n": 70,
+            "tot": 100
+          },
+          {
+            "q": "가성비",
+            "a": "성능에 비해 저렴해요",
+            "n": 61,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "81",
+        "trend": "'가습기' 인기 검색어 3위"
+      },
+      "text": "이번 주 네이버 쇼핑 가습기 검색어 3위, 리뷰 5만 개가 넘는 홈플래닛 초음파 가습기 4L가 지금 51% 할인 중이에요.\n\n가습기를 고를 땐 디자인, 용량, 가성비를 꼼꼼히 따져봐야 하는데요. 이 제품은 이 세 가지 기준에서 많은 선택을 받고 있어요.\n\n후기를 보면 디자인이 예쁘고, 가습 용량이 넉넉하며, 성능 대비 저렴하다는 의견이 대부분이에요. 한 달간 1만 명 이상이 구매했고, 전체 리뷰 중 별 5개 비율이 81%에 달하네요.\n\n구매자 후기 중 \"물통도 크고 밤새 사용하기 편리해요!\"라는 평이 눈에 띄네요. 가성비 좋은 제품을 찾는 분들께 참고가 되길 바라요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "price_check",
+      "script": {
+        "title": "정가 4만 원대에서 지금 2만 원대 된 가습기 #shorts",
+        "hook": "지금 23,900원",
+        "hook_highlight": "23,900원",
+        "scenes": [
+          {
+            "caption": "요즘 난리난 가습기",
+            "highlight": "가습기",
+            "narration": "가습기가 이번 주 네이버 쇼핑 디지털 가전 분야 인기 검색어 3위래요.",
+            "type": "normal"
+          },
+          {
+            "caption": "건조할 때 필수",
+            "highlight": "필수",
+            "narration": "가습기 고를 때 용량과 가격 비교해보는 분들 많으시죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 구매자 후기 중에 물통도 크고 밤새 사용하기 편리해요! 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "믿을 수 있는 평점",
+            "highlight": "평점",
+            "narration": "쿠팡 평점 4.6점에 상품평이 5만 1천 개가 넘고, 한 달간 1만 명 이상 구매했어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "51% 할인 중",
+            "highlight": "51% 할인",
+            "narration": "정가 49,500원에서 지금 23,900원으로 51% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 확인",
+            "highlight": "프로필 링크",
+            "narration": "홈플래닛 초음파 가습기 4L, 프로필 링크에서 4번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "요즘 네이버 인기 검색어 3위 가습기! 쿠팡 1만 명 이상 구매한 홈플래닛 초음파 가습기 4L를 지금 할인가로 만나보세요.",
+        "hashtags": [
+          "#가습기",
+          "#초음파가습기",
+          "#홈플래닛가습기",
+          "#가습기추천",
+          "#가성비가습기"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "아이 키우면서 가장 고민되는 점은 무엇인가요?\n\n저는 매일 반복되는 등원 전쟁이 가장 큰 숙제인 것 같아요.\n\n다들 아침 시간 아이 옷 입히기나 식사 문제 어떻게 해결하고 계신지 궁금해요.\n\n비슷한 고민을 가진 분들과 댓글로 이야기 나누고 싶습니다.",
+      "photo_query": "toddler morning routine",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "환절기 피부 관리, 어떻게 하고 계세요?\n\n건조한 날씨 탓에 세안 후 바로 수분을 채워주는 게 핵심이에요.\n\n저만의 팁은 수건으로 얼굴을 닦지 않고 손으로 톡톡 두드려 흡수시키는 것인데요.\n\n확실히 피부 당김이 덜한 느낌이라 꾸준히 실천 중이에요.",
+      "photo_query": "skincare hydration routine",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 8,
+      "product": {
+        "keyword": "물티슈",
+        "category": "출산/육아",
+        "trend_rank": 6,
+        "search_url": "https://www.coupang.com/np/search?q=%EB%AC%BC%ED%8B%B0%EC%8A%88",
+        "partner_url": "https://link.coupang.com/a/iVqp569wv6",
+        "notes": "",
+        "price": "10890",
+        "name": "코멧 오리지널 유아용 아기물티슈 캡형",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280396506231797-4806874f-338a-4722-9d06-e05fefa2baff.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1842237182043989-10577c8b-e083-45e3-afee-af002c54d54f.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1839180843320119-ccf52345-f883-4194-998d-9add3721f86a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2280411951926949-3681fab3-309f-43c2-84df-a7a19335b9de.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2281085075775295-7f9763b9-8487-4643-a3c9-37d750e05a42.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/188227098",
+        "brand": "코멧",
+        "list_price": "18000",
+        "rating": "4.8",
+        "reviews": "492638",
+        "desc": "현재 별점 4.8점, 리뷰 492638개를 가진 코멧 오리지널 유아용 아기물티슈 캡형! 50g x 100매 x 10개 구성.",
+        "buyers": "한 달간 10만명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "가성비 좋은 물티슈!"
+          },
+          {
+            "rating": 5,
+            "text": "물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!"
+          },
+          {
+            "rating": 5,
+            "text": "육아 필수 기본 물티슈"
+          }
+        ],
+        "survey": [
+          {
+            "q": "편리성",
+            "a": "아주 편리해요",
+            "n": 81,
+            "tot": 100
+          },
+          {
+            "q": "향 만족도",
+            "a": "아주만족해요",
+            "n": 62,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'물티슈' 인기 검색어 6위"
+      },
+      "text": "한 달간 10만 명 이상이 선택한 코멧 오리지널 아기 물티슈가 정가 18,000원에서 39% 할인된 10,890원에 나왔어요. 이번 주 네이버 쇼핑 출산·육아 인기 검색어 6위에 오르기도 했네요.\n\n물티슈 고를 땐 많은 사람이 꾸준히 찾는지, 후기가 탄탄한지 확인하는 게 중요한데요. 이 제품은 상품평이 49만 개를 넘고 평점은 4.8점을 기록 중입니다.\n\n사용자들 의견을 살펴보니 편리성과 향에 대해 만족한다는 후기가 대부분이에요. 구매자 후기 중 “육아 필수 기본 물티슈”라는 평도 눈에 띄네요.\n\n집에 넉넉하게 쟁여둘 물티슈 찾으신다면 좋은 선택지가 될 것 같습니다. 링크는 답글에 둘게요.",
+      "done": false,
+      "format": "top3_points",
+      "script": {
+        "title": "리뷰만 49만 개 쌓인 아기 물티슈 #shorts",
+        "hook": "리뷰 49만 개 물티슈",
+        "hook_highlight": "리뷰 49만 개",
+        "scenes": [
+          {
+            "caption": "리뷰 49만 개 물티슈",
+            "highlight": "리뷰 49만 개",
+            "narration": "리뷰만 49만 개가 넘고 한 달에 10만 명 넘게 산 물티슈가 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "금방 쓰는 물티슈",
+            "highlight": "금방 쓰는",
+            "narration": "아이 키우다 보면 물티슈 정말 순식간에 다 쓰게 되잖아요.",
+            "type": "normal"
+          },
+          {
+            "caption": "후기 보니까",
+            "highlight": "후기 보니까",
+            "narration": "구매자 후기 중에 \"물티슈는 집에 넉넉하게 쟁여둬야 마음이 편하죠!\", \"육아 필수 기본 물티슈\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "별점 4.8점 만족도",
+            "highlight": "별점 4.8점",
+            "narration": "평점 4.8점에 별 5개 비율이 85%고, 후기 대부분이 캡형이라 아주 편리하고 향도 만족스럽대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 39% 할인",
+            "highlight": "39% 할인",
+            "narration": "정가 만 8천 원인데 지금 만 890원으로 39% 할인 중이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "8번 확인하세요",
+            "highlight": "8번",
+            "narration": "프로필 링크에서 8번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡 상품평 49만 개가 증명하는 코멧 유아용 아기물티슈 캡형!\n지금 39% 할인 혜택을 놓치지 마세요.\n자세한 정보는 프로필 링크에서 확인하실 수 있습니다.",
+        "hashtags": [
+          "#물티슈",
+          "#아기물티슈",
+          "#코멧물티슈",
+          "#육아필수템",
+          "#육아템추천"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "외출 후 가방 정리, 다들 하시나요?\n\n영수증이나 쓰레기를 바로 비우는 작은 습관이 방을 깔끔하게 유지해주더라고요.\n\n가방 안에 내용물이 섞이지 않게 파우치로 구분해두면 물건 찾기도 훨씬 수월합니다.\n\n오늘 밤에는 가방 속을 한번 비워보세요. 👜",
+      "photo_query": "organized handbag interior",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "본격적인 운동 시작 전, 가장 중요한 준비물은 뭘까요?\n\n화려한 운동복보다는 내 발에 잘 맞는 운동화를 고르는 게 첫걸음인 것 같아요.\n\n무리하게 계획을 세우기보다 매일 10분만 걷는 것부터 시작해보면 어떨까요?\n\n어떤 운동을 시작할지 고민 중인 분들이 계신가요?",
+      "photo_query": "running shoes walking",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 5,
+      "product": {
+        "keyword": "핫팩",
+        "category": "스포츠/레저",
+        "trend_rank": 4,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9",
+        "partner_url": "https://link.coupang.com/a/iVp43hvnVc",
+        "notes": "",
+        "price": "8000",
+        "name": "해피데이 따뜻해 포켓용 핫팩 100g, 20개",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/9/faedd96b-36a1-4504-960c-6991f694982b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/5/9187ad6c-e18a-4c36-a9ee-7b556c95e3be.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/0no5vkxz/c18f235e83ac4b16b56b69035402b8ce.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/7jzfgjmi/983896f5c61542d3a35147de757fad34.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/egnt6j2b/4e863ede75604f60840c3fca5f0f1fd1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/jvddgevo/41e8dabc18954488984e90197e1977d9.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9032104227",
+        "brand": "해피데이",
+        "rating": "4.7",
+        "reviews": "86332",
+        "desc": "현재 별점 4.7점, 리뷰 86332개를 가진 해피데이 따뜻해 포켓용 핫팩 100g, 20개! 지금 쿠팡에서 더 저렴하고 다양한 손난로/핫팩 제품들을 확인해보세요.",
+        "buyers": "한 달간 4,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "따뜻하게 해드리리라 ㅎ"
+          },
+          {
+            "rating": 5,
+            "text": "부담 없이 매일 사용하기 좋은 따뜻한 손핫팩"
+          },
+          {
+            "rating": 5,
+            "text": "따뜻한 가성비 필수템"
+          }
+        ],
+        "survey": [
+          {
+            "q": "지속력",
+            "a": "오래 유지돼요",
+            "n": 85,
+            "tot": 100
+          },
+          {
+            "q": "온열 기능",
+            "a": "후끈후끈해요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'핫팩' 인기 검색어 4위"
+      },
+      "text": "이번 주 네이버 스포츠/레저 인기 검색어 4위에 '핫팩'이 올랐네요.\n\n핫팩 고를 땐 지속력과 가성비를 먼저 보게 되는데요.\n\n쿠팡 상품평 86,332개인 '해피데이 따뜻해 포켓용 핫팩 100g, 20개'가 8,000원이에요. 한 달간 4,000명 이상 구매했더라고요.\n\n후기 대부분이 오래 유지되고 후끈후끈하대요.\n구매자 후기 중 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\"이라는 내용도 있어요.\n\n링크는 답글에 둘게요.",
+      "done": false,
+      "format": "before_after",
+      "script": {
+        "title": "리뷰 8만 개 돌파한 국민 손핫팩 #shorts",
+        "hook": "리뷰 8만6천 개?",
+        "hook_highlight": "8만6천 개",
+        "scenes": [
+          {
+            "caption": "리뷰 8만6천 개?",
+            "highlight": "8만6천 개",
+            "narration": "쿠팡 상품평만 8만 6천 개가 넘는 핫팩이 있다는 거 아셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "얼어붙는 출근길",
+            "highlight": "출근길",
+            "narration": "추운 날 손 꽁꽁 얼어서 주머니에 손만 찔러 넣고 버티셨다면 이제 달라집니다.",
+            "type": "normal"
+          },
+          {
+            "caption": "후끈함이 오래!",
+            "highlight": "후끈함",
+            "narration": "해피데이 핫팩은 후기 대부분이 후끈후끈하고 오래 유지된대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "후기 보니까",
+            "highlight": "후기",
+            "narration": "구매자 후기 중에 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\", \"따뜻한 가성비 필수템\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "20개 8천 원대",
+            "highlight": "8천 원대",
+            "narration": "20개에 8천 원인데 한 달간 4천 명 이상 구매했어요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "5번에서 확인",
+            "highlight": "5번",
+            "narration": "올겨울 주머니 따뜻하게 채우려면 프로필 링크에서 5번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡 상품평 8만 개 이상, 별 5개 비율 85%의 해피데이 핫팩!\n추운 겨울 출퇴근길 필수템으로 든든하게 챙겨보세요.\n가격 및 재고는 변동될 수 있습니다.",
+        "hashtags": [
+          "#핫팩",
+          "#핫팩추천",
+          "#해피데이핫팩",
+          "#겨울필수템",
+          "#손핫팩",
+          "#가성비핫팩"
+        ]
+      }
+    }
+  ]
+}
