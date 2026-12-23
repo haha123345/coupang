@@ -1,0 +1,611 @@
+{
+  "day": "2026-12-24",
+  "shorts": [
+    {
+      "number": 4,
+      "format": "before_after",
+      "product": {
+        "keyword": "가습기",
+        "category": "디지털/가전",
+        "trend_rank": 3,
+        "search_url": "https://www.coupang.com/np/search?q=%EA%B0%80%EC%8A%B5%EA%B8%B0",
+        "partner_url": "https://link.coupang.com/a/iVp0kPrKUe",
+        "notes": "",
+        "price": "23900",
+        "name": "홈플래닛 초음파 가습기 4L",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26159416953419-37907c07-742f-4851-af1e-1d2a176b996f.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922282412009-62e1e3d5-d266-4920-98ce-e38b583a7e89.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922434579419-f30074dd-0b1d-4f11-919e-a4c3fc544df8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/26169446712111-b72a596d-d2af-4a2a-a73f-07df3c11df2e.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922427260955-bb238f53-215b-4c79-abb6-2350c3664fa2.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/40922433404122-310d3104-8f8e-45d4-afc3-339a9542905f.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/324788226",
+        "brand": "홈플래닛",
+        "list_price": "49500",
+        "rating": "4.6",
+        "reviews": "51434",
+        "desc": "현재 별점 4.6점, 리뷰 51434개를 가진 홈플래닛 초음파 가습기 4L! 지금 쿠팡에서 더 저렴하고 다양한 가습기/에어워셔 제품들을 확인해보세요.",
+        "buyers": "한 달간 1만명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "물통도 크고 밤새 사용하기 편리해요!"
+          },
+          {
+            "rating": 5,
+            "text": "겨울 필수템 가성비 좋은 가습기 추천드려요!"
+          },
+          {
+            "rating": 5,
+            "text": "역시 가성비 짱이에요"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 67,
+            "tot": 100
+          },
+          {
+            "q": "가습 용량",
+            "a": "아주 넉넉해요",
+            "n": 70,
+            "tot": 100
+          },
+          {
+            "q": "가성비",
+            "a": "성능에 비해 저렴해요",
+            "n": 61,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "81",
+        "trend": "'가습기' 인기 검색어 3위"
+      },
+      "script": {
+        "title": "한 달 1만 명이 고른 2만 원대 대용량 가습기 #shorts",
+        "hook": "한달 1만명 이상 구매!",
+        "hook_highlight": "1만명 이상",
+        "scenes": [
+          {
+            "caption": "한달 1만명 이상 구매!",
+            "highlight": "1만명 이상",
+            "narration": "한 달간 1만 명 이상이 구매한 가습기가 있다는 사실, 알고 계셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "자고 나면 목이 칼칼?",
+            "highlight": "목이 칼칼",
+            "narration": "요즘 아침에 일어날 때마다 목도 칼칼하고 건조해서 불편하셨죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "4L 대용량 초음파",
+            "highlight": "4L 대용량",
+            "narration": "홈플래닛 초음파 가습기 4L는 후기 대부분이 가습 용량이 아주 넉넉하고 디자인도 만족스럽다고 해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "실제 후기 보니",
+            "highlight": "실제 후기",
+            "narration": "구매자 후기 중에 \"겨울 필수템 가성비 좋은 가습기 추천드려요!\"라는 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "51% 할인 중!",
+            "highlight": "51% 할인",
+            "narration": "상품평만 5만 개가 넘고 별 5개 비율이 81%인데요, 정가 49,500원에서 지금 51% 할인된 23,900원이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 4번!",
+            "highlight": "4번",
+            "narration": "지금 바로 프로필 링크에서 4번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡에서 한 달간 1만 명 이상이 구매한 홈플래닛 초음파 가습기 4L!\n5만 개가 넘는 상품평과 4.6점의 높은 평점을 자랑합니다.\n지금 51% 할인 혜택을 확인해보세요.",
+        "hashtags": [
+          "#가습기",
+          "#가습기추천",
+          "#홈플래닛",
+          "#초음파가습기",
+          "#가성비가습기",
+          "#디지털가전"
+        ]
+      },
+      "done": false
+    },
+    {
+      "number": 5,
+      "format": "dont_buy_instead",
+      "product": {
+        "keyword": "핫팩",
+        "category": "스포츠/레저",
+        "trend_rank": 4,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%95%AB%ED%8C%A9",
+        "partner_url": "https://link.coupang.com/a/iVp43hvnVc",
+        "notes": "",
+        "price": "8000",
+        "name": "해피데이 따뜻해 포켓용 핫팩 100g, 20개",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/9/faedd96b-36a1-4504-960c-6991f694982b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/07/03/10/5/9187ad6c-e18a-4c36-a9ee-7b556c95e3be.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/0no5vkxz/c18f235e83ac4b16b56b69035402b8ce.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/7jzfgjmi/983896f5c61542d3a35147de757fad34.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/egnt6j2b/4e863ede75604f60840c3fca5f0f1fd1.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/rs_quotation_api/jvddgevo/41e8dabc18954488984e90197e1977d9.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/9032104227",
+        "brand": "해피데이",
+        "rating": "4.7",
+        "reviews": "86332",
+        "desc": "현재 별점 4.7점, 리뷰 86332개를 가진 해피데이 따뜻해 포켓용 핫팩 100g, 20개! 지금 쿠팡에서 더 저렴하고 다양한 손난로/핫팩 제품들을 확인해보세요.",
+        "buyers": "한 달간 4,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "따뜻하게 해드리리라 ㅎ"
+          },
+          {
+            "rating": 5,
+            "text": "부담 없이 매일 사용하기 좋은 따뜻한 손핫팩"
+          },
+          {
+            "rating": 5,
+            "text": "따뜻한 가성비 필수템"
+          }
+        ],
+        "survey": [
+          {
+            "q": "지속력",
+            "a": "오래 유지돼요",
+            "n": 85,
+            "tot": 100
+          },
+          {
+            "q": "온열 기능",
+            "a": "후끈후끈해요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'핫팩' 인기 검색어 4위"
+      },
+      "script": {
+        "title": "상품평 8만개 넘는 겨울 필수 핫팩 추천 #shorts",
+        "hook": "리뷰 8만개 넘은 핫팩",
+        "hook_highlight": "8만개",
+        "scenes": [
+          {
+            "caption": "리뷰 8만개 넘은 핫팩",
+            "highlight": "8만개",
+            "narration": "쿠팡 상품평만 8만 6천 개가 넘는 핫팩이 있다는 거 아셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "잘못 사면 금방 식어요",
+            "highlight": "금방 식어요",
+            "narration": "핫팩 아무거나 샀다가 금방 식고 미지근해서 후회한 적 있으시죠?",
+            "type": "normal"
+          },
+          {
+            "caption": "오래 유지되고 후끈후끈",
+            "highlight": "후끈후끈",
+            "narration": "해피데이 따뜻해 포켓용 핫팩 100g은 후기 대부분이 오래 유지되고 후끈후끈하대요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "후기 보니까 \"부담 없이 매일 사용하기 좋은 따뜻한 손핫팩\", \"따뜻한 가성비 필수템\" 이런 평이 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "8천원에 20개 구성",
+            "highlight": "8천원",
+            "narration": "평점 4.7점에 한 달간 4천 명 이상 구매했는데요, 20개에 8,000원이고 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 5번",
+            "highlight": "5번",
+            "narration": "이번 주 네이버 핫팩 검색어 4위! 프로필 링크에서 5번 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "쿠팡 상품평 8만 6천 개 이상, 평점 4.7점을 기록 중인 해피데이 따뜻해 포켓용 핫팩입니다.\n부담 없이 매일 챙기기 좋은 겨울 가성비 핫팩 정보를 확인해 보세요.",
+        "hashtags": [
+          "#핫팩",
+          "#핫팩추천",
+          "#해피데이핫팩",
+          "#손핫팩",
+          "#겨울필수템"
+        ]
+      },
+      "done": false
+    }
+  ],
+  "threads": [
+    {
+      "kind": "tip",
+      "text": "암막 커튼 잘못 사면 돈만 버립니다.\n\n커튼 고를 때 확인해야 할 3가지 팁이에요.\n\n1. 색상보다는 암막률(90% 이상) 먼저 확인하기\n2. 창문 크기보다 가로 세로 20cm 이상 넉넉하게 구매하기\n3. 레일 방식으로 설치해야 위로 새는 빛을 막을 수 있어요\n\n작은 차이인데 수면의 질이 완전히 달라집니다.",
+      "photo_query": "blackout curtain bedroom",
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
+    },
+    {
+      "kind": "tip",
+      "text": "드럼세탁기 문 그냥 닫아두시나요?\n\n세탁이 끝난 뒤 문을 바로 닫으면 내부 습기 때문에 냄새가 나기 쉬워요.\n\n사용 후에는 문과 세제함을 반쯤 열어두세요.\n고무 패킹 안쪽 물기도 가볍게 닦아주면 곰팡이 걱정이 싹 사라집니다.\n\n의외로 많은 분들이 놓치는 세탁기 관리법이에요.",
+      "photo_query": "washing machine door",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 9,
+      "product": {
+        "keyword": "크리스마스트리",
+        "category": "생활/건강",
+        "trend_rank": 8,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%8A%B8%EB%A6%AC",
+        "partner_url": "https://link.coupang.com/a/iVqq7PUDOC",
+        "notes": "",
+        "price": "36810",
+        "name": "하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c6c/77a4436601f1f97d8d42d76347b90457ffe1d6057f8daa4ece67a2201ea0.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2874281260534061-b659421c-0665-462b-9253-ebb8b88974bd.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2261284248903743-07f7dfcb-b407-445b-903a-4b05d7a8060b.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2259572174117590-ecbb8f83-4c7c-46e0-b027-a251fe50c24a.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/86689019790701-cc8d0a34-9399-419f-ab18-71d5177ddb17.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/81003735399826-712407f2-f88a-4c5e-8c2d-0e42ec7df2bb.png"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/6761140003",
+        "brand": "하우쎈스",
+        "list_price": "40900",
+        "rating": "4.6",
+        "reviews": "10965",
+        "desc": "현재 별점 4.6점, 리뷰 10965개를 가진 하우쎈스 트리 풀세트! 트리 + LED 전구 + 장신구 + 특별구성품, 1.4m 높이.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "원하던 사이즈에 구성품도 다양해서 좋아요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 트리는 이거 사세요."
+          },
+          {
+            "rating": 5,
+            "text": "크리스마스 분위기 제대로나네요!"
+          }
+        ],
+        "survey": [
+          {
+            "q": "디자인",
+            "a": "아주 만족해요",
+            "n": 80,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "아주 만족스러워요",
+            "n": 75,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "80",
+        "trend": "'크리스마스트리' 인기 검색어 8위"
+      },
+      "text": "이번 주 네이버 쇼핑 검색어 8위에 오른 크리스마스트리! 🎄\n\n트리 고를 땐 구성품이 알찬 풀세트인지, 크기가 적당한지 보는 게 중요한데요.\n\n하우쎈스 트리 풀세트 (내츄럴와인, 1.4m)가 좋은 예시입니다.\n정가 40,900원에서 10% 할인된 36,810원에 판매 중이에요.\n\n쿠팡 상품평만 10,965개(평점 4.6점)에 후기 대부분이 디자인과 색상에 아주 만족스럽다고 해요.\n\n구매자 후기 중 \"원하던 사이즈에 구성품도 다양해서 좋아요.\"라는 글도 있네요.\n\n링크는 답글에 둘게요!",
+      "done": false,
+      "format": "price_check",
+      "script": {
+        "title": "리뷰 1만 개 돌파! 크리스마스 트리 고민 끝 #shorts",
+        "hook": "리뷰 1만 개 넘은 트리",
+        "hook_highlight": "리뷰 1만 개",
+        "scenes": [
+          {
+            "caption": "벌써 트리를 찾으시네요",
+            "highlight": "트리를 찾으시네요",
+            "narration": "이번 주 네이버 쇼핑에서 '크리스마스트리'가 인기 검색어 8위일 정도로 다들 벌써 준비 중이더라고요.",
+            "type": "normal"
+          },
+          {
+            "caption": "트리 고민, 이제 끝!",
+            "highlight": "고민, 이제 끝",
+            "narration": "매년 트리 고를 때 크기랑 디자인 고민 많으시죠? 하우쎈스 트리 풀세트는 1.4m로 딱 적당하고 구성품도 알차요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 구매자 후기 중에 \"원하던 사이즈에 구성품도 다양해서 좋아요.\" 또는 \"크리스마스 분위기 제대로나네요!\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "만족도가 압도적",
+            "highlight": "압도적",
+            "narration": "상품평이 무려 1만 965개인데 별 5개 비율이 80%나 돼요. 특히 디자인이랑 색상이 아주 만족스럽다는 평이 대부분이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "지금 10% 할인 중",
+            "highlight": "10% 할인",
+            "narration": "정가 40,900원에서 현재 36,810원에 구매 가능해요. 가격은 바뀔 수 있으니까 프로필 링크에서 9번 상품 확인하세요.",
+            "type": "normal"
+          }
+        ],
+        "description": "올겨울 크리스마스 분위기 책임질 하우쎈스 풀세트! 1만 개가 넘는 후기로 검증된 인기 트리 지금 바로 확인해보세요.",
+        "hashtags": [
+          "#크리스마스트리",
+          "#하우쎈스",
+          "#홈인테리어",
+          "#크리스마스준비",
+          "#트리추천"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "수건에서 꿉꿉한 냄새날 때 어떻게 해결하세요?\n\n아무리 세탁해도 수건에서 냄새가 안 사라질 때가 있죠.\n\n저는 헹굼 단계에서 식초를 살짝 넣거나 과탄산소다로 애벌세탁을 해주는데요.\n\n여러분만의 수건 냄새 없애는 꿀팁이 있다면 댓글로 공유해 주세요!",
+      "photo_query": "clean folded towels",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "니트 보풀 손으로 뜯으면 안 되는 이유.\n\n보풀을 손으로 쥐어뜯으면 옷감이 상해서 보풀이 더 잘 생긴다는 사실 알고 계셨나요?\n\n안 쓰는 일회용 면도기나 눈썹 칼로 빗어내듯 살살 긁어내보세요.\n\n옷감 손상 없이 깔끔하게 새 옷처럼 정돈됩니다.",
+      "photo_query": "knit sweater fabric",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 7,
+      "product": {
+        "keyword": "발열조끼",
+        "category": "스포츠/레저",
+        "trend_rank": 6,
+        "search_url": "https://www.coupang.com/np/search?q=%EB%B0%9C%EC%97%B4%EC%A1%B0%EB%81%BC",
+        "partner_url": "https://link.coupang.com/a/iW30oqycii",
+        "notes": "USB 보조배터리(별매)를 USB 케이블로 연결해 쓰는 20구역 열선 조끼입니다. 3단계 온도조절과 앞뒤 개별 제어가 되고, KC 자율안전확인(PFg-20223) 제품입니다.",
+        "price": "29520",
+        "name": "Mosashoe 발열조끼 20구역 열선조끼 USB/DC 겨울 방한 발열 바이크 등산 골프 조끼",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/176f/5f1d4985b983d1aec58626ab1b406751b7ecaf9d9f491b2c3dfefb01287e.png",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/6c9f/ece353c8accb2c5fbf6e186dfcc9a4eafbaa603364fc4340580fd7e375e8.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/3776/55cd4fd3c06afaec93b01ea42d0b63f2b7bfdbbba5eaf28548ac77193fa7.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/30b3/605249e6b4ea960dad8f7a2b7b79447ea1f37d7ce93f1ed2c7db782c7e94.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/45dc/da1be9a356f8088205c91dad0df05e57f6ab16ddd0d8d9c9bf4dfb0c74b3.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/vendor_inventory/df4b/a56ccff343a11862270aac2c0dface06f02878df8bd77980200737403e03.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/8442643565",
+        "brand": "Mosashoe",
+        "list_price": "100000",
+        "rating": "4.5",
+        "reviews": "761",
+        "desc": "현재 별점 4.5점, 리뷰 761개를 가진 Mosashoe 발열조끼 20구역 열선조끼! 20구역 열선에 3단계 온도조절, 앞뒤 개별 제어가 되는 USB/DC 겨울 방한 조끼입니다.",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "앞뒤 온도 조절이 따로 돼서 더 좋아요"
+          },
+          {
+            "rating": 5,
+            "text": "가격 대비 성능이 좋아 가성비가 뛰어나요"
+          },
+          {
+            "rating": 5,
+            "text": "열선이 20구역으로 넓게 분포돼 금방 따뜻해져요"
+          }
+        ],
+        "survey": [
+          {
+            "q": "사이즈",
+            "a": "정사이즈예요",
+            "n": 77,
+            "tot": 100
+          },
+          {
+            "q": "색상",
+            "a": "화면과 같아요",
+            "n": 68,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "81",
+        "trend": "'발열조끼' 인기 검색어 6위"
+      },
+      "text": "이번 주 네이버 쇼핑 '스포츠/레저' 인기 검색어 6위에 오른 발열조끼, 고를 땐 열선 분포와 온도 조절 기능을 먼저 보게 되죠.\n\nMosashoe 발열조끼 20구역 열선조끼는 현재 정가 10만 원대에서 29,520원으로 할인 중입니다. 쿠팡 평점 4.5점, 상품평 761개로 반응도 좋은 편이에요.\n\nUSB 보조배터리로 연결해 쓰는 제품으로, KC 자율안전확인(PFg-20223)을 받은 상품입니다. 구매자 후기 중 \"앞뒤 온도 조절이 따로 돼서 더 좋아요\"라는 평이 눈에 띄네요.\n\n링크는 답글에 둘게요",
+      "done": false,
+      "format": "top3_points",
+      "script": {
+        "title": "10만 원 발열조끼가 2만 원대? 70% 할인 특가! #shorts",
+        "hook": "10만 원이 지금 2만 원대?",
+        "hook_highlight": "2만 원대",
+        "scenes": [
+          {
+            "caption": "정가 10만 원 70% 할인!",
+            "highlight": "70% 할인",
+            "narration": "정가 10만 원짜리 발열조끼가 지금 70% 할인해서 29,520원이에요!",
+            "type": "normal"
+          },
+          {
+            "caption": "겨울 야외활동 추위 걱정 끝",
+            "highlight": "추위 걱정 끝",
+            "narration": "겨울철 등산이나 골프 칠 때 추워서 고생하셨나요? 20구역 열선으로 금방 따뜻해집니다.",
+            "type": "normal"
+          },
+          {
+            "caption": "3단계 조절 앞뒤 개별제어",
+            "highlight": "앞뒤 개별제어",
+            "narration": "3단계 온도 조절과 앞뒤 개별 제어가 가능하고, KC 자율안전확인을 완료한 제품이에요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 구매자 후기 중에 \"앞뒤 온도 조절이 따로 돼서 더 좋아요\"라는 후기가 있어요. 사이즈도 후기 대부분이 정사이즈래요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "별 5개 비율 81%",
+            "highlight": "81%",
+            "narration": "쿠팡 평점 4.5점에 별 5개 비율이 81%나 돼요. 정가 10만 원에서 할인 중이지만 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 7번",
+            "highlight": "7번",
+            "narration": "올겨울 따뜻하게 보내고 싶다면 프로필 링크에서 7번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "네이버 쇼핑 스포츠/레저 인기 검색어 6위 '발열조끼'!\n20구역 열선과 앞뒤 개별 온도 조절로 따뜻한 방한 조끼입니다.\n할인 정보는 영상 아래에서 확인하세요.",
+        "hashtags": [
+          "#발열조끼",
+          "#겨울방한용품",
+          "#등산조끼",
+          "#골프조끼",
+          "#가성비발열조끼",
+          "#쇼핑추천"
+        ]
+      }
+    },
+    {
+      "kind": "tip",
+      "text": "메이크업 퍼프 매번 씻기 귀찮다면 이 방법 써보세요.\n\n퍼프 관리를 미루면 피부 트러블의 원인이 됩니다.\n\n지퍼백에 따뜻한 물과 폼클렌징을 넣고 퍼프를 주물러주세요.\n흐르는 물에 헹군 뒤 꾹 짜서 바짝 말리면 끝이에요.\n\n1분도 안 걸려서 매주 세척하기 편해요.",
+      "photo_query": "makeup sponge clean",
+      "done": false
+    },
+    {
+      "kind": "tip",
+      "text": "아기 옷 얼룩 바로 지우는 소소한 팁.\n\n과일즙이나 이유식 묻은 아기 옷은 방치하면 잘 안 지워지죠.\n\n얼룩이 묻은 즉시 미지근한 물에 주방세제를 살짝 묻혀 톡톡 문질러보세요.\n세탁 후 햇빛에 바짝 말려주면 얼룩이 말끔하게 연해집니다.\n\n육아할 때 은근히 유용한 방법이에요.",
+      "photo_query": "baby clothes laundry",
+      "done": false
+    },
+    {
+      "kind": "link",
+      "number": 1,
+      "product": {
+        "keyword": "행거",
+        "category": "가구/인테리어",
+        "trend_rank": 1,
+        "search_url": "https://www.coupang.com/np/search?q=%ED%96%89%EA%B1%B0",
+        "partner_url": "https://link.coupang.com/a/iVpXu0nwRM",
+        "notes": "",
+        "price": "11290",
+        "name": "코멧 홈 베이직 스탠드 행거",
+        "image_urls": [
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/1025_amir_coupang_oct_80k/c588/e85bd4f018c8326191ccfb2091f10f28c70e513b07cc186d7c02a96ab6ab.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2104525084152847-4a7989a9-f6f6-4ad2-8aa8-703c94388e8c.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/671233147813271-c841a8d8-0f7a-47e7-9828-3c1869b42edd.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2104524963836801-edae5ba2-73d9-4c3f-a711-2c660031468c.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/1059695000010960-2accd851-44e2-466a-996d-d93e2b401162.jpg",
+          "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2107463971443625-6e26c2b7-0c2c-48ba-a94a-13f968cac9f1.jpg"
+        ],
+        "product_url": "https://www.coupang.com/vp/products/1676362802",
+        "brand": "코멧",
+        "list_price": "16990",
+        "rating": "4.7",
+        "reviews": "32954",
+        "desc": "현재 별점 4.7점, 리뷰 32954개를 가진 코멧 홈 베이직 스탠드 행거! 지금 쿠팡에서 더 저렴하고 다양한 스탠드행거 제품들을 확인해보세요.",
+        "buyers": "한 달간 5,000명 이상 구매했어요",
+        "top_reviews": [
+          {
+            "rating": 5,
+            "text": "깔끔하게 옷 정리하기 딱 좋아요!"
+          },
+          {
+            "rating": 5,
+            "text": "가성비 행거로 추천합니다!"
+          },
+          {
+            "rating": 5,
+            "text": "인테리어 깔끔이 효자템"
+          }
+        ],
+        "survey": [
+          {
+            "q": "사이즈",
+            "a": "딱 맞는 정사이즈예요",
+            "n": 71,
+            "tot": 100
+          },
+          {
+            "q": "디자인",
+            "a": "아주 마음에 들어요",
+            "n": 63,
+            "tot": 100
+          },
+          {
+            "q": "크기",
+            "a": "적당해요",
+            "n": 74,
+            "tot": 100
+          }
+        ],
+        "five_star_pct": "85",
+        "trend": "'행거' 인기 검색어 1위"
+      },
+      "text": "'행거'가 이번 주 네이버 쇼핑 가구/인테리어 인기 검색어 1위에 올랐다고 해요.\n\n좁은 공간에 둘 행거를 고를 땐, 공간을 덜 차지하면서 디자인이 깔끔한지 먼저 확인하는 게 좋아요.\n\n코멧 홈 베이직 스탠드 행거가 그 기준에 잘 맞는 기본템이에요.\n현재 정가 16,990원에서 33% 할인된 11,290원에 판매 중이에요.\n\n쿠팡 평점 4.7점에 상품평 32,954개가 있고, 한 달간 5,000명 이상 구매했다고 해요.\n후기 대부분이 크기가 적당하고 디자인도 마음에 든다고 하네요.\n\n구매자 후기 중 \"깔끔하게 옷 정리하기 딱 좋아요!\"라는 평가가 있어요.\n\n링크는 답글에 둘게요!",
+      "done": false,
+      "format": "before_after",
+      "script": {
+        "title": "리뷰만 3만 개! 옷 정리 꿀템 코멧 스탠드 행거 #shorts",
+        "hook": "리뷰만 3만개?",
+        "hook_highlight": "3만개",
+        "scenes": [
+          {
+            "caption": "리뷰만 3만개?",
+            "highlight": "3만개",
+            "narration": "상품평만 3만 개가 넘는 요즘 네이버 인기 검색어 1위 키워드 행거예요.",
+            "type": "normal"
+          },
+          {
+            "caption": "수납공간 부족?",
+            "highlight": "수납공간",
+            "narration": "입었던 옷 어디 둘 지 몰라 매번 의자에 널브러져 계셨나요?",
+            "type": "normal"
+          },
+          {
+            "caption": "깔끔한 옷 정리",
+            "highlight": "옷 정리",
+            "narration": "코멧 홈 베이직 스탠드 행거 하나면 크기도 딱 적당하고 디자인도 깔끔하게 정리가 가능해요.",
+            "type": "normal"
+          },
+          {
+            "caption": "구매자 반응은?",
+            "highlight": "구매자 반응",
+            "narration": "실제 후기 중에 \"깔끔하게 옷 정리하기 딱 좋아요!\" 이런 후기가 있어요.",
+            "type": "reviews"
+          },
+          {
+            "caption": "지금 33% 할인",
+            "highlight": "33% 할인",
+            "narration": "한 달간 5천 명 이상 구매했고 별 5개 비율이 85%나 돼요! 정가 16,990원에서 33% 할인한 11,290원이에요. 가격은 바뀔 수 있어요.",
+            "type": "normal"
+          },
+          {
+            "caption": "프로필 링크 1번",
+            "highlight": "1번",
+            "narration": "깔끔한 인테리어를 원하시면 프로필 링크에서 1번 확인하세요!",
+            "type": "normal"
+          }
+        ],
+        "description": "네이버 가구/인테리어 인기 검색어 1위 키워드 '행거'!\n상품평 3만 2천 개 이상의 가성비 코멧 홈 베이직 스탠드 행거입니다.\n할인된 가격으로 깔끔하게 옷 정리를 시작해 보세요.",
+        "hashtags": [
+          "#행거",
+          "#스탠드행거",
+          "#코멧행거",
+          "#옷정리",
+          "#가성비가구",
+          "#인테리어효자템"
+        ]
+      }
+    }
+  ]
+}
