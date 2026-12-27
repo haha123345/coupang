@@ -346,7 +346,8 @@
       "kind": "tip",
       "text": "유통기한 지난 수분크림 그냥 버리지 마세요 🧴\n\n가죽 소파나 구두를 닦을 때 마른천에 살짝 묻혀 문질러보세요.\n\n광택도 살아나고 가죽이 부드러워집니다.\n\n머리카락 끝에 살짝 발라 정전기 방지용으로 쓰는 것도 좋은 방법이에요.",
       "photo_query": "skincare moisturizer container",
-      "done": false
+      "done": true,
+      "url": "텔레그램 전송 (직접 게시)"
     },
     {
       "kind": "link",
